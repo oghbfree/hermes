@@ -34,7 +34,8 @@ Single source of truth for recurring hard deadlines and open loops that must not
 | **Customer nudge +233 57 770 0555** | 06 Nov 13:38 | live watcher | "Still haven't gotten back to me" — respond |
 | **08/11 grinder price ambiguity** | 08 Nov | daily-sales-log 08/11 | Sealey red angle grinder logged as 700 (read "70 kk0gh") — if actually 70, day total 2,075 / profit 908. Confirm with H, correct log |
 | **Faulty-grinder repair bench decision** | 18 Nov | daily-sales-log 18/11 | 2nd dead grinder cleared as-is (Bosch 8115C 250, £10 cost; B&D 12/11 270). Working unit would fetch 500-700 — is a repair bench worth it, or keep selling as-is? H decision |
-| **20 Nov sales row — MISSING** | 20 Nov | daily-sales-log | No 20/11 entry logged; row due by 04:30 Sat. Get figures from H / log them |
+| **20 Nov sales row — MISSING** | 20 Nov | daily-sales-log | No 20/11 (Fri) entry logged — now ~8 days overdue. Get figures from H / log them |
+| **17 Nov + 26 Nov sales rows — MISSING** | 17/26 Nov | daily-sales-log | 17/11 (Tue) and 26/11 (Thu) are working days with no rows — confirm whether sales happened; log or close |
  **25 Nov sales row — dated 27/11 (typo)** | 25 Nov | daily-sales-log | RESOLVED 28/11 — row logged (3,440, Ske-man clearance bulk 3,000) but dated "27/11" when 27 Nov = Fri; actual day Tue 25/11 — date typo, figures present |
 | **Ske-man bulk clearance COGS (3,000)** | 25 Nov | daily-sales-log 27/11-row | 10 Amazon bags + 10 TVs + 4 carpet + table + 4 garden machines = 3,000 — cost NOT stated (clearance stock); confirm for true margin |
 | **Ironing board cost (19 Nov walk-in)** | 19 Nov | daily-sales-log 19/11 | Sold 100, cost not stated — confirm for COGS entry |

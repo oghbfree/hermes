@@ -1,5 +1,11 @@
 # ERIC_PROPERTY_UPDATES — 2026-11
 
+## 2026-11-28 — Check-in sent (automated, 3-day cadence)
+- **WhatsApp delivered to Eric** (E.164 447553403038), msgId `3EB08C270494301258AB74`. First success since 11-16 — first `/send` attempt returned "Not connected to WhatsApp" (bridge session not yet linked), retried 5s later after `/health` showed `status: connected`, then delivered HTTP 200 with messageId.
+- **Message:** "Hi Eric, checking in on UK property matters: any updates on letters, viewings, adverts, or ground coordination needed? Also please pick up the phone from Peckham when you get the chance. Thanks."
+- **Telegram Topic 2 notified** (chat -1003784520976 Topic 2; Topic 141 #urgent known-dead).
+- Sender: coach profile cron (Eric Property Check-in).
+
 ## 2026-11-25 — Check-in FAILED (automated, 3-day cadence)
 - **WhatsApp NOT delivered to Eric** (E.164 447553403038). Bridge at localhost:3000 DOWN again — curl HTTP 000 on /send, netstat empty on :3000, no node process in tasklist. 4th consecutive fail at this cadence (11-19/11-22/now, plus 11-07).
 - **Message intended:** "Hi Eric, checking in on UK property matters: any updates on letters, viewings, adverts, or ground coordination needed? Also please pick up the phone from Peckham."

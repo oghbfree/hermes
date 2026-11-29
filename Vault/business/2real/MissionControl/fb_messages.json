@@ -1,11 +1,9 @@
 {
-  "generated": "2026-11-23 08:31",
+  "generated": "2026-11-28 09:05",
   "source": "facebook.com/marketplace/inbox",
   "status": "ok",
-  "thread_count": 2,
+  "thread_count": 0,
   "threads_sampling_questions": 0,
-  "threads": [
-    "Go to Feed",
-    "Visit Help Centre"
-  ]
+  "threads": [],
+  "note": "0 buyer conversation rows rendered — inbox empty, off the marketplace inbox view, or the checkpoint wall is up."
 }

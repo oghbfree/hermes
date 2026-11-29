@@ -1,14 +1,14 @@
-# 2Real — Christmas Priority List (re-scan 2026-11-22)
+# 2Real — Christmas Priority List (re-scan 2026-11-29)
 
-_Source: 1405 live Jiji ads scraped 2026-11-22 02:48. Matched by model code + brand/spec + fuzzy + alias map._
+_Source: 1423 live Jiji ads scraped 2026-11-29 02:48. Matched by model code + brand/spec + fuzzy + alias map._
 
 | Verdict | Count |
 |---|---|
 | Confirmed LIVE on Jiji (already posted) | 46 |
 | Ambiguous — needs your eye | 0 |
-| **Genuinely unlisted** | **233** |
+| **Genuinely unlisted** | **234** |
 
-**Verifiable profit still unlisted: GH₵ 26,744** (plus 130 items with no COGS recorded)
+**Verifiable profit still unlisted: GH₵ 26,744** (plus 131 items with no COGS recorded)
 
 ## Tier A — unlisted, known COGS, ranked by profit potential (margin × stock)
 

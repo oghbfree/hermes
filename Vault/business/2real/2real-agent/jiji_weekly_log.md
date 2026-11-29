@@ -218,3 +218,43 @@ unanswered (813/832)** · 43 contact views + 24 saved-ads NOT followed up · GH�
 6. **652 live ads with ≥1 chat** — first reply wins.
 7. GH¢0 balance persists → recharge to run promos; Pro Sales still sliding (6,147).
 8. **Reverse-flow up 93→140** — reworks from last 2 weeks NOT holding; re-attack title/photo/price + phone-chase on top 3.
+
+
+## 2026-11-28 (Sat) — Weekly Harvest + Review
+
+**Harvest status:** ✅ **SUCCESS — fresh per-listing harvest via CDP harvester** (`jiji_ads_harvest_cdp.py`, persistent Chrome :9222 live, Jiji logged in as Two Real Enterprises). Saved **1,424 active ads** to `jiji_ads_performance.json` (scraped 2026-11-28 09:10). All ads populated with real nested totals — no fabricated numbers.
+
+**Account totals (THIS week, live harvest):**
+| Metric | Total | vs 21/11 (7d) |
+|--------|-------|---------------|
+| Ads | 1,424 | +19 |
+| Impressions | 321,856 | +28,484 (+9.7%) |
+| Visitors | 51,755 | +5,610 (+12.2%) |
+| Chats | 1,961 | +164 (+9.1%) |
+| Chats/visitors (conversion) | **3.79%** | −0.10pp |
+| Count-contacts | 1,555 | +110 |
+| Ads with ≥1 chat | 682 | +30 |
+| Ads with 0 chats | 742 | — |
+| Zero-impression ads | **0** (healthy) | 0 |
+| Reverse-flow flags (vis≥20, 0 chats) | **175** | +35 (+25%) ⚠ rework not holding |
+
+**TOP-10 by chats (live 28/11):** Panasonic Lumix Digital Camera (41c) · Live-in Private Nurse (28c) · Elite Construction Team Wanted (28c) · Farm Workers/Farming Family (25c) · Female Private Driver (22c) · Live-in Graduate Nurse (19c) · Building Elite Construction Team (19c) · Energizer AA Recharge 4-Pack (16c) · Wireless Mouse w/LED (16c) · Laptop ASUS X200MA (16c).
+
+**Reverse-flow fixes (strong flags, vis≥20 & 0 chats — TOP 3):**
+1. **Marvin's Magic Executive Magic Collection Set** — **831 visitors / 1,774 imp / 0 chats** → CRITICAL, biggest dead-end in the shop, persistent (815 on 21/11). Rework title/photo/price; phone-chase.
+2. **Magnum Plus Colossus Security Chain 180cm** — **307 visitors / 322 imp / 0 chats** (persistent since 24/10). Rework.
+3. **Learning Resources 5-in-1 Outdoor Measure-Mate** — **194 visitors / 750 imp / 0 chats** (worsening: 172→194). Rework.
+*(Also high: Lowenergie Dusk-to-Dawn Light Switch 144 vis/0 ch · Various PC DVD-Rom Games 133 · Belkin BoostUp Wireless Charging Pad 130 · Akai 3-Way Loudspeaker 124 · LEGO Knight Bus 115 · DeWalt Table/Mitre Saw Blade 113.)*
+
+**Today activity (fresh this morning, chase now):** **35 chats_today across 32 ads** — hottest live threads: Vivitar Vivicam 7022 (2 today) · Universal phone camera lens kit (2) · Various PS2 games (2) · + single new chats on Panasonic Lumix, Clairol Foot Spa, GARDENA drip system, Wilson tennis racket, A3 laminator, Bosch PSR 14.4, ASUS X200MA, Robotics/Coding facilitator. **123 views_today across 98 ads** (top: Nintendo Wii Bundle 4 · Sony SA-WCT180 subwoofer 4 · Xbox 360 Speed Wheel 3 · Panasonic Stereo Amp 3 · Folding Guest Bed 3).
+
+**Account picture (no newer daily-history capture — latest **30 Oct**, gap persists):** Active 1,351 · Followers 342 · Clients 1 · Declined **5** (older entries; no new decline data in this live harvest — all 1,424 ads active) · Closed 133 · Balance **GHS 0** 🔴 · Pro Sales bonus 6,147 (declining) · WhatsApp ads **still dark since 17 Oct** 🔴 (now 42 days).
+
+**URGENT action items for H/John:**
+1. **35 chats received this morning → reply now, first reply wins.** Top: Vivitar Vivicam 7022, phone camera lens kit, PS2 games.
+2. **Marvin's Magic (831 visitors, 0 chats)** — highest-reach dead-end in the whole shop; rework + phone.
+3. **Renew WhatsApp ads** — expired since **17 Oct** (now 42 days dark); GH¢180 add-on available (20 ads / 14 days). Critical before Christmas push.
+4. **Panasonic Lumix camera = 41 chats** — hottest item in shop; follow up now.
+5. **682 live ads with ≥1 chat** — first reply wins.
+6. GH¢0 balance persists → recharge to run promos; Pro Sales still sliding (6,147).
+7. **Reverse-flow up 140→175 (+25%)** — reworks from prior weeks still NOT holding; re-attack title/photo/price + phone-chase on top 3.

@@ -4,9 +4,9 @@
 
 ### Totals
 
-- **80 total applicants** (updated 2026-11-27)
+- **81 total applicants** (updated 2026-11-28)
 - **Nurses: 59** (NMC + 3-5yrs experience: 8/59, top pick: Charlotte Nortey - NMC + car + licence)
-- **Facilitators: 5** (Eyiah #1, Patrick Bediako #2, Courage Agbalekpor, Exk #5 - priority match)
+- **Facilitators: 6** (Eyiah #1, Patrick Bediako #2, Courage Agbalekpor, Exk, Elorm Benedict Lokpo - priority match = 4)
 - **Construction: 14** (Awal #1, Kwame #2, Derrick #3, Amane John #4, Amuzu #5, Woedzagbagba #6, Eric #7, Arthur Kofi Shadrack #8, Benjamin Kotey #9 - laborer, below threshold)
 - **Financial Literacy: 2** (Felix Boateng #1, Benjamin Lolo #2)
 
@@ -36,16 +36,21 @@
 **Facilitator #1: Eyiah Michael Osardu**
 - BSc IT | mBot exp | Coding 5/5 | Mon-Fri avail
 
-### New This Pull (2026-11-27)
+**Facilitator — new: Elorm Benedict Lokpo**
+- BSc CS | mBot exp | Coding 5/5 | Mon-Fri | Oyarifa
+- Phone: 0552724710
 
-**0 new applications** since 2026-11-26. Pipeline total stays **80**.
+### New This Pull (2026-11-28)
 
-### Latest Pull (2026-11-27)
+**1 new application** (facilitator, priority). Pipeline total rises to **81**.
 
-**0 new applications** (1-day window). Token refreshed 2026-11-27 10:02. Pipeline totals **80** (59 nurses, 14 construction, 5 facilitators, 2 financial literacy; priority counts recomputed from live data: nurses 8, construction foreman+6yrs 7, facilitators 3, fin-lit 2). No recruiter action required.
+### Latest Pull (2026-11-28)
+
+**1 new application** (1-day window): Elorm Benedict Lokpo (Facilitator, priority — coding 5/5, mBot yes, Mon-Fri, Oyarifa). Token refreshed 2026-11-28 09:07. Pipeline totals **81** (59 nurses, 14 construction, 6 facilitators, 2 financial literacy; priority counts recomputed from live data: nurses 8, construction foreman+6yrs 7, facilitators 4, fin-lit 2). Recommend outreach/screening for Elorm.
 
 ### Detailed Reports
 
+- [[jobs/APPLICATIONS-REPORT-2026-11-28.md]] (+1 priority facilitator Elorm Benedict Lokpo; token refreshed; priority counts recomputed 8/7/4/2)
 - [[jobs/APPLICATIONS-REPORT-2026-11-27.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/3/2)
 - [[jobs/APPLICATIONS-REPORT-2026-11-26.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/3/2)
 - [[jobs/APPLICATIONS-REPORT-2026-11-25.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/3/2)
@@ -119,10 +124,10 @@
 
 ### Status
 
-- **Google Sheets Auth: ACTIVE** - Token refreshed 2026-11-27 10:02
-- Last successful pull: 2026-11-27 10:02
+- **Google Sheets Auth: ACTIVE** - Token refreshed 2026-11-28 09:07
+- Last successful pull: 2026-11-28 09:07
 - All 4 pipelines accessible
-- 0 new applications since 2026-11-26; pipeline total 80
+- 1 new application since 2026-11-27 (Elorm Benedict Lokpo, facilitator priority); pipeline total 81
 
 ## Related
 
