@@ -76,3 +76,14 @@ This is THE SAME WEEK as the money incident (16/11/26). Performance remained sta
 - Positives: Slowing down with minimal prompts, completing words fully, clear speech improving
 - Gaps: Needs to pause/breathe before speaking, avoid rushing when excited
 - Parent signature still absent (3 weeks) — needs follow-up
+---
+
+## Week of 23–27 NOVEMBER 2026 (file: `2026-11-23_to_11-27_NENYI_DAILY_LOG.jpg`)
+
+**Performance: 🟡 FAIR**
+- Next target: slow, clear speech in everyday conversation
+- Comment: improving speaking pace and clarity; communicates clearly with short sentences
+- Full detail: `family/kids/SPEECH_UPDATE_20261123-27.md` · Facilitator's home recommendations: `care/FACILITATOR_HOME_RECOMMENDATIONS_2026-11-27.jpg`
+
+## ⚠️ MISSING WEEK: 09–13 November 2026
+No daily log photos exist for this week (K or N). Ask the facilitator/school for the sheet or confirm it wasn't produced.

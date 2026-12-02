@@ -50,3 +50,20 @@
 | Mon–Fri | School rhythm | Outdoor PM block → homework/reading → timed screens → bath/story |
 
 **Standing rules that make all of this work:** 5-min warnings before transitions · Nenyi holds the timer · dismantle is allowed · praise unprompted actions specifically.
+
+---
+
+## 🤖 HOME ROBOTICS SESSION (started 29/11/26 — weekly, 30-60 min)
+
+> School declined Akoma Robotics uptake → running it at home. Doubles as speech therapy (see SPEECH_UPDATE_20261123-27 recommendations).
+
+**Format: 45 min, split 15/20/10**
+| Block | Time | What |
+|---|---|---|
+| 1. Warm-up | 10 min | Name & describe parts aloud (colour/shape/size/use) — hits facilitator rec #2 + Kobena's What/Where targets |
+| 2. Build | 25 min | One small build per session. Kobena: build/convert/wheels focus (his special interest). Nenyi: blueprint first (draws it), then builds — same as Saturday architect/builder roles |
+| 3. Demo + requesting practice | 10 min | Each boy shows the model and asks for what he needs by name ("Can I have the grey piece?") — rec #3 requesting; Nenyi presents slowly/clearly (his speech target); Kobena answers What/Where questions about his model with reduced prompt |
+
+**Weekly rotation ideas:** wheel-and-axle car → gear turn → lever catapult → simple circuit (battery+bulb) → repeat favourite. Reuse Akoma Robotics kit/curriculum from Vault/business/akoma/ — home sessions are also an Akoma sales argument: "we ran it ourselves, here's what a session looks like."
+
+**Rules:** 5-min warning before end · dismantle allowed at the very end · praise specific actions · "stop" command is honoured instantly everywhere (see ROAD_INCIDENT_20261129).

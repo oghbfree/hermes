@@ -12,6 +12,7 @@
 ## School
 - **School:** Kansview Montessori School, Oyarifa, Ghana
 - **Status:** Verbal-communication support (incorrect sentence construction, mumbling at ends of sentences); follows a similar biomedical protocol to Kobena
+- **Speech latest (23-27 Nov):** 🟡 FAIR — improving pace/clarity when he slows down; home practise: short complete sentences. See `SPEECH_UPDATE_20261123-27.md`. First solo outing 29/11 — praised for telling grandma, solo road travel not yet allowed (`care/ROAD_INCIDENT_20261129.md`)
 - **Contact channel:** Not on WhatsApp — communicate via Madam; dad does daily video calls
 
 ## Clothing sizes (last updated 2026-03-16)

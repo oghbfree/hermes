@@ -14,7 +14,7 @@
 | 21/10/26 | Eastwood — child's lodging fee contribution | 200 | personal | GIFT/support to ex-farm manager. Not business |
 | 21/10/26 | Mum — wax + pedicure + manicure from **Kenus** | 10,000 | family | Beauty/uplift treat for Comfort. Large but deliberate (she thrives on looking after herself / going out). Logged family, not business |
 | 21/10/26 | **Godwin** rider delivery — 500W inverter returned from act | 30 | business | Godwin (Eben's rider, Adenta) 0547652010 brought the act inverter back; Eben couldn't — used his rider. Charge 30 delivery |
-| 28/10/26 | **Sammy** wage advance | 230 | business | Gave Sammy 30 then another 200 (28/10) — to be DEDUCTED from wages at end of month. Advance, not gift. Track for month-end netting |
+| 28/10/26 | **Sammy** wage advance | 230 | business | Gave Sammy 30 then another 200 (28/10) — to be DEDUCTED from wages at end of month. Advance, not gift. ✅ **RECOVERED** — confirmed by H 1/12/26; no deduction taken in the Dec run |
 
 **21/10 outgoings:** 600 gifts (Frederick 400 + Eastwood 200) + 10,000 mum spa (Kenus) + 30 Godwin delivery = **10,630 total**. Mum + gifts = family/personal; 30 = business delivery.
 
@@ -32,3 +32,5 @@
 | 06/11/26 | Solo sprayer — spraying | 2500 charged (1,500 PAID, 1,000 due) | vehicle | Spraying job; paid 1,500 so far, balance 1,000 |
 | 06/11/26 | Solo sprayer — oven | 300 charged (pending) | vehicle | Oven component of spraying quote; payment status pending |
 | 06/11/26 | Sony XB100 receipt (Mr Tweneboah 700 sale) | — | vehicle/governance | **ACTION: prepare receipt for Tweneboah's Sony XB100** |
+| 29/11/26 | Farmer Habib — bicycle repair | 80 | business | Paid Sun 29/11/26 so Habib can get his bicycle repaired. Farm transport/logistics |
+| 30/11/26 | K.O. — commentary books balance (given on DAD'S BEHALF) | 1,000 | family | Cousin Andrew's funeral postponed; 1,000gh paid to K.O. on Dad's behalf against the outstanding balance for the commentary books. Not H's own expense — Dad's. Ref: family/ANDREW_FUNERAL.md |

@@ -78,3 +78,15 @@ This is THE SAME WEEK as the "big belly kobena" teasing incident (15/11/26 surfa
 - Positives: Adjective use (new), WH-question answering improving, can comment on objects
 - Gaps: Full sentences, maintaining conversation, performance rating
 - Parent signature still absent (3 weeks) — needs follow-up
+---
+
+## Week of 23–27 NOVEMBER 2026 (file: `2026-11-23_to_11-27_KOBENA_DAILY_LOG.jpg`)
+
+**Performance: ⚠️ NEEDS SUPPORT** (2nd consecutive week)
+- Next target: What/Where questions with reduced prompt; functional words "stop"/"help"
+- Comment: good progress answering with pictures, describing objects, requesting with minimal prompt
+- Facilitator: Augy · **Parent sig: not signed → H to sign**
+- Full detail: `family/kids/SPEECH_UPDATE_20261123-27.md` · Facilitator's home recommendations: `care/FACILITATOR_HOME_RECOMMENDATIONS_2026-11-27.jpg`
+
+## ⚠️ MISSING WEEK: 09–13 November 2026
+No daily log photos exist for this week (K or N). Ask the facilitator/school for the sheet or confirm it wasn't produced.

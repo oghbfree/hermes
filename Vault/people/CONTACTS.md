@@ -186,6 +186,58 @@ Tone: Friendly but firm on money. Ask about Hermitage Road goods and Walworth Ro
 * **Hughie**: WhatsApp: +447940081651. Associate (known via a friend).
 
   * **Relationship guidelines**: Associate, polite and professional, gentle reminders
+  * **Garage rent**: pays regularly — **£120 paid 25 Nov 2026**. This is for a
+    **different garage**, NOT the Norwood garage. Keep the monthly reminder gentle.
+
+
+* **Patrick (UK workman)**: WhatsApp +44 7450 783070
+  * Tradesman, has worked at 21A Philip Walk (Peckham) before.
+  * Completed 5 Nov 2026: new bath tap fitted — bath panel £70, timber frame £28, silicone £8, labour £250, less £70 discount, **total £418**.
+  * Go-to for the outstanding bathroom door / lock work.
+
+
+* **Costa (UK workman)**: WhatsApp +44 7917 459373
+  * Tradesman, has worked at 21A Philip Walk before.
+  * Supplied the outstanding-jobs list 29 Nov 2026 (windows, front door lock, washing machine motor, bathroom door lock).
+  * Go-to for window works + washing machine motor.
+
+
+* **Vivian**: WhatsApp +44 7460 244002
+  * The lady taking over the **Norwood garage** from Eric — buying his goods, then taking on the rent.
+  * **Everything goes through Eric** — do not approach her directly unless H says so.
+
+
+* **Castro (Lands Department)**: WhatsApp +233 24 893 2850
+  * Contact at the Lands Department, finding H's **land paperwork / documents**.
+  * Open item: paperwork not yet produced. Weekly Tuesday 10:00 check-in asks **only**
+    whether there is an update — no requests for details, copies or timelines.
+  * First ask sent 30/11/26, messageId 3EB077B1E0A428D4CFF72E.
+
+
+* **Philip (Mum's ex-landlord)**: WhatsApp +233 24 502 3935
+  * Owes Mum a **balance**. Chased politely, weekly Tuesday 11:00 — cron `2169fba55753`.
+  * ⬜ Balance amount not recorded — get it from H so the message can be specific.
+  * Tracker: `family/mum/MONEY_OWED_TRACKER.md`
+
+
+* **Emmanuel (Mum's tenant)**: WhatsApp +233 24 461 6146
+  * Owes **this year's rent**. Chased politely, weekly Wednesday 11:00 — cron `3ecd496b45df`.
+  * Sitting tenant — relationship matters more than speed. No eviction talk, ever.
+  * Tracker: `family/mum/MONEY_OWED_TRACKER.md`
+
+
+* **JB (motor repairer)**: WhatsApp +233 26 766 7712
+  * Owes H a **tricycle, or a replacement for a quad he lost**.
+  * Reconnecting 30/11/26 — intro message sent, messageId **3EB08999183D4B39D9C456**.
+  * ⬜ Open item: which he is settling — tricycle or replacement — and by when.
+  * **Follow-up cron:** `c2d818d38b9b` — weekly, Thursdays 11:00. Greets, asks how he and his
+    family are, then where the matter stands and when.
+
+
+* **Dread Removals**: mobile 07956 990748
+  * Removals/delivery — also does other work when needed, keep them on the list.
+  * 23 Nov 2026: delivered to **furnish 21A Philip Walk** — sofa bed (free from
+    Gumtree/Nextdoor), washing machine £70, microwave £15, delivery £75.
 
 
 
@@ -268,9 +320,22 @@ Commander Asante +233 24 442 3471 Senya Police
 
 Patrick GH +233 23 987 4201 Trader in Adenta
 
+⚠️ THREE DIFFERENT PATRICKS — never mix them up:
+  · Patrick (UK workman, Peckham 21A) +44 7450 783070 — did the bath tap job 5 Nov
+  · **Mr Patrick (Ghana) +233 26 625 1164 — INTERNAL ALIAS: "MAMFE"** (H, 1/12/26; alias is
+    between H and sat-nav only — NEVER use it in any message or document he could see).
+    The meeting is about a **different matter** — nothing to do with the 21A/Peckham work.
+  · Patrick the trader (Adenta) +233 23 987 4201 — above
+
+Frederick (repair resource — fixes broken electricals for resale) +233 24 414 553
+  · Was ill Oct 2026 (H gave 400gh support). Repair bench for faulty stock.
+  · Asked 2/12/26 when he can come around to agree a repair list.
 
 
-Kyei (Che) +233 50 334 4556 farmer, kuottam groundsman
+
+Kyei (Che) +233 50 334 4556 — TWO roles, same person (confirmed by H 1/12/26):
+  · shop cleaning / pick-pack at 2Real — ~16 h/wk (1 h Tue-Fri, 4 h Sat/Sun/Mon), 600/mo ⬜ rate to confirm
+  · farmer / Kuottam groundsman
 
 
 

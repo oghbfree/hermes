@@ -59,3 +59,11 @@ Use existing Telegram-based check-in system for Dad. WhatsApp bridge pairing req
 
 ---
 *Logged by Hermes cron job on 2026-06-23*
+
+## 2026-11-30 05:11 UTC — Cron Job Attempt
+**Task**: Send warm WhatsApp check-in to Dad (+447983254695).
+**Result**: ✅ **SENT** via wa_send.py bridge (127.0.0.1:3000), exit 0.
+- messageId: `3EB0808DDEA46AC24BB1B9`
+- Message: "Hello Dad — thinking of you. How have you been feeling these past weeks? Any soreness or change around your leg and pressure areas? And is your winter flu jab booked in yet? Sending love."
+- Greeting rule respected (no time-of-day opener). 3 questions, health/mobility/pressure + seasonal jab.
+- No reply from Dad yet (as of send time) — this is not confirmation he is fine.

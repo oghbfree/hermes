@@ -40,6 +40,7 @@ Single source of truth for recurring hard deadlines and open loops that must not
 | **Ske-man bulk clearance COGS (3,000)** | 25 Nov | daily-sales-log 27/11-row | 10 Amazon bags + 10 TVs + 4 carpet + table + 4 garden machines = 3,000 — cost NOT stated (clearance stock); confirm for true margin |
 | **Ironing board cost (19 Nov walk-in)** | 19 Nov | daily-sales-log 19/11 | Sold 100, cost not stated — confirm for COGS entry |
 | **B2B repeat-buyer broadcast** | ongoing | b2b-wholesale-leads.md + sales log | WhatsApp **Eric** (Enterprise Ins) when office/IT stock lands; **Dr Lomotey** (Cocoa Clinic) for furniture/office; **tool lover** 0245849519 for mechanic's tools; **Edwin Kwabena Adubofuor** (0550253348, contractor w/ ministries contract); **Theophilus** (0500599813, Airbnb host); **Emmanuel** (tennis Mon) for rackets/sports |
+| **01/12 spray paint COGS** | 01 Dec | daily-sales-log 01/12 | 3× spray cans @10 = 30 — cost not stated; confirm for COGS entry |
 
 ---
 

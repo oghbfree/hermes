@@ -722,3 +722,41 @@ Skin: Okay
 
 ## 2026-11-24 20:09 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER 25 Nov morning (milk made + stored; National Lotteries reminiscence = cognitive engagement)]
 - I've done the milk and it's being stored in the fridge. Yes, she talks about the fact that she used to work at the National Lotteries and many other stories about her.
+
+## 2026-11-30 20:48 (from 233548236698)
+- 30/11/2026 MORNING REPORT
+@6:28am: A quick check was done and she said she is feeling okay. Carer made her know she will be going out to make some rounds for herself. Carer made her also know that her son will be coming to take care of her while she’s absent.
+@7:30am: Her son came and carer entrusted Madam Comfort’s brunch(Granola with milk) when she’s absent.
+@7:40am: Carer left and it was Madam Comfort and her son in the house.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
+30/11/2026 AFTERNOON REPORT
+@12:50pm: Carer came back and she was sitting with her son Im the living room. Carer asked if she was okay and she said yes. According to her, she ate Granola @8am which was served by her son.
+@1:20pm: Her son brought her pasta with chicken. Madam Comfort asked carer to heat it up for her to eat which she did and she ate all of it.
+@1:40pm: AVS medication was served with warm water.
+@2:25pm: Her son went and she also went to her room.
+@3pm: Carer checked up on her and she was sitting on her bed.
+@4pm: Boiled rice with boiled beans and tatale was brought to her and she ate all of the tatale and beans but didn’t eat the rice. Carer asked and she said she didn’t want to chew much.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
+
+## 2026-11-30 20:53 (from 233548236698)
+- 30/11/2026 EVENING REPORT
+@4:40pm: She requested for tea which was done and brought to her.
+@5pm: She came to kitchen and went through the foodstuff with her carer.
+@5:13pm: She had a chat with her carer for about 10mins and went back to her room.
+@5:30pm: Carer went to her room and she had a brief chat with her. She told her she has been asked to go for something by her son. 
+@5:48pm: She went to run an errand and came back.
+@6:49pm: She turned off her bedroom lights and laid in her bed.
+@7:42pm: They bid each other goodnight.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay

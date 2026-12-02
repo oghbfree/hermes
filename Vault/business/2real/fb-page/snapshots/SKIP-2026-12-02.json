@@ -1,0 +1,5 @@
+{
+  "date": "2026-12-02",
+  "skipped_at": "2026-12-02T08:34:32",
+  "reason": "WebSocketConnectionClosedException: Connection to remote host was lost."
+}

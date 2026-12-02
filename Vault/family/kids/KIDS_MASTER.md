@@ -39,7 +39,7 @@ Consolidated registry for H's children (Kobena & Nenyi). Created 2026-08-14 by c
 | `care/KOBENA_CLINICAL_RECORD.md` | OCR digest + index of Kobena's scanned clinical records (2014–2018 baseline) |
 | `care/KOBENA_EARLY_OBSERVATION_LOG.md` | **2017–18 parental daily log** (transcribed) — pattern baseline + "how far he's come" reference |
 | `care/KOBENA_MOOD_FOOD_DAILY.md` | **Daily mood & food diary** (master) — links food to behaviour/sleep for the care team |
-| `care/ACTIVITY_PLANS.md` | **Weekend/week activity plans** — Sat/Sun themes + appointment-day plans |
+| `care/ACTIVITY_PLANS.md` | **Weekend/week activity plans** — Sat/Sun themes + appointment-day plans + home robotics session (29/11) |
 | `care/DR_UMAR_DISCIPLINE_FRAMEWORK.md` | **Dr Umar Johnson model** — rewards & consequences, privilege-based, restorative, applied per child |
 | `care/REFERRAL_BRIEFING_NOTES.md` | **Referral briefings** — Kobe → Mission Clinic neuro-paed, Nenyi → psych + speech assessment |
 | `care/MISSION_FINDINGS_KOBENA.md` | **Mission Clinic findings** — actual 7 Sept consult directives (sign+speech together, facilitator observe-in-class protocol, story comprehension) |
@@ -49,6 +49,8 @@ Consolidated registry for H's children (Kobena & Nenyi). Created 2026-08-14 by c
 | `care/JOYCELYN_DELIVERABLES_DIGEST.md` | Joycelyn's IEPs + weekly plans (6 docs in care/K & care/N) — cross-checked vs Mission directives |
 | → `Vault/jobs/FACILITATOR_CONTRACT_JOYCELYN.md` + `JOYCELYN_PAYMENTS.md` | Joycelyn contract & payment log (start 14/9/26, GH¢2,500/mo) |
 | `care/kobena-clinical-records/` | Original scanned records (genetics, hearing, SLT, OT, paediatrician, bloods) |
+| `SPEECH_UPDATE_*.md` (weekly) | Speech & communication weekly logs — latest: `SPEECH_UPDATE_20261123-27.md` (Kobena: Needs Support; Nenyi: Fair) |
+| `care/ROAD_INCIDENT_20261129.md` | Kids left house unannounced on bike/scooter 29/11 — safety actions, "stop" protocol, GPS tracker plan |
 | `kids-sizes-dated.md` | Clothing sizes tracker (last updated 2026-03-16) |
 | `homework-planner-dev.md` | Draft academic-planner spec (planning phase) |
 | `Info.txt` | Original brief notes |

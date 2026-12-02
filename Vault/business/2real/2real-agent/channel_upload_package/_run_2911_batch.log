@@ -1,0 +1,15 @@
+posting 8169572 | Einhell KWB 101 Piece Combination Drill Bit Set — UK Imported, Quality Checked | 490 | cat: Tools | cond: New | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\8169572_v8169572.jpg
+desc: 'The Einhell 101 piece drill bit set is great value for money and is supplied in a durable case. This... Brand new, unuse' ...
+attempt 0 -> PUBLISHED
+LOGGED 8169572
+GROUP-SHARE 8169572 -> LOOKUP failed for 'Einhell KWB 101 Piece Combination Drill Bit Set — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 16731868 | Bahco 317 Ergonomic Hacksaw 300mm / 12-Inch — UK Imported, Quality Checked | 480 | cat: Tools | cond: NEW | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16731868_v16731868.jpg
+desc: 'Slim Frame Design: Lightweight composite frame engineered for improved access into narrow spaces and... Brand new, unuse' ...
+attempt 0 -> FAIL no photo preview
+attempt 1 -> FAIL no photo preview
+attempt 2 -> FAIL no file input
+GAVE UP 16731868
+
+BATCH SUMMARY:
+  8169572: published
+  16731868: gave_up

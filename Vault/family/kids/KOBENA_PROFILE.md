@@ -12,6 +12,7 @@
 ## School
 - **School:** Kansview Montessori School, Oyarifa, Ghana
 - **Status:** Has ASD; historically flagged as possibly "not ready for mainstream"; dedicated school assistant/teacher helps in class
+- **Speech latest (23-27 Nov):** ⚠️ NEEDS SUPPORT, 2nd consecutive week — good progress with pictures/describing/requesting; next: What/Where with reduced prompt + functional "stop"/"help". See `SPEECH_UPDATE_20261123-27.md`. Safety: no danger awareness observed — road incident 29/11, bike locked away pending "stop-and-wait" reliability (`care/ROAD_INCIDENT_20261129.md`)
 - **Contact channel:** Not on WhatsApp — communicate via Madam; dad does daily video calls
 - **Coordination:** see `school/SCHOOL_MASTER.md` (incl. teaching-assistant meeting request 21/6/26)
 

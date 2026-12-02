@@ -1,13 +1,35 @@
 # DULWICH PROPERTY OPTIMIZATION — URGENT
 
+## ✅ CORRECTION (29 Nov 26 22:00) — YOU DO HAVE ENQUIRIES
+
+**The "0 inquiries" reading was a false negative** — caused by checking only the business inbox (2realenterprisesgh@gmail.com). OpenRent sends viewing requests to the account that owns the listing: **paapablankson@gmail.com** (personal).
+
+### Two viewing requests are sitting unanswered:
+
+| # | Tenant | Received | Availability | Reply link |
+|---|--------|----------|--------------|-----------|
+| 2 | **Ella** | Sat 28 Nov 20:25 | Weekdays after 6:30pm **or weekends** | openrent.co.uk/messages/47972368 |
+| 3 | **Mengistu** | Sun 29 Nov 04:40 | **Wants to view Sunday** | openrent.co.uk/messages/47975955 |
+
+**Action: reply to both TODAY.** Replying to the OpenRent email goes directly to the tenant. Confirm a slot with Eric, confirm time + location on the day (OpenRent warns about no-shows).
+
+**Billing:** OpenRent receipt paid 27 Nov (Ref 4294582) — the £29 plan is live and working, it just had no eyes on the inbox.
+
+### What this changes about pricing
+
+Two enquiries in 48 hours on a £1,800 listing means **price is NOT the blocker** — visibility and reply speed are. Do not drop the price yet. Drop from £1,800 only if both these viewings fall through and no new enquiries arrive in the next 5 days.
+
+---
+
+## ⚠️ OLD (INCORRECT) ANALYSIS BELOW — kept for reference only
+
 **Property:** 19 Melford Court, East Dulwich SE22  
 **Current Rent Target:** £1,800/month  
 **Vacant:** 11 weeks (since 10 Sept 26)  
 **Total Loss:** £3,575 (£43/day)  
 **Current Marketing:** OpenRent £29/month (upgraded 27 Nov)  
-**Inquiries Since Upgrade:** 0  
-**Viewings Booked:** 0  
-**Messages:** 0
+**Inquiries Since Upgrade:** 2 viewing requests (Ella, Mengistu) — landing in paapablankson@gmail.com, missed until 29 Nov  
+**Viewings Booked:** 0 confirmed — both still await reply
 
 ---
 

@@ -1,0 +1,15 @@
+posting 10811870 | Original A1097 Cinema HD Display Power Adapter 90W — UK Imported, Quality Checked | 470 | cat: Tools | cond: USED | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\10811870_v10811870.jpg
+desc: 'Apple HD Cinema Display 90W Adapter Power Supply A1097 in used, tested and working condition. Comes... Used, tested and ' ...
+attempt 0 -> PUBLISHED
+LOGGED 10811870
+GROUP-SHARE 10811870 -> LOOKUP failed for 'Original A1097 Cinema HD Display Power Adapter 90W — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 13548890 | Halfords Motorist Tool Set — UK Imported, Quality Checked | 470 | cat: Tools | cond: NEW | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\13548890_v13548890.jpg
+desc: 'Motorists Tool Kit, designed for on-the-go vehicle maintenance and emergencies. Key details include:... Brand new in pac' ...
+attempt 0 -> FAIL no photo preview
+attempt 1 -> FAIL no file input
+attempt 2 -> FAIL no photo preview
+GAVE UP 13548890
+
+BATCH SUMMARY:
+  10811870: published
+  13548890: gave_up

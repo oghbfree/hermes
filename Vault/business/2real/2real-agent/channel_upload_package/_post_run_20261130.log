@@ -1,0 +1,15 @@
+posting 16731868 | Bahco 317 Ergonomic Hacksaw 300mm / 12-Inch — UK Imported, Quality Checked | 480 | cat: Tools | cond: NEW | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16731868_v16731868.jpg
+desc: 'Bahco 317 hacksaw frame, 300mm (12in) 24 TPI Sandflex bi-metal blade included, 432mm overall, 470g, slim frame for tigh…' ...
+attempt 0 -> PUBLISHED
+LOGGED 16731868
+GROUP-SHARE 16731868 -> LOOKUP failed for 'Bahco 317 Ergonomic Hacksaw 300mm / 12-Inch — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 13548890 | Halfords Motorist Tool Set — UK Imported, Quality Checked | 470 | cat: Tools | cond: NEW | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\13548890_v13548890.jpg
+desc: 'Halfords 39-piece motorists tool kit in a fold-down case (28x21x5cm): sockets 8-17mm, spark plug sockets, pliers, adjus…' ...
+attempt 0 -> FAIL no file input
+attempt 1 -> FAIL no file input
+attempt 2 -> FAIL no file input
+GAVE UP 13548890
+
+BATCH SUMMARY:
+  16731868: published
+  13548890: gave_up

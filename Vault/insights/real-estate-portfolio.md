@@ -88,17 +88,52 @@
 | **Original purchase price** | £140,500 |
 | **Seller's lowest accept** | £335,000 |
 
-**Issues & Repairs (Peckham to-do — 14/8/26):**
+**Issues & Repairs (Peckham to-do — updated 29/11/26):**
 
 | # | Issue | Status |
 |---|-------|--------|
 | 1 | Main door lock — top lock or bottom lock? | ❓ To check |
-| 2 | Bath tap — always dripping | ❓ To fix |
+| 2 | Bath tap — always dripping | ✅ **DONE 5 Nov — Patrick** (new bath tap fitted) |
 | 3 | Bathroom sink tap — very stiff | ❓ To fix |
 | 4 | Shower curtain hanger rail — broken | ❓ To fix |
 | 5 | Pole within wardrobe — broken (get picture?) | ❓ To check |
 | 6 | Paint in bathroom | ❓ To do |
 | 7 | Bedroom window — is it open now? | ❓ To check |
+
+**OUTSTANDING — from Costa (29/11/26):**
+
+| # | Job | Notes |
+|---|-----|-------|
+| C1 | **Front room window doesn't open / rotting** | Also the **front bay window** — chasing Southwark Council as Plan B (see below) |
+| C2 | **Kitchen window not opening** | |
+| C3 | **Front door lock not closing properly** — have to push hard | Overlaps item 1 above |
+| C4 | **Washing machine — motor** | Repair or replace |
+| C5 | **Bathroom door doesn't lock — needs new lock**, also paint | Overlaps item 6 (paint) |
+
+**Workmen — 21A Philip Walk**
+
+**Patrick — +44 7450 783070** (has worked here before)
+- Completed **5 November 2026**:
+  - Fit new bath tap
+  - Bath panel, composite — £70
+  - Timber frame for bath frame — £28
+  - Silicone — £8
+  - Labour — £250
+  - Discount applied — £70
+  - **Total £418**
+- ✅ Paid job, closed. Good candidate for the new bathroom door / lock work.
+
+**Costa — +44 7917 459373** (has worked here before)
+- Carried out work previously; supplied the outstanding list C1–C5 above.
+- Contact him for the window works + washing machine motor.
+
+**Southwark Council — Plan B for the front bay window**
+- If Costa can't do the front bay window (rot), escalate to Southwark Council as the
+  fallback route for the repair.
+- Existing council contacts for Philip Walk: Darren/Shona, Cynthia, Hotesh
+  (spoke 6/5/25). Historical refs: drains CCTV 10915603/1, window contractor
+  02075254500 ref 11614061/2.
+- ⬜ **Action: call Southwark Council and open a repair request for the front bay window.**
 
 **Historical Council Repairs (Philip Walk — 21A):**
 | **Drains** | CCTV done — Ref 10915603/1 | Holes after drain cracks — pest control needed |
@@ -268,7 +303,78 @@
 
 ---
 
+## NORWOOD GARAGE (Eric → Vivian handover)
+
+**Status:** 🔄 In transition — Eric clearing and selling his goods, then handing the
+garage to Vivian, who takes over the rent.
+
+| Field | Detail |
+|-------|--------|
+| **Holder now** | Eric (+44 7553 403038) — friend doing H a favour |
+| **Incoming** | **Vivian** (+44 7460 244002) — buying the goods, then taking on the rent. **All contact through Eric.** |
+| **Eric's location** | Lives New Cross; goods also handled at the Old Kent Road yard (SE1) |
+
+⚠️ **Hughie's £120 paid 25 Nov 2026 is for a DIFFERENT garage** — do not attach it to
+the Norwood garage. That entry sits under Hughie in `people/CONTACTS.md`, separately.
+
+**Furnishing 21A Philip Walk — 23 Nov 2026 (Dread Removals, 07956 990748):**
+
+Dread Removals delivered this to **furnish 21A**, not to the garage:
+
+| Item | Cost |
+|------|------|
+| Sofa bed | Free (Gumtree / Nextdoor) |
+| Washing machine | £70 |
+| Microwave | £15 |
+| **Delivery** | **£75** |
+
+Dread Removals can also do other work when needed — keep them on the contact list
+for removals and general jobs.
+
+**Sequence:** sort goods → show Vivian → she buys → Eric gives up the garage → Vivian
+takes over the rent. Wrapped into Eric's Dulwich trip, not a separate journey.
+
+**Rules:** no money/arrears talk with Eric. Vivian is reached through Eric only.
+
+---
+
+## NEW CROSS PROPERTY (details to complete)
+
+**Status:** H owns/operates a property in New Cross, SE14. Eric also lives in New Cross.
+Eric's goods are handled at the Old Kent Road yard (SE1), 1–2 miles away.
+
+| Field | Detail |
+|-------|--------|
+| Address | ⬜ to confirm |
+| Status | ⬜ let / vacant / being prepared |
+| Tenants | ⬜ |
+| Furnishing | Fridge £379.05 bought 3 Oct 2026 — see `insights/real-estate/PROPERTY_FURNISHING_LOG.md` |
+
+⬜ **Needs completing:** address, current status, and whether this is the property being
+furnished or just one item bought for it.
+
+---
+
 ## GHANA LAND
+
+### Land paperwork — Lands Department (OPEN)
+
+**Castro**, Lands Department — WhatsApp **+233 24 893 2850** — is locating H's land
+paperwork/documents. Nothing produced yet.
+
+- ⬜ **Ask him only whether there is any update** — H's instruction: no requests for
+  details, copies, plot numbers, fees or timelines.
+- Weekly check-in: cron `a59e3e6ca64a`, Tuesdays 10:00.
+- First ask sent 30/11/26 — messageId `3EB077B1E0A428D4CFF72E`.
+
+### Borkro — two plots (OPEN)
+
+Two plots at Borkro with **someone planting cassava and maize** on them. Matthias left a
+message for that farmer written in the sand; **no reply recorded**.
+
+- Tracking file: `business/construction/Borkro_docs/BORKRO_FIELD_LOG.md`
+- Matthias asked again 30/11/26 — messageId `3EB012189395020A890323`.
+
 
 ---
 
@@ -644,13 +750,31 @@ Rather than removing the ~40+ mature palm trees for 1,500-2,000 GHS, they're bei
 - [ ] Settle gas/electric accounts — confirm no outstanding debt on meters
 
 ### 21 Philip Walk — Peckham Repairs
-- [ ] #1 — Main door lock: top or bottom lock?
-- [ ] #2 — Bath tap: fix dripping
+- [x] #2 — Bath tap dripping — ✅ Patrick fitted new bath tap, 5 Nov (£418)
+- [ ] #1 — Main door lock: top or bottom lock? (same as C3)
 - [ ] #3 — Bathroom sink tap: fix stiff
 - [ ] #4 — Shower curtain hanger rail: fix broken
 - [ ] #5 — Wardrobe pole: check breakage (ask for picture)
-- [ ] #6 — Paint bathroom
+- [ ] #6 — Paint bathroom (same as C5)
 - [ ] #7 — Bedroom window: confirm if working now
+- [ ] **C1 — Front room window doesn't open / rotting** (+ front bay window)
+- [ ] **C2 — Kitchen window not opening**
+- [ ] **C3 — Front door lock not closing properly (have to push hard)**
+- [ ] **C4 — Washing machine motor** ⚠️ **NOT in Costa's revised brief** — confirm with H whether it's dropped or missed
+- [ ] **C5 — Bathroom door doesn't lock — new lock needed, plus paint** → now with **Costa**
+- [x] **Message Costa (07917 459373)** ✅ SENT then REVISED by H — Costa to do ALL the work,
+      cheaply and ASAP. One price for the job + when he can get there.
+- [x] **Message Patrick (07450 783070)** ✅ SENT 30/11/26 — messageId 3EB02CC7515A9172C5B3F7.
+      Patrick is **abroad**: asked when he's back, whether he can do the jobs, or if he has
+      someone reliable to put on them.
+- [ ] **Call Southwark Council** — open repair request for the front bay window (Plan B)
+
+### Norwood Garage — Eric → Vivian
+- [ ] Eric: sort goods at Old Kent Road yard / garage
+- [ ] Eric: show Vivian the goods (through Eric only)
+- [ ] Eric: complete sale, give up garage
+- [ ] Vivian: takes over the rent
+- [ ] Hughie: garage rent up to date — £120 paid 25 Nov
 
 ### 14/Croydon
 - [ ] Mortgage arrangement — £500 paid

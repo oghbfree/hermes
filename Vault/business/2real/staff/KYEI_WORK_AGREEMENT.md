@@ -4,9 +4,9 @@
 **Recorded:** 18/11/26 (Wed) — H supplied the arrangement in session.
 **Owner sign-off:** H (Oman Herbert-Blankson).
 
-> ⚠️ **Still to confirm (do NOT assume these):** pay rate · pay currency · payment day ·
-> scope of duties · formal start date. Only the SCHEDULE is confirmed so far. Nothing in this
-> file should be used to calculate a wage until H gives a rate.
+> ✅ **CONFIRMED by H, 1 Dec 2026:** pay rate **GH₵ 600/month**, and the schedule below
+> (16 h/wk). Both are now agreed figures, not assumptions.
+> Still open: **payment day** and **payment method**.
 
 ---
 

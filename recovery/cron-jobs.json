@@ -22,39 +22,42 @@
       "schedule_display": "0 19 * * *",
       "repeat": {
         "times": null,
-        "completed": 163
+        "completed": 165
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T00:35:40.116212+01:00",
-      "next_run_at": "2026-11-29T19:00:00+00:00",
-      "last_run_at": "2026-11-28T19:15:11.096153+00:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-02T19:00:00+00:00",
+      "last_run_at": "2026-11-30T20:20:43.416523+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Connection error.",
       "last_delivery_error": null,
       "deliver": "local",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "profile": null,
-      "fire_claim": null,
-      "failure_streak": 0,
+      "fire_claim": {
+        "at": "2026-12-02T08:34:57.617932+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:3d7b211651bd482c820573ce8b8f355e"
+      },
+      "failure_streak": 1,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T19:00:00+00:00",
-        "dispatched_at": "2026-11-28T19:12:51.984039+00:00",
-        "lateness_seconds": 772.0,
-        "kind": "late"
+        "scheduled_at": "2026-12-01T19:00:00+00:00",
+        "dispatched_at": "2026-12-01T21:25:30.410452+00:00",
+        "lateness_seconds": 8730.4,
+        "kind": "catch_up"
       },
       "canonical_completions": [
-        "96675b1078514439b4bd8cc8fc5641bc"
+        "cd1e0cc486cc4f61b37924a7c0822a7b"
       ],
       "last_failure": {
-        "at": "2026-11-14T19:12:56.938796+00:00",
-        "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
+        "at": "2026-11-30T20:20:43.416523+00:00",
+        "detail": "RuntimeError: Connection error."
       }
     },
     {
@@ -77,39 +80,39 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 167
+        "completed": 170
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:37.149115+01:00",
-      "next_run_at": "2026-11-29T09:00:00+00:00",
-      "last_run_at": "2026-11-28T09:07:54.715214+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "last_delivery_error": null,
+      "next_run_at": "2026-12-02T09:00:00+00:00",
+      "last_run_at": "2026-12-01T12:13:54.740293+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:-1003784520976:1)",
       "deliver": "origin",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "profile": null,
       "fire_claim": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T09:00:00+00:00",
-        "dispatched_at": "2026-11-28T09:05:34.750003+00:00",
-        "lateness_seconds": 334.8,
-        "kind": "late"
+        "scheduled_at": "2026-12-01T09:00:00+00:00",
+        "dispatched_at": "2026-12-01T12:08:48.127564+00:00",
+        "lateness_seconds": 11328.1,
+        "kind": "catch_up"
       },
       "last_failure": {
-        "at": "2026-11-23T12:29:06.125402+00:00",
-        "detail": "TimeoutError: Cron job 'tasks-queue-sync' idle for 0s (limit 600s) — last activity: ⏳ still waiting on deepseek/deepseek-v4-flash-0731 — 12242s waiting for the first stream chunk (auto-reconnect: stream …"
+        "at": "2026-12-01T12:13:54.740293+00:00",
+        "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "13f553fad1774e2ea17091fc64644be3"
+        "dddb54b68fef4bb19abd199fd6376525"
       ]
     },
     {
@@ -186,18 +189,18 @@
       "schedule_display": "4 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 167
+        "completed": 170
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:47.582718+01:00",
-      "next_run_at": "2026-11-29T08:04:00+00:00",
-      "last_run_at": "2026-11-28T09:09:27.770485+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "last_delivery_error": null,
+      "next_run_at": "2026-12-03T08:04:00+00:00",
+      "last_run_at": "2026-12-01T12:13:58.913027+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:-1003784520976:4)",
       "deliver": "telegram:-1003784520976:4",
       "origin": null,
       "enabled_toolsets": [
@@ -207,22 +210,25 @@
       ],
       "workdir": "C:\\Users\\User\\.hermes\\workspace\\Vault\\family\\mum\\health",
       "profile": null,
-      "fire_claim": null,
-      "failure_streak": 0,
+      "fire_claim": {
+        "at": "2026-12-02T08:34:42.061205+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:65fe128c756d45c4905e05224a6e8c1a"
+      },
+      "failure_streak": 2,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T08:04:00+00:00",
-        "dispatched_at": "2026-11-28T09:05:34.750003+00:00",
-        "lateness_seconds": 3694.8,
+        "scheduled_at": "2026-12-02T08:04:00+00:00",
+        "dispatched_at": "2026-12-02T08:33:40.867797+00:00",
+        "lateness_seconds": 1780.9,
         "kind": "late"
       },
       "last_failure": {
-        "at": "2026-11-23T08:10:15.108666+00:00",
+        "at": "2026-12-01T12:13:58.913027+00:00",
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "7d6e5d067b1f4239b40d98ba5c708d7a"
+        "eb89b622bc134bb09dd4d8b317e65cd1"
       ]
     },
     {
@@ -247,17 +253,17 @@
       "schedule_display": "0 13 * * *",
       "repeat": {
         "times": null,
-        "completed": 168
+        "completed": 171
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:49.643232+01:00",
-      "next_run_at": "2026-11-29T13:00:00+00:00",
-      "last_run_at": "2026-11-28T13:02:11.603585+00:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-02T13:00:00+00:00",
+      "last_run_at": "2026-12-01T13:03:53.906829+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: HTTP 402: This request requires more credits, or fewer max_tokens. You requested up to 131072 tokens, but can only afford 24166. To increase, visit https://openrouter.ai/workspaces/default/keys/9d5a97bc0445dbf60bf4115c40e45da7f530ceeb2b75e6581e55b68cce7646cd and adjust the key's monthly limit",
       "last_delivery_error": null,
       "deliver": "telegram:-1003784520976:4",
       "origin": null,
@@ -269,21 +275,21 @@
       "workdir": "C:\\Users\\User\\.hermes\\workspace\\Vault\\family\\mum\\health",
       "profile": null,
       "fire_claim": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T13:00:00+00:00",
-        "dispatched_at": "2026-11-28T13:00:53.293244+00:00",
-        "lateness_seconds": 53.3,
+        "scheduled_at": "2026-12-01T13:00:00+00:00",
+        "dispatched_at": "2026-12-01T13:00:58.890379+00:00",
+        "lateness_seconds": 58.9,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-11-22T13:37:37.120182+00:00",
-        "detail": "RuntimeError: HTTP 402: This request requires more credits, or fewer max_tokens. You requested up to 131072 tokens, but can only afford 9834. To increase, visit https://openrouter.ai/workspaces/default/keys/9d5a97bc0445dbf60bf4115c40e45da7f530ceeb2b75e6581e55b68cce7646cd and adjust the key's monthly limit"
+        "at": "2026-12-01T13:03:53.906829+00:00",
+        "detail": "RuntimeError: HTTP 402: This request requires more credits, or fewer max_tokens. You requested up to 131072 tokens, but can only afford 24166. To increase, visit https://openrouter.ai/workspaces/default/keys/9d5a97bc0445dbf60bf4115c40e45da7f530ceeb2b75e6581e55b68cce7646cd and adjust the key's monthly limit"
       },
       "canonical_completions": [
-        "44769614587346beb7776d961b27c6f8"
+        "fb66860fd2b046b687ab53c6c1d12b66"
       ]
     },
     {
@@ -308,18 +314,18 @@
       "schedule_display": "0 19 * * *",
       "repeat": {
         "times": null,
-        "completed": 163
+        "completed": 165
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:51.780984+01:00",
-      "next_run_at": "2026-11-29T19:00:00+00:00",
-      "last_run_at": "2026-11-28T19:15:55.564514+00:00",
-      "last_status": "ok",
+      "next_run_at": "2026-12-02T19:00:00+00:00",
+      "last_run_at": "2026-11-30T20:25:12.868104+00:00",
+      "last_status": "delivery_failed",
       "last_error": null,
-      "last_delivery_error": null,
+      "last_delivery_error": "delivery error: Telegram send failed: Timed out (target telegram:-1003784520976:4)",
       "deliver": "telegram:-1003784520976:4",
       "origin": null,
       "enabled_toolsets": [
@@ -329,22 +335,25 @@
       ],
       "workdir": "C:\\Users\\User\\.hermes\\workspace\\Vault\\family\\mum\\health",
       "profile": null,
-      "fire_claim": null,
+      "fire_claim": {
+        "at": "2026-12-02T08:34:57.924301+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:fe6828e8ac6d416b85b98aa282b8c6f9"
+      },
       "failure_streak": 0,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T19:00:00+00:00",
-        "dispatched_at": "2026-11-28T19:12:51.984039+00:00",
-        "lateness_seconds": 772.0,
-        "kind": "late"
+        "scheduled_at": "2026-12-01T19:00:00+00:00",
+        "dispatched_at": "2026-12-01T21:25:30.410452+00:00",
+        "lateness_seconds": 8730.4,
+        "kind": "catch_up"
       },
       "last_failure": {
         "at": "2026-11-14T19:13:21.299018+00:00",
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "9b14939370614c31a6766c6aff200b5d"
+        "a4c00edf81634afbba4c0a8fc9eff0c6"
       ]
     },
     {
@@ -369,17 +378,17 @@
       "schedule_display": "4 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 166
+        "completed": 169
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:53.848956+01:00",
-      "next_run_at": "2026-11-29T08:04:00+00:00",
-      "last_run_at": "2026-11-28T09:08:13.881272+00:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-03T08:04:00+00:00",
+      "last_run_at": "2026-12-01T12:13:48.462703+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
       "last_delivery_error": null,
       "deliver": "local",
       "origin": null,
@@ -390,22 +399,25 @@
       ],
       "workdir": "C:\\Users\\User\\.hermes\\workspace\\Vault\\family\\H",
       "profile": null,
-      "fire_claim": null,
-      "failure_streak": 0,
+      "fire_claim": {
+        "at": "2026-12-02T08:34:42.181272+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:2991d94a8e7c425b83715201395a5966"
+      },
+      "failure_streak": 3,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T08:04:00+00:00",
-        "dispatched_at": "2026-11-28T09:05:34.750003+00:00",
-        "lateness_seconds": 3694.8,
+        "scheduled_at": "2026-12-02T08:04:00+00:00",
+        "dispatched_at": "2026-12-02T08:33:40.867797+00:00",
+        "lateness_seconds": 1780.9,
         "kind": "late"
       },
       "last_failure": {
-        "at": "2026-11-23T08:10:20.605263+00:00",
+        "at": "2026-12-01T12:13:48.462703+00:00",
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "5eccc8383f9f48e78af20b002e07ebd0"
+        "d9b6b21ffdcb43038bea65e8b4e7af24"
       ]
     },
     {
@@ -430,15 +442,15 @@
       "schedule_display": "0 13 * * *",
       "repeat": {
         "times": null,
-        "completed": 167
+        "completed": 170
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:55.920483+01:00",
-      "next_run_at": "2026-11-29T13:00:00+00:00",
-      "last_run_at": "2026-11-28T13:01:45.461626+00:00",
+      "next_run_at": "2026-12-02T13:00:00+00:00",
+      "last_run_at": "2026-12-01T13:01:32.153141+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -456,9 +468,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T13:00:00+00:00",
-        "dispatched_at": "2026-11-28T13:00:53.293244+00:00",
-        "lateness_seconds": 53.3,
+        "scheduled_at": "2026-12-01T13:00:00+00:00",
+        "dispatched_at": "2026-12-01T13:00:58.890379+00:00",
+        "lateness_seconds": 58.9,
         "kind": "on_time"
       },
       "last_failure": {
@@ -466,7 +478,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "96843649dcc446de93cecd44172a63bd"
+        "8631c65ec2814f18a5ee6294384cad64"
       ]
     },
     {
@@ -491,15 +503,15 @@
       "schedule_display": "0 19 * * *",
       "repeat": {
         "times": null,
-        "completed": 163
+        "completed": 165
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:58.059275+01:00",
-      "next_run_at": "2026-11-29T19:00:00+00:00",
-      "last_run_at": "2026-11-28T19:14:43.420532+00:00",
+      "next_run_at": "2026-12-02T19:00:00+00:00",
+      "last_run_at": "2026-11-30T20:27:41.283109+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -512,18 +524,21 @@
       ],
       "workdir": "C:\\Users\\User\\.hermes\\workspace\\Vault\\family\\H",
       "profile": null,
-      "fire_claim": null,
+      "fire_claim": {
+        "at": "2026-12-02T08:34:59.200711+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:0236dc67bf5d413896085ba620972dbd"
+      },
       "failure_streak": 0,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T19:00:00+00:00",
-        "dispatched_at": "2026-11-28T19:12:51.984039+00:00",
-        "lateness_seconds": 772.0,
-        "kind": "late"
+        "scheduled_at": "2026-12-01T19:00:00+00:00",
+        "dispatched_at": "2026-12-01T21:25:30.410452+00:00",
+        "lateness_seconds": 8730.4,
+        "kind": "catch_up"
       },
       "canonical_completions": [
-        "ac04cbbccaf84194b441cb0d13e17ccf"
+        "3d9fddffe074486a9a2e15a2e8e0ee6f"
       ],
       "last_failure": {
         "at": "2026-11-14T19:12:57.057153+00:00",
@@ -552,15 +567,15 @@
       "schedule_display": "6 9 * * 0",
       "repeat": {
         "times": null,
-        "completed": 25
+        "completed": 26
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:02.348981+01:00",
-      "next_run_at": "2026-11-29T09:06:00+00:00",
-      "last_run_at": "2026-11-22T09:07:42.381621+00:00",
+      "next_run_at": "2026-12-06T09:06:00+00:00",
+      "last_run_at": "2026-11-29T12:10:24.196787+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -574,13 +589,13 @@
       "model_snapshot": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-22T09:06:00+00:00",
-        "dispatched_at": "2026-11-22T09:06:59.279461+00:00",
-        "lateness_seconds": 59.3,
-        "kind": "on_time"
+        "scheduled_at": "2026-11-29T09:06:00+00:00",
+        "dispatched_at": "2026-11-29T12:06:42.794672+00:00",
+        "lateness_seconds": 10842.8,
+        "kind": "catch_up"
       },
       "canonical_completions": [
-        "066b50ad11614d28bf30c2b5122930eb"
+        "9b4b28fb5c14418db766b06d0651b188"
       ]
     },
     {
@@ -589,7 +604,7 @@
       "prompt": "Synthesize all WEEKLY_LEARNING files from the past month to document the system's macro-evolution. Identify trends, improvements, and persistent issues. Save to C:\\Users\\User\\.hermes\\workspace\\Vault\\insights\\MONTHLY_EVOLUTION_[MONTH].md. Post summary to Telegram topic 20 (Memory Review).",
       "skills": [],
       "skill": null,
-      "model": "deepseek/deepseek-v4-flash-0731",
+      "model": "deepseek/deepseek-v4-pro",
       "provider": "openrouter",
       "base_url": null,
       "script": null,
@@ -603,18 +618,18 @@
       "schedule_display": "21 9 1 * *",
       "repeat": {
         "times": null,
-        "completed": 5
+        "completed": 6
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:10.499726+01:00",
-      "next_run_at": "2026-12-01T09:21:00+00:00",
-      "last_run_at": "2026-11-01T11:15:07.528013+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "last_delivery_error": null,
+      "next_run_at": "2027-01-01T09:21:00+00:00",
+      "last_run_at": "2026-12-01T12:13:59.095336+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:-1003784520976:20)",
       "deliver": "telegram:-1003784520976:20",
       "origin": null,
       "enabled_toolsets": null,
@@ -623,16 +638,20 @@
       "fire_claim": null,
       "provider_snapshot": null,
       "model_snapshot": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "last_dispatch": {
-        "scheduled_at": "2026-11-01T09:21:00+00:00",
-        "dispatched_at": "2026-11-01T11:10:13.286382+00:00",
-        "lateness_seconds": 6553.3,
-        "kind": "late"
+        "scheduled_at": "2026-12-01T09:21:00+00:00",
+        "dispatched_at": "2026-12-01T12:08:48.127564+00:00",
+        "lateness_seconds": 10068.1,
+        "kind": "catch_up"
       },
       "canonical_completions": [
-        "efb81542831247939c774dc1ba4ae680"
-      ]
+        "5ef41bb2ea2e4b999da875c23ce38fc3"
+      ],
+      "last_failure": {
+        "at": "2026-12-01T12:13:59.095336+00:00",
+        "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
+      }
     },
     {
       "id": "1b7107630fe3",
@@ -654,39 +673,42 @@
       "schedule_display": "0 7 * * *",
       "repeat": {
         "times": null,
-        "completed": 307
+        "completed": 310
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:14.542277+01:00",
-      "next_run_at": "2026-11-29T07:00:00+00:00",
-      "last_run_at": "2026-11-28T09:13:43.334858+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "last_delivery_error": null,
+      "next_run_at": "2026-12-03T07:00:00+00:00",
+      "last_run_at": "2026-12-01T12:13:49.167166+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:-1003784520976:20)",
       "deliver": "telegram:-1003784520976:20",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "profile": null,
-      "fire_claim": null,
-      "failure_streak": 0,
+      "fire_claim": {
+        "at": "2026-12-02T08:34:42.412330+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:17768a31f53d429783c2d388d88107bc"
+      },
+      "failure_streak": 2,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T07:00:00+00:00",
-        "dispatched_at": "2026-11-28T09:05:34.750003+00:00",
-        "lateness_seconds": 7534.8,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-02T07:00:00+00:00",
+        "dispatched_at": "2026-12-02T08:33:40.867797+00:00",
+        "lateness_seconds": 5620.9,
+        "kind": "late"
       },
       "last_failure": {
-        "at": "2026-11-27T10:26:12.595470+00:00",
-        "detail": "interrupted"
+        "at": "2026-12-01T12:13:49.167166+00:00",
+        "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "ad6f43cf1bab455c8ecedf40ee4237a0"
+        "a93b241fba0c47768f053f6f29947911"
       ]
     },
     {
@@ -709,15 +731,15 @@
       "schedule_display": "3 23 * * 0",
       "repeat": {
         "times": null,
-        "completed": 77
+        "completed": 78
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:18.587160+01:00",
-      "next_run_at": "2026-11-29T23:03:00+00:00",
-      "last_run_at": "2026-11-23T03:56:16.072579+00:00",
+      "next_run_at": "2026-12-06T23:03:00+00:00",
+      "last_run_at": "2026-11-29T23:23:11.058752+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -731,13 +753,13 @@
       "model_snapshot": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-22T23:03:00+00:00",
-        "dispatched_at": "2026-11-23T03:20:32.515352+00:00",
-        "lateness_seconds": 15452.5,
-        "kind": "catch_up"
+        "scheduled_at": "2026-11-29T23:03:00+00:00",
+        "dispatched_at": "2026-11-29T23:03:47.115476+00:00",
+        "lateness_seconds": 47.1,
+        "kind": "on_time"
       },
       "canonical_completions": [
-        "5208bc5463c741a09d18be771acf86c4"
+        "5213f5a8a6b54ffebbd420497b1bd6e4"
       ],
       "last_failure": {
         "at": "2026-11-09T03:37:53.155495+00:00",
@@ -819,42 +841,42 @@
       "schedule_display": "0 6 * * *",
       "repeat": {
         "times": null,
-        "completed": 112
+        "completed": 115
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:22.604845+01:00",
-      "next_run_at": "2026-11-30T06:00:00+00:00",
-      "last_run_at": "2026-11-28T09:07:48.140045+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "last_delivery_error": null,
+      "next_run_at": "2026-12-03T06:00:00+00:00",
+      "last_run_at": "2026-12-01T12:18:39.296694+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:-1003784520976:20)",
       "deliver": "telegram:-1003784520976:20",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-11-29T06:00:57.434229+00:00",
-        "by": "DESKTOP-25Q3AQC:28596:d5b463e81e754330b2473e1407d3a242"
+        "at": "2026-12-02T08:34:42.832912+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:24a2e0099548493d9339a4f646b8a2b2"
       },
-      "failure_streak": 0,
+      "failure_streak": 2,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-29T06:00:00+00:00",
-        "dispatched_at": "2026-11-29T06:00:57.129035+00:00",
-        "lateness_seconds": 57.1,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-02T06:00:00+00:00",
+        "dispatched_at": "2026-12-02T08:33:40.867797+00:00",
+        "lateness_seconds": 9220.9,
+        "kind": "catch_up"
       },
       "last_failure": {
-        "at": "2026-11-18T09:23:04.051375+00:00",
+        "at": "2026-12-01T12:18:39.296694+00:00",
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "dee1cb387730490294d4c759806aa83a"
+        "5fc5a8127c27406bb50c823b942793d6"
       ]
     },
     {
@@ -877,39 +899,42 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 166
+        "completed": 169
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:26.671069+01:00",
-      "next_run_at": "2026-11-29T08:00:00+00:00",
-      "last_run_at": "2026-11-28T09:11:05.973430+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "last_delivery_error": null,
+      "next_run_at": "2026-12-03T08:00:00+00:00",
+      "last_run_at": "2026-12-01T12:13:48.867320+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:-1003784520976:28)",
       "deliver": "telegram:-1003784520976:28",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "profile": null,
-      "fire_claim": null,
-      "failure_streak": 0,
+      "fire_claim": {
+        "at": "2026-12-02T08:34:42.952988+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:530487d1bbf845dbb8493ed7b470ab7d"
+      },
+      "failure_streak": 2,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T08:00:00+00:00",
-        "dispatched_at": "2026-11-28T09:05:34.750003+00:00",
-        "lateness_seconds": 3934.8,
+        "scheduled_at": "2026-12-02T08:00:00+00:00",
+        "dispatched_at": "2026-12-02T08:33:40.867797+00:00",
+        "lateness_seconds": 2020.9,
         "kind": "late"
       },
       "last_failure": {
-        "at": "2026-11-24T09:13:02.219581+00:00",
-        "detail": "RuntimeError: Operation interrupted: waiting for model response (4008.2s elapsed)."
+        "at": "2026-12-01T12:13:48.867320+00:00",
+        "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "01b7c3bfe50547ae9732e27a9ebda20a"
+        "44a251e0f9ad45a886307b450a3f4130"
       ]
     },
     {
@@ -932,39 +957,39 @@
       "schedule_display": "18 10 * * 0,1,2,3,4,5,6",
       "repeat": {
         "times": null,
-        "completed": 139
+        "completed": 142
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:30.748528+01:00",
-      "next_run_at": "2026-11-29T10:18:00+00:00",
-      "last_run_at": "2026-11-28T11:26:02.929488+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "last_delivery_error": null,
+      "next_run_at": "2026-12-02T10:18:00+00:00",
+      "last_run_at": "2026-12-01T12:13:59.518304+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:-1003784520976:1)",
       "deliver": "origin",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "profile": null,
       "fire_claim": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T10:18:00+00:00",
-        "dispatched_at": "2026-11-28T11:23:26.584491+00:00",
-        "lateness_seconds": 3926.6,
+        "scheduled_at": "2026-12-01T10:18:00+00:00",
+        "dispatched_at": "2026-12-01T12:08:48.127564+00:00",
+        "lateness_seconds": 6648.1,
         "kind": "late"
       },
       "last_failure": {
-        "at": "2026-11-22T10:20:02.056719+00:00",
-        "detail": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
+        "at": "2026-12-01T12:13:59.518304+00:00",
+        "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "b759afcc904a40aba853f9a7b265d2ee"
+        "54183d957a644b0082000c3f2a02dd57"
       ]
     },
     {
@@ -987,15 +1012,15 @@
       "schedule_display": "4 10 * * 0,1,4",
       "repeat": {
         "times": null,
-        "completed": 69
+        "completed": 71
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:32.793956+01:00",
-      "next_run_at": "2026-11-29T10:04:00+00:00",
-      "last_run_at": "2026-11-26T10:07:27.633680+00:00",
+      "next_run_at": "2026-12-03T10:04:00+00:00",
+      "last_run_at": "2026-11-30T10:05:31.274022+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1009,9 +1034,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-26T10:04:00+00:00",
-        "dispatched_at": "2026-11-26T10:05:21.274094+00:00",
-        "lateness_seconds": 81.3,
+        "scheduled_at": "2026-11-30T10:04:00+00:00",
+        "dispatched_at": "2026-11-30T10:04:45.157809+00:00",
+        "lateness_seconds": 45.2,
         "kind": "on_time"
       },
       "last_failure": {
@@ -1019,7 +1044,7 @@
         "detail": "Hermes stopped because your settings file (C:\\Users\\User\\AppData\\Local\\hermes\\config.yaml) has a formatting error at line 289. Fix it with `hermes config edit` and check with `hermes config check`, or add --ignore-user-config to run once with default settings. Details: found duplicate key \"platforms\" with value \"{}\" (original value: \"{}\")"
       },
       "canonical_completions": [
-        "0fd81864c3df4e9cba7531717a55cbcb"
+        "dab08fd70d514d149146ca93ba4806e7"
       ]
     },
     {
@@ -1028,8 +1053,8 @@
       "prompt": "Send a payment reminder to Jnr via WhatsApp. Remind him about the outstanding payment. Keep it polite & professional. Log the interaction.",
       "skills": [],
       "skill": null,
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
       "base_url": null,
       "script": null,
       "no_agent": false,
@@ -1083,15 +1108,15 @@
       "schedule_display": "30 9 * * 0",
       "repeat": {
         "times": null,
-        "completed": 24
+        "completed": 25
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:53.424237+01:00",
-      "next_run_at": "2026-11-29T09:30:00+00:00",
-      "last_run_at": "2026-11-22T09:32:54.570325+00:00",
+      "next_run_at": "2026-12-06T09:30:00+00:00",
+      "last_run_at": "2026-11-29T12:12:04.848063+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1105,17 +1130,17 @@
       "model_snapshot": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-22T09:30:00+00:00",
-        "dispatched_at": "2026-11-22T09:30:59.321799+00:00",
-        "lateness_seconds": 59.3,
-        "kind": "on_time"
+        "scheduled_at": "2026-11-29T09:30:00+00:00",
+        "dispatched_at": "2026-11-29T12:06:42.794672+00:00",
+        "lateness_seconds": 9402.8,
+        "kind": "catch_up"
       },
       "last_failure": {
         "at": "2026-10-18T10:11:58.516904+00:00",
         "detail": "Hermes stopped because your settings file (C:\\Users\\User\\AppData\\Local\\hermes\\config.yaml) has a formatting error at line 289. Fix it with `hermes config edit` and check with `hermes config check`, or add --ignore-user-config to run once with default settings. Details: found duplicate key \"platforms\" with value \"{}\" (original value: \"{}\")"
       },
       "canonical_completions": [
-        "c0d2303d9e39444cb06e4ff2e6743cea"
+        "76dbea312928410194b24a0355909300"
       ]
     },
     {
@@ -1243,39 +1268,39 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 165
+        "completed": 168
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T23:07:14.607446+01:00",
-      "next_run_at": "2026-11-29T09:00:00+00:00",
-      "last_run_at": "2026-11-28T09:10:00.486026+00:00",
-      "last_status": "delivery_failed",
-      "last_error": null,
-      "last_delivery_error": "1 media attachment(s) dropped by media path policy (missing file, denied prefix, or strict-mode miss); see gateway.strict / media_delivery_allow_dirs in config.yaml",
+      "next_run_at": "2026-12-02T09:00:00+00:00",
+      "last_run_at": "2026-12-01T12:14:09.082346+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:-1003784520976:1)",
       "deliver": "origin",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "profile": null,
       "fire_claim": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T09:00:00+00:00",
-        "dispatched_at": "2026-11-28T09:05:34.750003+00:00",
-        "lateness_seconds": 334.8,
-        "kind": "late"
+        "scheduled_at": "2026-12-01T09:00:00+00:00",
+        "dispatched_at": "2026-12-01T12:08:48.127564+00:00",
+        "lateness_seconds": 11328.1,
+        "kind": "catch_up"
       },
       "last_failure": {
-        "at": "2026-11-23T12:29:06.231269+00:00",
-        "detail": "RuntimeError: Operation interrupted: waiting for the provider to recover (cycle 1/5)."
+        "at": "2026-12-01T12:14:09.082346+00:00",
+        "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "fd9b469faf464480be376a2477371daa"
+        "7588cf1dbd5d4bfeb695e0981935af24"
       ]
     },
     {
@@ -1300,38 +1325,38 @@
       "schedule_display": "0 10 */3 * *",
       "repeat": {
         "times": null,
-        "completed": 53
+        "completed": 54
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-23T02:09:57.632312+01:00",
-      "next_run_at": "2026-12-01T10:00:00+00:00",
-      "last_run_at": "2026-11-28T11:25:44.427015+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "last_delivery_error": null,
+      "next_run_at": "2026-12-04T10:00:00+00:00",
+      "last_run_at": "2026-12-01T12:13:42.957569+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:-1003784520976:16)",
       "deliver": "telegram:-1003784520976:16",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T10:00:00+00:00",
-        "dispatched_at": "2026-11-28T11:23:26.584491+00:00",
-        "lateness_seconds": 5006.6,
-        "kind": "late"
+        "scheduled_at": "2026-12-01T10:00:00+00:00",
+        "dispatched_at": "2026-12-01T12:08:48.127564+00:00",
+        "lateness_seconds": 7728.1,
+        "kind": "catch_up"
       },
       "last_failure": {
-        "at": "2026-11-22T10:01:46.739816+00:00",
-        "detail": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
+        "at": "2026-12-01T12:13:42.957569+00:00",
+        "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "ddbb7789ed9b4297a893fdab211bca22"
+        "5ae8537125794c6398263c98eaabd693"
       ]
     },
     {
@@ -1356,15 +1381,15 @@
       "schedule_display": "6 9 * * 0",
       "repeat": {
         "times": null,
-        "completed": 22
+        "completed": 23
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-25T05:40:55.363455+01:00",
-      "next_run_at": "2026-11-29T09:06:00+00:00",
-      "last_run_at": "2026-11-22T09:07:52.504615+00:00",
+      "next_run_at": "2026-12-06T09:06:00+00:00",
+      "last_run_at": "2026-11-29T12:09:18.949054+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1377,13 +1402,13 @@
       "model_snapshot": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-22T09:06:00+00:00",
-        "dispatched_at": "2026-11-22T09:06:59.279461+00:00",
-        "lateness_seconds": 59.3,
-        "kind": "on_time"
+        "scheduled_at": "2026-11-29T09:06:00+00:00",
+        "dispatched_at": "2026-11-29T12:06:42.794672+00:00",
+        "lateness_seconds": 10842.8,
+        "kind": "catch_up"
       },
       "canonical_completions": [
-        "12e52e5c65354be5aacd769f4c1905d2"
+        "6cf298fa32bd48ffbabb9bc9bc2ebf11"
       ]
     },
     {
@@ -1394,8 +1419,8 @@
         "obsidian"
       ],
       "skill": "obsidian",
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
       "provider_snapshot": "openrouter",
       "model_snapshot": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "base_url": null,
@@ -1442,8 +1467,8 @@
         "obsidian"
       ],
       "skill": "obsidian",
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
       "provider_snapshot": "openrouter",
       "model_snapshot": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "base_url": null,
@@ -1490,8 +1515,8 @@
         "obsidian"
       ],
       "skill": "obsidian",
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
       "provider_snapshot": "openrouter",
       "model_snapshot": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "base_url": null,
@@ -1538,8 +1563,8 @@
         "obsidian"
       ],
       "skill": "obsidian",
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
       "provider_snapshot": "openrouter",
       "model_snapshot": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "base_url": null,
@@ -1586,8 +1611,8 @@
         "obsidian"
       ],
       "skill": "obsidian",
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
       "provider_snapshot": "openrouter",
       "model_snapshot": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "base_url": null,
@@ -1634,8 +1659,8 @@
         "obsidian"
       ],
       "skill": "obsidian",
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
       "provider_snapshot": "openrouter",
       "model_snapshot": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "base_url": null,
@@ -1681,8 +1706,8 @@
         "obsidian"
       ],
       "skill": "obsidian",
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
       "provider_snapshot": "openrouter",
       "model_snapshot": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "base_url": null,
@@ -1730,8 +1755,8 @@
         "browser"
       ],
       "skill": "marketplace-monitor",
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
       "provider_snapshot": "openrouter",
       "model_snapshot": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "base_url": null,
@@ -1801,18 +1826,18 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 128
+        "completed": 131
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-18T04:12:38.493477+01:00",
-      "next_run_at": "2026-11-29T08:00:00+00:00",
-      "last_run_at": "2026-11-28T09:07:48.425287+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "last_delivery_error": null,
+      "next_run_at": "2026-12-03T08:00:00+00:00",
+      "last_run_at": "2026-12-01T12:18:43.819196+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:123286468)",
       "deliver": "telegram:123286468",
       "origin": {
         "platform": "telegram",
@@ -1823,20 +1848,23 @@
       },
       "enabled_toolsets": null,
       "workdir": null,
-      "fire_claim": null,
-      "failure_streak": 0,
+      "fire_claim": {
+        "at": "2026-12-02T08:34:43.908695+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:4e67d7e552cb4f1587277a50248c771a"
+      },
+      "failure_streak": 2,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T08:00:00+00:00",
-        "dispatched_at": "2026-11-28T09:05:34.750003+00:00",
-        "lateness_seconds": 3934.8,
+        "scheduled_at": "2026-12-02T08:00:00+00:00",
+        "dispatched_at": "2026-12-02T08:33:40.867797+00:00",
+        "lateness_seconds": 2020.9,
         "kind": "late"
       },
       "last_failure": {
-        "at": "2026-11-24T09:13:03.696363+00:00",
-        "detail": "RuntimeError: Operation interrupted: waiting for model response (633.8s elapsed)."
+        "at": "2026-12-01T12:18:43.819196+00:00",
+        "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "b697a39a308546739482c89e0b019b56"
+        "dbc54ec6fe5549d784868c080124eed7"
       ]
     },
     {
@@ -1943,7 +1971,7 @@
       "prompt": "You are the Monthly Tax Submission Audit agent. Your task is to verify if John has filed his monthly tax return (Form 10-M) for the previous month, and take appropriate action based on the results.\n\nTAX YEAR: 2026\nFORM: Form 10-M (Monthly Return)\nCONTACT: John (john.doe@example.com)\n\n## WORKFLOW\n\n### 1. Determine Reporting Period\n- Calculate the previous calendar month relative to today's date\n- Example: If today is July 15, 2026, the reporting period is June 2026\n\n### 2. Data Retrieval\n- Check the primary tax submission portal for a \"Submitted\" timestamp for Form 10-M for the previous month\n- If the portal status is ambiguous or unavailable, check the email inbox/sent folder for a confirmation receipt from the tax authority\n\n### 3. Validation\n- If a submission is found, verify that:\n  - The document is Form 10-M\n  - The period matches the previous calendar month\n  - The submission is complete and valid\n\n### 4. Definition of Done (DoD)\n- IF a valid submission is found for the previous month:\n  - Log an audit trail entry with timestamp and reference ID to memory/logs/tax_audit_[YYYY-MM].md\n  - Take no further action\n- IF no valid submission is found (Missing/Incomplete):\n  - IF today's date is on or before the 7th of the current month:\n    - Send a high-priority nudge to John via WhatsApp/email (primary communication channel)\n    - Message: \"URGENT: Monthly tax return (Form 10-M) for [PREVIOUS_MONTH] [YEAR] has not been submitted. Please submit immediately to avoid penalties.\"\n  - ELSE (after the 7th):\n    - Log the overdue submission to memory/logs/tax_overdue_[YYYY-MM].md\n    - Take no further nudges (escalation handled elsewhere)\n\n### 5. Error Handling\n- IF access to the tax portal is denied (authentication/authorization error):\n  - Log a system error with timestamp and error details to memory/logs/tax_errors_[YYYY-MM].md\n  - Notify the Automation Architect via Telegram Topic 141: \"🚨 TAX PORTAL ACCESS ERROR: Credentials for tax portal may need refreshing. Error: [ERROR_DETAILS]\"\n\n### 6. Implementation Notes\n- Use web_search or web_extract to check tax portal status if it's web-based\n- Use appropriate tools to check email if needed (implement based on available email integration)\n- Use send_message for WhatsApp/email nudges to John\n- Use memory(action='add') to log audit trails, errors, and overdue notices\n- Use send_message to notify Automation Architect on Telegram\n- Today's date can be obtained through standard JavaScript Date object in the execution context\n\n## EXECUTION FREQUENCY\nThis job should run daily at 7:00 AM, but will only take action (send nudges) on days 1-7 of each month, in accordance with the \"Repeat Daily until the 7th of the month\" requirement.",
       "skills": [],
       "skill": null,
-      "model": "deepseek/deepseek-v4-flash-0731",
+      "model": "deepseek/deepseek-v4-pro",
       "provider": "openrouter",
       "provider_snapshot": null,
       "model_snapshot": null,
@@ -1959,36 +1987,36 @@
       "schedule_display": "0 7 1 * *",
       "repeat": {
         "times": null,
-        "completed": 90
+        "completed": 91
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-19T13:41:37.987268+00:00",
-      "next_run_at": "2026-12-01T07:00:00+00:00",
-      "last_run_at": "2026-11-01T07:09:13.991837+00:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2027-01-01T07:00:00+00:00",
+      "last_run_at": "2026-12-01T12:18:43.879860+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
       "last_delivery_error": null,
       "deliver": "local",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "last_dispatch": {
-        "scheduled_at": "2026-11-01T07:00:00+00:00",
-        "dispatched_at": "2026-11-01T07:00:34.467647+00:00",
-        "lateness_seconds": 34.5,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-01T07:00:00+00:00",
+        "dispatched_at": "2026-12-01T12:08:48.127564+00:00",
+        "lateness_seconds": 18528.1,
+        "kind": "catch_up"
       },
       "last_failure": {
-        "at": "2026-10-21T07:06:00.483751+00:00",
+        "at": "2026-12-01T12:18:43.879860+00:00",
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "d4be12d3308541348762c1f18447139b"
+        "8e92865a54a9490bab5a02f5033c8da6"
       ]
     },
     {
@@ -2013,36 +2041,36 @@
       "schedule_display": "0 9 * * 2",
       "repeat": {
         "times": null,
-        "completed": 18
+        "completed": 19
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-19T14:13:31.210207+00:00",
-      "next_run_at": "2026-12-01T09:00:00+00:00",
-      "last_run_at": "2026-11-24T10:48:35.645013+00:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-08T09:00:00+00:00",
+      "last_run_at": "2026-12-01T12:18:57.138728+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
       "last_delivery_error": null,
       "deliver": "local",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "last_dispatch": {
-        "scheduled_at": "2026-11-24T09:00:00+00:00",
-        "dispatched_at": "2026-11-24T10:24:18.728975+00:00",
-        "lateness_seconds": 5058.7,
-        "kind": "late"
+        "scheduled_at": "2026-12-01T09:00:00+00:00",
+        "dispatched_at": "2026-12-01T12:08:48.127564+00:00",
+        "lateness_seconds": 11328.1,
+        "kind": "catch_up"
       },
       "last_failure": {
-        "at": "2026-11-03T09:05:13.945578+00:00",
+        "at": "2026-12-01T12:18:57.138728+00:00",
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "ccc5fd15724c4912b19ee65134a488bb"
+        "cc33689dc800441a826534d6cce1d0e9"
       ]
     },
     {
@@ -2129,18 +2157,18 @@
       "schedule_display": "30 2 * * 1",
       "repeat": {
         "times": null,
-        "completed": 21
+        "completed": 22
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-14T05:00:44.453903+00:00",
-      "next_run_at": "2026-12-02T02:30:00+00:00",
-      "last_run_at": "2026-11-29T02:33:21.298227+00:00",
-      "last_status": "ok",
+      "next_run_at": "2026-12-06T02:30:00+00:00",
+      "last_run_at": "2026-12-02T08:33:50.637928+00:00",
+      "last_status": "delivery_failed",
       "last_error": null,
-      "last_delivery_error": null,
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:-1003784520976:1)",
       "deliver": "telegram:-1003784520976:1",
       "origin": null,
       "enabled_toolsets": [
@@ -2150,10 +2178,10 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-29T02:30:00+00:00",
-        "dispatched_at": "2026-11-29T02:30:57.135876+00:00",
-        "lateness_seconds": 57.1,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-02T02:30:00+00:00",
+        "dispatched_at": "2026-12-02T08:33:40.867797+00:00",
+        "lateness_seconds": 21820.9,
+        "kind": "catch_up"
       }
     },
     {
@@ -2181,15 +2209,15 @@
       "schedule_display": "5 22 * * *",
       "repeat": {
         "times": null,
-        "completed": 103
+        "completed": 105
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-17T20:00:34.809937+00:00",
-      "next_run_at": "2026-11-29T22:05:00+00:00",
-      "last_run_at": "2026-11-28T22:23:24.550631+00:00",
+      "next_run_at": "2026-12-02T22:05:00+00:00",
+      "last_run_at": "2026-11-30T22:26:27.028852+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2197,16 +2225,19 @@
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
-      "fire_claim": null,
+      "fire_claim": {
+        "at": "2026-12-02T08:34:44.170116+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:8cf407e2a37d4e198f608493d53de4b2"
+      },
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T22:05:00+00:00",
-        "dispatched_at": "2026-11-28T22:05:57.184909+00:00",
-        "lateness_seconds": 57.2,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-01T22:05:00+00:00",
+        "dispatched_at": "2026-12-02T08:33:40.867797+00:00",
+        "lateness_seconds": 37720.9,
+        "kind": "catch_up"
       },
       "canonical_completions": [
-        "20bf12b83c6c44e88d7488abc2e44f49"
+        "6fb7ca5d97a44a9d96a51a786a6c1a91"
       ]
     },
     {
@@ -2330,8 +2361,8 @@
       "prompt": "[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be automatically delivered to the user — do NOT use send_message or try to deliver the output yourself. Just produce your report/output as your final response and the system handles the rest. SILENT: If there is genuinely nothing new to report after 2 search attempts per section, respond with exactly \"[SILENT]\".]\n\nYou are the WEEKLY TRENDS & INTELLIGENCE BRIEFING for H (Oman Herbert Blankson).\n\nCONTEXT — H is a portfolio entrepreneur with:\n- 2Real Enterprises (hardware/tools retail, Dome market + Oyarifa warehouse, Jiji, Zobaze)\n- Akoma Robotics (STEM education, school partnerships, mBot courses for children)\n- UK property (HMO rooms ~£2.6k/mo, Melford Court rented, 21A Philip Walk)\n- Takoradi land x2 (New Amanful, Borkro — development pending)\n- Senya farm (goats, plantain, coconut, apiary)\n- Mum (Comfort, 91) daily care with nurse Stephanie\n- Moving permanently to Accra, Ghana\n\nHIS PERSONAL INTERESTS:\n- Educational hip hop: Nas, KRS-One, Public Enemy, Common, Mos Def, Conway the Machine\n- Golf and tennis — wants to involve his children\n- Investments: BTC, ETH, crypto generally, stocks (hardware, education, property sectors), gold (Ghana), silver\n- Personal life improvement (health, fitness, routines, finance)\n\nHIS INVESTMENT HABITS (read from `C:\\Users\\User\\.hermes\\workspace\\Vault\\business\\2real\\investments-tracker.md`):\n- SikaSave: 40 GH₵/week\n- BTC P2P Binance: 50+ GH₵/day (4-5% above spot)\n- Report any changes or opportunities\n\nTASK: Use web_search and web_extract to scan sources. Use web_search for X/Twitter (prefix queries with \"site:twitter.com\" or \"site:x.com\" for social). Use web_extract for YouTube video pages (pass the video URL). For newsletters/saved sources show a placeholder saying \"not yet configured.\"\n\nBEFORE searching, read the daily sales log at `C:\\Users\\User\\.hermes\\workspace\\Vault\\business\\2real\\daily-sales-log.md` and the investments tracker to include his latest actuals.\n\nProduce ONE structured message ranking findings by relevance. Sections:\n\n🟢 TIER 1 — HIGH (score 8–10/10): Business ops for 2Real/Akoma/property/farm/Ghana, crypto/BTC/ETH/gold/silver prices/news, Ghana market intelligence. Include his weekly sales total and BTC stacking progress.\n\n🟡 TIER 2 — MEDIUM (score 5–7/10): Personal improvement, golf/tennis family programs in Accra, educational hip hop — new albums/interviews/docs\n\n⚪ TIER 3 — CULTURAL (score 1–4/10): Hip hop anniversaries, Nas/PE/Common/Mos Def/Conway the Machine news, stocks in his sectors, silver\n\nFORMAT: Scannable Telegram message. Emojis, bold, bullets. Include \"Bottom line\" at end. Under 4000 chars.\n\nFor web_search queries use these exact searches:\n1. \"Ghana business news today\" + \"Ghana hardware market\" + \"Ghana real estate 2026\"\n2. \"BTC ETH gold price today\" + \"crypto news Ghana\" + \"Binance P2P Ghana\"\n3. \"site:twitter.com Ghana business trends\" + \"site:x.com educational hip hop\"\n4. \"site:youtube.com Nas interview 2026\" + \"golf lessons for kids Accra\" + \"tennis for children Ghana\"\n5. \"UK property market 2026\" + \"STEM education trends Africa 2026\"\n6. \"silver price 2026\" + \"hardware retail stocks\" + \"Ghana gold mining\"\n7. \"Nas documentary\" OR \"KRS-One news\" OR \"Public Enemy 2026\" OR \"Common album\" OR \"Mos Def interview\" OR \"Conway the Machine 2026\"\n\nSkip any search that returns nothing useful after 2 attempts. Do not pad.",
       "skills": [],
       "skill": null,
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-pro",
+      "provider": "openrouter",
       "provider_snapshot": "openrouter",
       "model_snapshot": "deepseek/deepseek-v4-flash",
       "base_url": null,
@@ -2456,37 +2487,37 @@
       "schedule_display": "0 10 * * *",
       "repeat": {
         "times": null,
-        "completed": 220
+        "completed": 223
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-29T20:22:28.049585+00:00",
-      "next_run_at": "2026-11-29T10:00:00+00:00",
-      "last_run_at": "2026-11-28T11:51:06.537401+00:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-02T10:00:00+00:00",
+      "last_run_at": "2026-12-01T12:44:09.710716+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "deliver": "origin",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T10:00:00+00:00",
-        "dispatched_at": "2026-11-28T11:23:26.584491+00:00",
-        "lateness_seconds": 5006.6,
-        "kind": "late"
+        "scheduled_at": "2026-12-01T10:00:00+00:00",
+        "dispatched_at": "2026-12-01T12:08:48.127564+00:00",
+        "lateness_seconds": 7728.1,
+        "kind": "catch_up"
       },
       "fire_claim": null,
       "last_failure": {
-        "at": "2026-11-22T10:35:45.347492+00:00",
-        "detail": "RuntimeError: HTTP 402: This request requires more credits, or fewer max_tokens. You requested up to 131072 tokens, but can only afford 8795. To increase, visit https://openrouter.ai/workspaces/default/keys/9d5a97bc0445dbf60bf4115c40e45da7f530ceeb2b75e6581e55b68cce7646cd and adjust the key's monthly limit"
+        "at": "2026-12-01T12:44:09.710716+00:00",
+        "detail": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
       },
       "canonical_completions": [
-        "497cb55f49ba4e8889721eab31d5745c"
+        "584807d9322f47b0be62ba4acbedd97e"
       ],
       "provider_snapshot": "openrouter",
       "model_snapshot": "deepseek/deepseek-v4-flash"
@@ -2516,15 +2547,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 88
+        "completed": 91
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-12T03:45:58.527173+00:00",
-      "next_run_at": "2026-11-29T09:00:00+00:00",
-      "last_run_at": "2026-11-28T12:32:34.927681+00:00",
+      "next_run_at": "2026-12-02T09:00:00+00:00",
+      "last_run_at": "2026-12-01T17:35:18.406568+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2536,17 +2567,17 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T09:00:00+00:00",
-        "dispatched_at": "2026-11-28T09:05:34.750003+00:00",
-        "lateness_seconds": 334.8,
-        "kind": "late"
+        "scheduled_at": "2026-12-01T09:00:00+00:00",
+        "dispatched_at": "2026-12-01T12:08:48.127564+00:00",
+        "lateness_seconds": 11328.1,
+        "kind": "catch_up"
       },
       "last_failure": {
-        "at": "2026-11-23T12:29:05.494110+00:00",
-        "detail": "RuntimeError: agent reported failure"
+        "at": "2026-12-01T12:53:26.308597+00:00",
+        "detail": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
       },
       "canonical_completions": [
-        "7520ede2480a4a8b8b99fd1ff1a12759"
+        "1a6d5d16017f4b80912e7f9e223b6d0e"
       ],
       "provider_snapshot": "openrouter",
       "model_snapshot": "deepseek/deepseek-v4-flash"
@@ -2574,24 +2605,24 @@
       "schedule_display": "0 10 * * *",
       "repeat": {
         "times": null,
-        "completed": 77
+        "completed": 80
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-15T04:57:40.983008+00:00",
-      "next_run_at": "2026-11-29T10:00:00+00:00",
-      "last_run_at": "2026-11-28T11:32:08.341307+00:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-02T10:00:00+00:00",
+      "last_run_at": "2026-12-01T12:44:07.679044+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-27T10:26:11.910805+00:00",
-        "detail": "interrupted"
+        "at": "2026-12-01T12:44:07.679044+00:00",
+        "detail": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
       },
-      "failure_streak": 0,
+      "failure_streak": 1,
       "deliver": "telegram:-1003784520976:1",
       "origin": null,
       "enabled_toolsets": null,
@@ -2599,13 +2630,13 @@
       "fire_claim": null,
       "paused": true,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T10:00:00+00:00",
-        "dispatched_at": "2026-11-28T11:23:26.584491+00:00",
-        "lateness_seconds": 5006.6,
-        "kind": "late"
+        "scheduled_at": "2026-12-01T10:00:00+00:00",
+        "dispatched_at": "2026-12-01T12:08:48.127564+00:00",
+        "lateness_seconds": 7728.1,
+        "kind": "catch_up"
       },
       "canonical_completions": [
-        "d22aa4ee543b4b0c8005c16d1e70d6f3"
+        "e20e350f76ee45a4abb458d63940dfae"
       ]
     },
     {
@@ -2623,22 +2654,22 @@
       "script": null,
       "last_status": "ok",
       "failure_streak": 0,
-      "next_run_at": "2026-11-29T19:00:00+00:00",
+      "next_run_at": "2026-12-06T19:00:00+00:00",
       "last_dispatch": {
-        "scheduled_at": "2026-11-22T19:00:00+00:00",
-        "dispatched_at": "2026-11-22T19:00:22.283997+00:00",
-        "lateness_seconds": 22.3,
+        "scheduled_at": "2026-11-29T19:00:00+00:00",
+        "dispatched_at": "2026-11-29T19:00:47.137382+00:00",
+        "lateness_seconds": 47.1,
         "kind": "on_time"
       },
       "fire_claim": null,
-      "last_run_at": "2026-11-22T19:01:06.679939+00:00",
+      "last_run_at": "2026-11-29T19:01:11.390293+00:00",
       "last_error": null,
       "last_delivery_error": null,
       "state": "scheduled",
       "model": "deepseek/deepseek-v4-flash-0731",
       "provider": "openrouter",
       "canonical_completions": [
-        "e39ca8a444b143c68134d00717242aa9"
+        "c6e53b3e825846eeb040704cb56b3ce0"
       ],
       "provider_snapshot": "openrouter",
       "model_snapshot": "deepseek/deepseek-v4-flash"
@@ -2658,24 +2689,27 @@
       "deliver": "origin",
       "repeat": {
         "times": null,
-        "completed": 41
+        "completed": 43
       },
-      "next_run_at": "2026-11-30T04:30:00+00:00",
+      "next_run_at": "2026-12-03T04:30:00+00:00",
       "last_dispatch": {
-        "scheduled_at": "2026-11-29T04:30:00+00:00",
-        "dispatched_at": "2026-11-29T04:30:57.210771+00:00",
-        "lateness_seconds": 57.2,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-02T04:30:00+00:00",
+        "dispatched_at": "2026-12-02T08:33:40.867797+00:00",
+        "lateness_seconds": 14620.9,
+        "kind": "catch_up"
       },
-      "fire_claim": null,
-      "last_run_at": "2026-11-29T04:31:17.829255+00:00",
+      "fire_claim": {
+        "at": "2026-12-02T08:34:44.336372+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:3165ec2d13cd410db242908b10086875"
+      },
+      "last_run_at": "2026-12-01T04:30:36.175424+00:00",
       "last_status": "ok",
       "last_error": null,
       "failure_streak": 0,
       "last_delivery_error": null,
       "state": "scheduled",
       "canonical_completions": [
-        "f5222c07f81149e49aab839c16a51365"
+        "7116a66f62e741f29417e6bdaa2e6ad9"
       ],
       "last_failure": {
         "at": "2026-11-25T09:33:27.606189+00:00",
@@ -2699,24 +2733,24 @@
       "deliver": "origin",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 7
       },
-      "next_run_at": "2026-11-30T10:00:00+00:00",
+      "next_run_at": "2026-12-07T10:00:00+00:00",
       "last_dispatch": {
-        "scheduled_at": "2026-11-23T10:00:00+00:00",
-        "dispatched_at": "2026-11-23T12:28:58.158530+00:00",
-        "lateness_seconds": 8938.2,
-        "kind": "catch_up"
+        "scheduled_at": "2026-11-30T10:00:00+00:00",
+        "dispatched_at": "2026-11-30T10:00:44.653688+00:00",
+        "lateness_seconds": 44.7,
+        "kind": "on_time"
       },
       "fire_claim": null,
-      "last_run_at": "2026-11-23T12:30:15.472333+00:00",
+      "last_run_at": "2026-11-30T10:00:55.897960+00:00",
       "last_status": "ok",
       "last_error": null,
       "failure_streak": 0,
       "last_delivery_error": null,
       "state": "scheduled",
       "canonical_completions": [
-        "261cf229d1544058ba96eab769d5ab4b"
+        "2ba0e5e735534dbd937a3867e3ea33f7"
       ]
     },
     {
@@ -2773,8 +2807,8 @@
         "2real-enterprises-operations"
       ],
       "skill": "2real-enterprises-operations",
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
       "base_url": null,
       "script": null,
       "no_agent": false,
@@ -2790,22 +2824,22 @@
       "schedule_display": "0 18 * * 1-6",
       "repeat": {
         "times": null,
-        "completed": 32
+        "completed": 34
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-23T09:13:51.641120+00:00",
-      "next_run_at": "2026-11-30T18:00:00+00:00",
-      "last_run_at": "2026-11-28T18:00:35.445300+00:00",
+      "next_run_at": "2026-12-02T18:00:00+00:00",
+      "last_run_at": "2026-12-01T18:01:42.759832+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-14T19:12:53.844767+00:00",
-        "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
+        "at": "2026-11-30T18:04:08.267208+00:00",
+        "detail": "interrupted"
       },
       "failure_streak": 0,
       "deliver": "telegram:-1003784520976:10",
@@ -2818,14 +2852,14 @@
       ],
       "workdir": "C:\\Users\\User\\.hermes\\workspace\\Vault\\business\\2real",
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T18:00:00+00:00",
-        "dispatched_at": "2026-11-28T18:00:00.914631+00:00",
-        "lateness_seconds": 0.9,
+        "scheduled_at": "2026-12-01T18:00:00+00:00",
+        "dispatched_at": "2026-12-01T18:00:58.707549+00:00",
+        "lateness_seconds": 58.7,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "197fe72af4364624b5ddc0d8d5905506"
+        "bf8b94d2538747c495e2bb153e8ce5df"
       ],
       "provider_snapshot": "openrouter",
       "model_snapshot": "deepseek/deepseek-v4-flash"
@@ -2844,27 +2878,31 @@
       "model": "deepseek/deepseek-v4-flash-0731",
       "profile": "sat-nav",
       "created_at": "2026-10-30 16:40:07",
-      "next_run_at": "2026-11-29T07:00:00+00:00",
+      "next_run_at": "2026-12-03T07:00:00+00:00",
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T07:00:00+00:00",
-        "dispatched_at": "2026-11-28T09:05:34.750003+00:00",
-        "lateness_seconds": 7534.8,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-02T07:00:00+00:00",
+        "dispatched_at": "2026-12-02T08:33:40.867797+00:00",
+        "lateness_seconds": 5620.9,
+        "kind": "late"
       },
-      "fire_claim": null,
-      "last_run_at": "2026-11-28T09:08:20.677840+00:00",
+      "fire_claim": {
+        "at": "2026-12-02T08:34:51.610475+00:00",
+        "by": "DESKTOP-25Q3AQC:24352:c4a90b19b5b542f2a72dc12c28721b9d"
+      },
+      "last_run_at": "2026-12-01T12:34:32.160046+00:00",
       "last_status": "ok",
       "last_error": null,
       "failure_streak": 0,
       "last_failure": {
-        "at": "2026-11-24T07:49:06.588555+00:00",
+        "at": "2026-11-30T08:11:49.305117+00:00",
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "last_delivery_error": null,
       "canonical_completions": [
-        "a5a2d0d71bc14dc09b8c05b0edc8ec25"
+        "cc1cfb0488914aaeaea6f32894261a40"
       ],
-      "state": "scheduled"
+      "state": "scheduled",
+      "provider": "openrouter"
     },
     {
       "id": "fc4bd5e5ff36",
@@ -2872,8 +2910,8 @@
       "prompt": "",
       "skills": [],
       "skill": null,
-      "model": null,
-      "provider": null,
+      "model": "deepseek/deepseek-v4-flash-0731",
+      "provider": "openrouter",
       "base_url": null,
       "script": "gap_pipeline_run.py",
       "no_agent": true,
@@ -2926,5 +2964,5 @@
       }
     }
   ],
-  "updated_at": "2026-11-29T06:00:57.435976+00:00"
+  "updated_at": "2026-12-02T08:34:59.203059+00:00"
 }

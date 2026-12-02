@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28 09:06",
-  "day": "Saturday 28 Nov 2026",
+  "generated": "2026-12-02 08:33",
+  "day": "Wednesday 02 Dec 2026",
   "kanban": {
     "total": 272,
     "unique": 125,
@@ -782,8 +782,8 @@
     },
     {
       "id": "501cde90",
-      "name": "Mum — Stephanie check-ins (2/day, randomised)",
-      "schedule": "0 9,17 * * *",
+      "name": "Mum — Stephanie check-in (1/day, randomised)",
+      "schedule": "0 9 * * *",
       "owner": "sat-nav"
     },
     {
@@ -823,15 +823,69 @@
       "owner": "sat-nav"
     },
     {
-      "id": "d39d75e5",
-      "name": "Godfred Odoom — Amanful site check (dynamic Mon)",
+      "id": "94fd232f",
+      "name": "Matthias — Borkro message + site logistics (dynamic Fri, provider-pinned)",
+      "schedule": "0 20 * * 5",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "38923af3",
+      "name": "Agadas — money follow-up (dynamic every 3 days)",
+      "schedule": "5 10 */3 * *",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "70ecf90a",
+      "name": "Ben — goat housing + wood frames (dynamic every 2 days)",
+      "schedule": "0 9 */2 * *",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "84d921b5",
+      "name": "Esikel — weekly farm check-in (dynamic Fri)",
+      "schedule": "0 10 * * 5",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "d32930b5",
+      "name": "Odoom (Godfred) — weeding & spraying update (dynamic Mon 8AM, 4 phones)",
       "schedule": "0 8 * * 1",
       "owner": "sat-nav"
     },
     {
-      "id": "94fd232f",
-      "name": "Matthias — site logistics check (dynamic Fri)",
-      "schedule": "0 20 * * 5",
+      "id": "a59e3e6c",
+      "name": "Castro (Lands Dept) — land paperwork update (dynamic Tue 10AM)",
+      "schedule": "0 10 * * 2",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "2169fba5",
+      "name": "Philip — mum's ex-landlord balance (dynamic Tue 11AM)",
+      "schedule": "0 11 * * 2",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "3ecd496b",
+      "name": "Emmanuel — mum's tenant, this year's rent (dynamic Wed 11AM)",
+      "schedule": "0 11 * * 3",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "c2d818d3",
+      "name": "JB — tricycle / quad replacement (dynamic Thu 11AM)",
+      "schedule": "0 11 * * 4",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "c658186d",
+      "name": "BA case 05550725 watch (Mon 12:00, escalates to CEDR 15 Dec)",
+      "schedule": "0 12 * * 1",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "6ec552ea",
+      "name": "TOMORROW ONE-OFF: message Patrick + Frederick (2 Dec 09:00)",
+      "schedule": "0 9 2 12 *",
       "owner": "sat-nav"
     },
     {
@@ -865,93 +919,60 @@
       "owner": "content-buddy"
     }
   ],
-  "routine_count": 66,
+  "routine_count": 75,
   "jiji": {
-    "total": 1428,
-    "active": 1425,
-    "top_categories": [
-      [
-        "Hand Tools",
-        285
-      ],
-      [
-        "Electrical Hand Tools",
-        152
-      ],
-      [
-        "Video Games",
-        58
-      ],
-      [
-        "Vehicle Parts & Accessories",
-        55
-      ],
-      [
-        "Lighting",
-        55
-      ],
-      [
-        "Home Accessories",
-        53
-      ],
-      [
-        "Toys & Games",
-        48
-      ],
-      [
-        "Sports Equipment",
-        43
-      ]
-    ],
+    "total": null,
+    "active": 0,
+    "top_categories": [],
     "top_by_chats": [
       {
         "title": "Panasonic Lumix Digital Camera With Battery a",
-        "chats": 37,
-        "views": 354,
-        "impressions": 1131,
+        "chats": 41,
+        "views": 385,
+        "impressions": 1303,
         "price": "GH₵ 980",
         "status": "active"
       },
       {
         "title": "Live in Private Nurse / Under Graduate Nurse ",
-        "chats": 27,
-        "views": 507,
-        "impressions": 3327,
+        "chats": 28,
+        "views": 538,
+        "impressions": 4220,
         "price": "Commission",
         "status": "active"
       },
       {
         "title": "Elite Construction Team Wanted - Foremen All ",
-        "chats": 26,
-        "views": 485,
-        "impressions": 3043,
+        "chats": 28,
+        "views": 520,
+        "impressions": 3701,
         "price": "Commission",
         "status": "active"
       },
       {
         "title": "Farm Workers / Farming Family Opportunity",
-        "chats": 24,
-        "views": 279,
-        "impressions": 1785,
+        "chats": 25,
+        "views": 300,
+        "impressions": 1933,
         "price": "GH₵ 800 - 1,000",
         "status": "active"
       },
       {
         "title": "Female Private Driver",
         "chats": 22,
-        "views": 582,
-        "impressions": 4889,
+        "views": 625,
+        "impressions": 5014,
         "price": "Commission",
         "status": "active"
       }
     ],
-    "ads_with_chats": 652,
-    "total_chats": 1811,
-    "total_impressions": 1405
+    "ads_with_chats": 682,
+    "total_chats": 1960,
+    "total_impressions": 1423
   },
   "credits": {
-    "rem": 5.56,
-    "total": 480
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+    "rem": null
   },
   "sales": {
     "last": {
@@ -971,13 +992,16 @@
     ]
   },
   "fb_messages": {
-    "generated": "2026-11-28 09:05",
+    "generated": "2026-11-29 12:07",
     "source": "facebook.com/marketplace/inbox",
     "status": "ok",
-    "thread_count": 0,
+    "thread_count": 2,
     "threads_sampling_questions": 0,
-    "threads": [],
-    "note": "0 buyer conversation rows rendered — inbox empty, off the marketplace inbox view, or the checkpoint wall is up."
+    "threads": [
+      "Go to Feed",
+      "Visit Help Centre"
+    ],
+    "note": " (stale >26h)"
   },
   "fb": {
     "published": 22,

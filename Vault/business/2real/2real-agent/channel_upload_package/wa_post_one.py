@@ -3,7 +3,29 @@
 # Usage: python wa_post_one.py <jiji_id>
 import json, sys, time, os, websocket
 
-CDP_HTTP = "http://127.0.0.1:64365"
+def _real_port():
+    # DevTools port is DYNAMIC on this host. Probe known persistent browsers and pick
+    # the one actually serving a web.whatsapp.com page tab (fallback 9222 for the vault launcher).
+    import urllib.request
+    def _probe(port):
+        try:
+            with urllib.request.urlopen("http://127.0.0.1:%d/json" % port, timeout=2) as r:
+                tabs = json.load(r)
+            if any(t.get("url","").startswith("https://web.whatsapp.com") for t in tabs if t.get("type")=="page"):
+                return True
+        except Exception:
+            pass
+        return False
+    try:
+        p = open(r"C:\Users\User\AppData\Local\hermes\browser-profile\chrome\DevToolsActivePort").read().split()[0].strip()
+        if p and _probe(int(p)): return int(p)
+    except Exception:
+        pass
+    for cand in (64365, 9222):
+        if _probe(cand): return cand
+    return 9222
+
+CDP_HTTP = "http://127.0.0.1:%d" % _real_port()
 pkg = r"C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package"
 
 def list_tabs():

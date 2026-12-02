@@ -4,8 +4,10 @@
 **Case Ref:** 05550725
 **Original Case:** 24788741
 
-**Status:** Formal escalation sent 3 May 2026 via online portal
-**Deadline:** If no response within 7 days (by 10 May 2026), file with CEDR (cedr.com/aviation)
+**Status:** BA replied 24 May 2026 (agent Ajay) deflecting to Customer Support
+0344 493 0787 — request not answered on its merits. Follow-up letter drafted
+29 Nov 2026: `business/procurement/BA_FOLLOWUP_29NOV26.md`
+**Deadline:** 14 days from sending the follow-up, then CEDR (cedr.com/aviation) + CAA
 
 **Key Facts:**
 - Tickets for mother (89, too ill to travel)

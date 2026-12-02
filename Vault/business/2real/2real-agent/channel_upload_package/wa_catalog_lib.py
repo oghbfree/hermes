@@ -26,20 +26,21 @@ WA_OPEN_CATALOGUE = """(() => {
 })()"""
 
 WA_ADD_ITEM_CARD = """(() => {
-  // Prefer the REAL clickable add-item control: button[aria-label='Add new item']
-  // with center inside the viewport (text-leaf matching on WA now returns a
-  // stale/header node whose rect is at the top edge y~0 and never opens).
+  // Prefer a REAL clickable add-item control whose center is inside the viewport.
+  // Layout varies: the control may sit near the top of the pane (y~17), so do NOT
+  // require y>40 — only that the center has positive x and is not below the fold.
+  const ok=r=>(r.width>10&&r.height>0&&r.x>-20&&r.y>-20&&r.y<innerHeight-30&&r.x+ r.width> 20);
+  const pick=list=>{const v=list.find(o=>o.vis); return v?JSON.stringify({x:Math.round(v.x),y:Math.round(v.y),vis:true}):null;};
+  // 1) labelled control
   const buts=[...document.querySelectorAll('[aria-label="Add new item"]')]
     .filter(e=>e.offsetParent!==null).map(e=>{const r=e.getBoundingClientRect();
-      return{x:r.x+r.width/2,y:r.y+r.height/2,vis:r.x>10&&r.y>40&&r.y<innerHeight-40&&r.width>20&&r.height>10};});
-  const bv=buts.find(o=>o.vis)||buts[0];
-  if(bv) return JSON.stringify({x:bv.x,y:bv.y,vis:true});
-  // fallback: visible leaf text node
+      return{x:r.x+r.width/2,y:r.y+r.height/2,vis:ok(r)};});
+  let j=pick(buts); if(j) return j;
+  // 2) visible leaf text node
   const cand=[...document.querySelectorAll('*')].filter(e=>e.offsetParent!==null&&(e.textContent||'').trim()==='Add new item'&&e.children.length===0)
-    .map(e=>{const r=e.getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2,vis:r.x>10&&r.y>40&&r.y<innerHeight-40&&r.width>20&&r.height>10};});
-  const v=cand.find(o=>o.vis)||cand[0];
-  if(!v) return 'gone';
-  return JSON.stringify(v);
+    .map(e=>{const r=e.getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2,vis:ok(r)};});
+  j=pick(cand); if(j) return j;
+  return 'gone';
 })()"""
 
 def wa_trusted_click(x, y):

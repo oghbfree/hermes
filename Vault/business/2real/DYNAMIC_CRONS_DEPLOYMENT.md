@@ -111,7 +111,16 @@ For any that exist but aren't dynamic:
 | **Kanzoni** | 233248957794 | Tue 7 AM weekly | Farm contact | Wellbeing, farm, bees | ⏳ Check |
 | **Godfred Odoom** | 233240484465 | Mon 8 AM weekly | Amanful site | Site status, weeding, encroachment | ⏳ Check |
 | **Matthias** | 233544898392 | Fri 8 PM weekly | Site supervisor | Ground ops, Amanful, Borkro | ⏳ Check |
-| **Kyei** | 233503344556 | 4 PM daily | Staff coverage | "Who's around?" | ✅ LIVE (cron bfc4a2cf907a) |
+| **Kyei** | 233503344556 | 4 PM daily | Staff coverage | "Are you around to work?" (dynamic pidgin) | ✅ LIVE (cron bfc4a2cf907a) |
+
+## Google Business Profile — third channel (30/11/26)
+
+2Real now uses GBP alongside Jiji and FB Marketplace (H approved 30/11).
+- Profile email: 2realenterprisesgh@gmail.com (offer email received 18/11)
+- Flow: Business Profile → Posts → Offer/Update → title, dates, terms
+- First post: Christmas Stock-Up Sale, 1 Dec 2026 – 5 Jan 2027, contact 0204252252
+- Blocker: needs Google login — not in vault, Bitwarden locked. H logs in once in the
+  Hermes browser, then posting is automated.
 
 ---
 
@@ -141,5 +150,72 @@ For any that exist but aren't dynamic:
 
 ---
 
-**Last Updated:** 27/11/26  
-**Ready to deploy:** Awaiting confirmation of existing crons
+**Last Updated:** 29/11/26
+
+---
+
+## BATCH 2 — DEPLOYED 29/11/26
+
+Four more dynamic reminder crons created (H's request), all `continuity: on`, all
+delivering to **Telegram topic 1**, all sending via `wa_send.py` (never
+`send_message` / `hermes send`).
+
+| # | Who | Number(s) | Schedule | Job ID | Next run | Purpose |
+|---|-----|-----------|----------|--------|----------|---------|
+| 1 | **Agadas** | 233244699428 | every 3 days, 10:05 (`5 10 */3 * *`) | **38923af3e9bf** | 1 Dec 10:05 | Greet politely; H waiting to hear from him; when will he send the money |
+| 2 | **Ben** | 233244120093 | every 2 days, 09:00 (`0 9 */2 * *`) | **70ecf90a9b03** | 1 Dec 09:00 | Ready to dismantle the wood frames? News on the goats? Then how many can H bring for him to look after |
+| 3 | **Esikel** | 233272439910 | weekly Fridays, 10:00 (`0 10 * * 5`) | **84d921b59c03** | 4 Dec 10:00 | Weekly farm check-in (first run this Friday) |
+| 4 | **Odoom** | 233593750363 · 2335448545343 · 233557677607 | weekly Mondays, 08:00 (`0 8 * * 1`) | **d32930b529a8** | 30 Nov 08:00 | Update on the weeding and the spraying at Amanful — sends the same message to all three numbers, reports each messageId |
+
+**Verified:** bridge connected (`/health` → status connected) and a live test send returned
+`messageId=3EB0A8358A42D32FE23884`.
+
+**PROVIDER PIN (critical):** the sat-nav profile's `config.yaml` defaults to
+`provider: anthropic`, which has **no credential** — the first Dad test run died with
+`[blocked_config] provider credential missing`. All five WhatsApp agent crons are now pinned
+`--model deepseek/deepseek-v4-flash-0731 --provider openrouter` (the only key present is
+`OPENROUTER_API_KEY`). Any new agent cron in this profile must be pinned the same way.
+
+**Dad cron FIXED 29/11/26:** root cause was BOTH the missing-provider credential and a
+relative `cd scripts` path in the prompt. Prompt now uses the absolute path
+`C:/Users/User/AppData/Local/hermes/profiles/sat-nav/scripts`. Live re-run succeeded —
+`messageId=3EB0808DDEA46AC24BB1B9`, sent to Dad, message logged.
+
+**Corrections applied after H's follow-up:**
+- **Odoom is ONE person with several phones.** The new job now sends the identical message to
+  all four of his numbers (233240484465, 233593750363, 2335448545343, 233557677607), and the
+  older `Godfred Odoom` job (`d39d75e5bec1`) is **paused** so he is not messaged twice.
+- **Esikel — meeting request only.** Farm-progress questions are on hold until H has met him.
+  The Friday job asks when he is free to meet and where, nothing else.
+
+**Standing rules baked into all four prompts:** never open with a time-of-day greeting;
+never repeat previous wording; **never say, hint or imply where H is** (no "in Ghana",
+no "abroad").
+
+**Notes / open items**
+- **Esikel topic** — H gave the cadence but no subject, so the job defaults to farm progress
+  and what he needs. Correct the prompt if it should be about something else.
+- **Two Odooms** — `d39d75e5bec1` is *Godfred* Odoom (233240484465), Amanful site contact,
+  also Mondays 08:00. The new job is neighbour **Odoom** (weeding/spraying crew, three
+  numbers). Different people; both run Monday morning.
+
+**Ready to deploy:** all four are live and enabled.
+
+---
+
+## BATCH 3 — 30/11/26
+
+| # | Who | Number | Schedule | Job ID | Purpose |
+|---|-----|--------|----------|--------|---------|
+| 5 | **Castro** (Lands Department) | 233248932850 | weekly Tue 10:00 (`0 10 * * 2`) | **a59e3e6ca64a** | Asks **only** whether there is any update on finding H's land paperwork. No details, copies, fees or timelines requested. |
+
+**Matthias cron updated (94fd232fc7fe)** — the message he left in the sand at Borkro was
+for **the person planting cassava and maize on H's two plots**. The job now names that farmer
+specifically and asks whether he has replied, whether he is still working the plots, and what
+he said. Tracking file: `business/construction/Borkro_docs/BORKRO_FIELD_LOG.md`.
+
+**`hermes cron run` pitfall:** firing a job synchronously from the terminal kills the worker if
+the tool call times out — the run goes to state `unknown` ("owner exited before a durable
+terminal state") and there is no messageId to prove the send. For an immediate send, compose the
+text and call `wa_send.py` directly instead; let the scheduler own the cron.
+
