@@ -361,3 +361,15 @@ Carer Candidates (Final Stage)
   * Rank: #1
   * Notes: Has equipment & can cook. Mum liked her — said "Mum will love and take her as her daughter"
 
+## 21A Philip Walk — Southwark Council disrepair (ref 11614061/2, logged on 2/12/26)
+
+* **Rebecca** (Kingsley's wife) **+44 7782 187251**
+  * Named by the council as the access contact — communicate with her about when they are coming
+  * Messaged by sat-nav 2/12/26 (msgId 3EB0DCA360323DD3BDF07A): asked her to relay the Cratus slot
+* **Darren** — Southwark Council officer handling the case. No direct line recorded; ring the main
+  council number, quote ref **11614061/2**, ask for Darren
+* **Cratus** — the contractor. Will call to give the next stage and access slot. **Calls from a
+  WITHHELD number** — the phone must not block unknown callers
+* Full record: `insights/real-estate/21A_SOUTHWARK_COUNCIL_11614061.md`
+* Chase cron: `d999b67463f2` (Fri 4 Dec 10:00)
+

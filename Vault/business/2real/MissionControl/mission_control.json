@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02 08:33",
-  "day": "Wednesday 02 Dec 2026",
+  "generated": "2026-12-03 07:56",
+  "day": "Thursday 03 Dec 2026",
   "kanban": {
     "total": 272,
     "unique": 125,
@@ -889,6 +889,12 @@
       "owner": "sat-nav"
     },
     {
+      "id": "d999b674",
+      "name": "21A Cratus chase (Fri 4 Dec 10:00) - Southwark ref 11614061/2",
+      "schedule": "0 10 4 12 *",
+      "owner": "sat-nav"
+    },
+    {
       "id": "3d775f42",
       "name": "jiji-weekly-performance-harvest",
       "schedule": "every saturday 7am",
@@ -919,11 +925,44 @@
       "owner": "content-buddy"
     }
   ],
-  "routine_count": 75,
+  "routine_count": 76,
   "jiji": {
-    "total": null,
-    "active": 0,
-    "top_categories": [],
+    "total": 1419,
+    "active": 1416,
+    "top_categories": [
+      [
+        "Hand Tools",
+        285
+      ],
+      [
+        "Electrical Hand Tools",
+        152
+      ],
+      [
+        "Video Games",
+        58
+      ],
+      [
+        "Vehicle Parts & Accessories",
+        56
+      ],
+      [
+        "Lighting",
+        55
+      ],
+      [
+        "Home Accessories",
+        53
+      ],
+      [
+        "Toys & Games",
+        48
+      ],
+      [
+        "Sports Equipment",
+        43
+      ]
+    ],
     "top_by_chats": [
       {
         "title": "Panasonic Lumix Digital Camera With Battery a",
@@ -971,8 +1010,8 @@
     "total_impressions": 1423
   },
   "credits": {
-    "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-    "rem": null
+    "rem": 6.05,
+    "total": 490
   },
   "sales": {
     "last": {

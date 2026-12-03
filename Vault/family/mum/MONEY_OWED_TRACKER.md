@@ -39,6 +39,10 @@ rent, and can he give a date.
 
 ---
 
+## Run log
+
+- **02/12/26** — Emmanuel: weekly follow-up sent (msg `3EB074E22508630576E96F`). No reply yet.
+
 ## Rules baked into both jobs
 
 - Never open with a time-of-day greeting

@@ -1,0 +1,118 @@
+---
+title: INTEGRATED INSIGHTS 2026-12-02
+date: 2026-12-02
+tags:
+  - daily
+  - synthesis
+aliases:
+  - INTEGRATED_INSIGHTS_2026-12-02
+---
+
+# INTEGRATED DAILY SYNTHESIS — 2026-12-02 (Wed, AM-run)
+
+**Generated:** 2026-12-02 08:45 (catch-up run; scheduled 22:05) · **Job:** integrated-daily-synthesis
+**Data window:** past ~40h (30 Nov 22:05 → 2 Dec 08:45) — MUM_MEDICAL_MASTER, STEPHANIE_INBOX, H_MEDICAL_MASTER, LIFEBOT_DASHBOARD, daily-sales-log, DEADLINES_AND_FOLLOWUPS, SECURITY_AUDIT_2026-12-02, cron jobs.json + outputs (morning wave 08:33–08:39), sessions.
+**Note:** 🟡 **Mum chain PART-recovered (30 Nov ingested; 25–29 Nov + 1 Dec still unlogged; NO BP since 24 Nov)** · 🔴 **Tue 1 Dec sales row MISSING from ledger (spray cans 30 GHS noted in DEADLINES only)** · 🟡 **Security 12-02 audit: token VALID, 0 .env — but MATRIX err RECURRED 08:39; c3db50 flooder STILL enabled** · ✅ github-memory-backup SUCCESS.
+
+## Related
+- [[INTEGRATED_INSIGHTS_2026-11-30]] · [[2026-11-30]] · [[daily-sales-log]] · [[DEADLINES_AND_FOLLOWUPS]]
+- [[MUM_MEDICAL_MASTER]] · [[STEPHANIE_INBOX]] · [[H_MEDICAL_MASTER]] · [[SECURITY_AUDIT_2026-12-02]]
+- [[LIFEBOT_MASTER]] · [[CRON_MODEL_AUDIT_30NOV26]]
+
+---
+
+## 1. Health
+
+### Mum (Comfort, 92, Weija) — 🟡 CHAIN PART-RECOVERED; ESCALATION STANDS
+- ✅ **30 Nov full-day reports INGESTED** (morning/afternoon/evening → [[MUM_MEDICAL_MASTER]] + MUM_FOOD_MASTER; inbox marked PROCESSED). Calm day: Mood/Appetite Fair, no falls, no perceptual-episode recurrence, back settled, diarrhoea not re-flagged. **AVS kidney capsule taken 30 Nov 1:40pm ✅** (Dr Morris med). Son cared for her while carer out 🧡; she ran an errand herself (mobility ✓).
+- ⚠️ **Still NO BP since 24 Nov (122/85 · P 80 · T 36.4) — ~8 days.** Furosemide 20mg not reported — do not assume given.
+- ⚠️ **Gaps: 25–29 Nov + 18–19 Nov + 1 Dec unlogged** — ~6 unaccounted days in the last 2 weeks. STEPHANIE inbox silent since 30 Nov 20:53.
+- ⚠️ **Imodium STILL not stocked (open 8 Sep — 12+ wks)**; 23 Nov diarrhoea presumed resolved, not formally confirmed. Na 161 🚩 fluids priority; sodium-recheck labs STILL unconfirmed (due ~24 Sep).
+- 🎀 Kenus-spa (21 Oct) recurrence ask STILL OPEN · 💆 Masseuse sessions 24/27 Nov + Tue 1 Dec status UNKNOWN.
+- 🎯 **ONE-LEVER: H call Stephanie 0548236698** — live catch-up: only 30 Nov of the silent stretch filled; 5+ days unverified; Imodium restock; fresh BP (RIGHT arm, before Furosemide if dosing).
+
+### H (Herbert, 52, Accra) — 🔴 data gaps worsening (check-in posted topic 2)
+- 🔴 **Food diary silence 19 days** (last 13 Nov) · **No vitals ~100 days** (since 24 Aug) · **Renerve Plus ZERO — tremor unmedicated 65 days** (~295 GH reorder pending) · **31 Aug follow-up outcome undocumented 93d** · **labs (1,075 GH) still pending** · dental (12 Oct) ~51d · AM headaches/sinus ~71d, daily ibuprofen 400mg (GI/kidney risk until labs).
+- 🟢 **Acute-free 64 days** (no chest pain, no dysphagia, pericarditis quiescent). Morning check posted (topic 2) — no reply logged.
+- 🎯 **ONE-LEVER: take a BP/pulse reading this morning (100-day gap, no trip needed) + reorder Renerve + log one meal.**
+
+### Dad (Robert, 92, UK) — 🟠 winter-jab window closing
+- ✅ Check-in SENT 30 Nov 05:11 (msgId `3EB0808D…` — leg/pressure + flu-jab question); 10:05 checkin-dad run OK. **No reply logged.**
+- ⚠️ Flu+COVID jabs unbooked — **ONE GP call closes foot + AAA + PSA + jabs** (window ~6 Dec). Dad 3-Day check (5f6fafe0aba8) errored 1 Dec (provider) — next due in cycle.
+
+### Kids — no new incidents
+- [[ROAD_INCIDENT_20261129]] checklist (lock bikes/scooters, GPS, tell-a-named-adult) still pending. No new events.
+
+---
+
+## 2. Business (2Real)
+
+### Sales — 🔴 Tue 1 Dec row MISSING (working day)
+- 🚨 **01/12/26 (Tue, working) has NO row in [[daily-sales-log]].** DEADLINES_AND_FOLLOWUPS notes "01/12 spray paint COGS — 3× spray cans @10 = 30" — a small 30 GHS sale happened but the row was never written (dual-path drift: ops line noted it, ledger untouched). Morning brief flags the gap; week pace unreadable without it.
+- 📊 Last rows: 28/11 Sat = **280** · 25/11 Ske-man bulk = **3,440** · 30/11 Mon (day-off) = **600** (Echo). Nov 17/20/26 STILL missing (26 = working day).
+- 📉 **Pace: drifting badly** — last confirmed working-day sale 280 = ~11% of the 2,500/day goal; needs strong Tue–Sat week.
+
+### Channels & ops
+- ✅ **Jiji→Ledger 08:39 (12-02):** 1,416 live / 1,452 ledger · **27 left Jiji (mark SOLD or relist)** · **1,443 items unzoned** (John workload) · 1 new seeded (Gorilla Glue 60ml). ⚠️ The 08:33 automated scrape wrote an **empty** jiji_listings_full.json (0 items) — report job caught it, refreshed manually, re-ran. Pitfall noted.
+- ✅ **Morning wave 08:33–08:39 today** — consolidated morning brief delivered (08:38), Jiji refresh, Jiji→ledger, health checks all ran (catch-up after overnight blip).
+- ⚠️ **FB Batch Poster (5128ceaa) still enabled** — sanctioned 5/day ceiling; queue COMPLETE (0 remaining); **886 price-drop candidates awaiting H OK** (top: Shop/Warehouse rent 200k→180k, DJI Mavic 3 45k→40.5k, Cold Room Panels 40k→36k, Tray Sealer 40k→36k); Nyoja nudge (Minelab GO-FIND 22) needs a VERIFIED send (no safe automated messenger path).
+- ⚠️ **checkin-mum c3db50 STILL ENABLED** — writing empty outputs ~1/min (flooder). **KILL.**
+- ✅ **WA Catalogue:** 688 IDs (196 queue); poster ran 17:35 (1 Dec).
+
+### Receivables / admin
+- 💰 **Hagija 4,000 OVERDUE ~4 wks (DO FIRST)** · Joycelyn 2,500 · VAT 10-M UNCONFIRMED · **WA Ads dark ~35–40d+** · Olymech RFQ ~51d · faulty-grinder repair-bench decision open · Market rent Nov confirm · **Christmas gap growing (~280+, need 6/day vs 10–23 Dec peak)** · 20% commission 3rd-party setup pending · WA broadcast blacklist investigation open.
+- ⚠️ Dec 1 morning provider failures hit ops jobs (2Real ops check, FB poster, Jiji nudger, tasks-queue-sync errored 12:13–12:44) — PM self-healed.
+
+---
+
+## 3. Security Posture — 🟡 ATTENTION (audit 12-02 08:40 ✅)
+- ✅ **Credential exposure clean:** live Telegram token **VALID** (getMe ok, @Ogaitchhermesbot); **0 backup `.env` copies**; no credential caches; google_token ACL clean; no InvalidToken/auth errors this window.
+- ✅ **Channels:** gateway PID 24352 running; Telegram + WhatsApp connected; **Topic 20 valid** (this job delivers `telegram:-1003784520976:20`).
+- ⚠️ **MATRIX_HOME_ROOM UnscopedSecretError RECURRED 08:39–08:40 today** — internal multiplexed-gateway bug; persists despite prior restart. → **`hermes gateway restart` still pending.**
+- ⚠️ **Sub-profile telegram (content-buddy, sat-nav) now FATAL** — duplicate-credential (share default's token; need own tokens).
+- ⚠️ Persistent: dual-root token divergence (stale 13-char `~/.hermes/.env`), 24/55 silent cron targets, `allow_all_users: true`, Nous Portal revoked (not rechecked this cycle), flooders c3db50 + 5128ceaa still enabled.
+- ℹ️ Transient OpenRouter connection errors 08:33 (host-network blip) — self-recovered.
+
+---
+
+## 4. System Health
+- 🟢 **github-memory-backup SUCCESS 08:36** — commit `c015416`, 129 files pushed to `origin/main` (wincred helper holds; recovery snapshot refreshed: cron-jobs.json 183KB, kanban.db 908KB, runtime-config 21KB). Untracked `Vault/business/Content/slopmonster` noted (no failure).
+- 🟢 **Daily backup verified Sun 29 Nov 23:23** (16,270 files / 0 errors baseline); next due Sun 6 Dec 23:03.
+- 🟡 **Dec 1 morning (12:13–12:44) provider failures ×~10** ("can't reach model provider"): security, tasks-queue, mum-health morning/afternoon, monthly-evolution, monthly-tax, stephanie, 2Real ops, FB poster, Jiji nudger, dad-3-day. **Root cause: host-network/OpenRouter blip** (not the 30 Nov cron.provider fix, which holds). PM self-healed. Dec 2 morning wave ~08:33–08:39 catch-up — mostly OK.
+- ⚠️ **Flooder noise:** `c3db50f4f9af` 1 output/min + `5128ceaa2c09` ~1/min — cron output dir pollution; kill c3db50.
+- 📁 **Sessions:** this window = cron-only; user interactions were a WhatsApp request for Stephanie's number + a Nov 30 sales-log confirmation. Evening-habit-reflect proposal: build `Vault/people/KEY_CONTACTS.md` index (Stephanie, Kwesi, Odoom, John, Sammy, Dr Morris, Dr Ferguson) — good idea, low cost.
+- 🗂 **No new request_dump files to archive** (0 in active; 118 already in `.archive/`).
+
+---
+
+## 5. Priority Actions (CRITICAL → HIGH → MEDIUM)
+**CRITICAL:**
+1. 👵 **H: call Stephanie 0548236698** — confirm Mum safe across 25–29 Nov + 1 Dec; get BP (RIGHT arm) + Furosemide dosing; Imodium restock.
+2. ✍️ **Log the 01/12 (Tue) sales row** — spray cans 30 GHS noted in DEADLINES, ledger empty; also fill 17/20/26 Nov working rows. Without 1 Dec the week is unreadable.
+3. 🗡 **Kill checkin-mum c3db50** (still enabled, ~1 output/min, empty WA runs).
+4. 🔒 **`hermes gateway restart`** — MATRIX_HOME_ROOM recurred again (08:39).
+
+**HIGH:**
+5. 🩺 **H: BP now (100d) + reorder Renerve + log one meal** (break 19-day food silence).
+6. 👴 **Dad: ONE GP call** — foot + AAA + PSA + winter jabs (window closing ~6 Dec).
+7. 💰 **Chase Hagija 4,000** (overdue 4 wks) · VAT 10-M · Joycelyn 2,500 · WA Ads renew-or-kill.
+8. 🖼 **FB price-drop approvals (886 candidates)** + verified Nyoja nudge.
+9. 📦 **John: zone 1,443 ledger items; review 27 left-Jiji** (mark SOLD/relist).
+
+**MEDIUM:**
+10. 🔧 Fix sub-profile telegram duplicate-credential (content-buddy/sat-nav fatal) · delete stale ~/.hermes/.env 13-char token · restore Nous Portal · route 24/55 silent cron targets · create `Vault/people/KEY_CONTACTS.md` index · Christmas gap push (6/day) · COGS gaps (Ske-man, ironing board, 01/12 spray, grinder price) · Olymech RFQ.
+
+---
+
+## 6. Weekly Overview (30 Nov – 2 Dec)
+| Day | Sales GHS | Note |
+|-----|-----------|------|
+| 30 Nov (Mon) | 600 (75%) ✅ | day off — Echo 2nd Gen Jiji order |
+| 01 Dec (Tue) | 🔴 UNLOGGED (30 GHS spray cans in DEADLINES only) | working day |
+| 02 Dec (Wed) | — | today — Dome market; morning clear, tarp by 1pm (PM storms) |
+| 26 Nov (Thu) | 🔴 UNLOGGED | still missing |
+| 17/20 Nov | 🔴 UNLOGGED | still missing |
+
+- CFO: backlog of unlogged working rows (17/20/26/01) is the #1 data problem; receivables Hagija 4,000 + Joycelyn 2,500.
+
+*Compiled by integrated-daily-synthesis · run 2026-12-02 08:45 (catch-up; job scheduled 22:05 daily).*

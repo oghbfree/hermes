@@ -2986,3 +2986,123 @@ Date-range snapshot:
 - **Dinner:** ⚠️ not reported 25–30 Nov (meals last logged 24 Nov breakfast: pawpaw + scrambled eggs + feasted bread ⚠️ wheat drift; 24 Nov lunch/dinner + 25–30 Nov meals unlogged). TWO-MEAL/DAY ~10am + ~4pm is the Dr Morris pattern.
 - **Check-in:** ⏰ **Posted evening prompt to topic 4 (delivered via this job's `deliver` target) asking about dinner (what + how much), evening Furosemide 20mg + BP before dosing (RIGHT arm), pain/discomfort (back settled 20–24 Nov — confirm; any leg/foot numbness recurrence after 22 Nov 3:38am?), energy/mood, and an overall day summary. Plus: FLAG ~6-day report silence — 25–30 Nov reports still missing (joins 18–19 Nov; if they exist, paste them); diarrhoea watch (23 Nov 3× watery stools — persist? pharmacy med obtained?); fluids through the day (Na 161 🚩); confirm masseuse sessions (Tue 24 + Fri 27 Nov) + reschedule 17 Nov no-show; kidney-capsule product name/photo for Dr Morris; Imodium stock (8 Sep — 12+ wks); sodium-recheck labs (due ~24 Sep — STILL unconfirmed); Kenus-spa recurrence; respect autonomy refusals (calm, not episodes).**
 - **ONE-LEVER:** **⛔ CRITICAL ESCALATION STANDS — H call Stephanie 0548236698 NOW for a live verbal catch-up: the chain has been silent 6.0 days (8+ unaccounted days total), a 92yo post-fall/post-high-BP patient has been unmonitored for a full week, and a live call is the only way to confirm Mum is safe; it also restocks Imodium (12+ wks out) and confirms the 23 Nov diarrhoea has not returned given Furosemide + Na 161 🚩 dehydration risk.**
+
+---
+
+## 📋 STEPHANIE INBOX CAPTURE — 30 Nov (1 Dec evening run; CHAIN RESTORED 🎉)
+
+> Source: STEPHANIE_SILENT_INTAKE snapshot (2 entries: 30 Nov morning+afternoon report, 30 Nov evening report — received 30 Nov 20:48 / 20:53). All ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER; inbox headers marked [PROCESSED]. **25–29 Nov + 18–19 Nov remain the only unlogged days in the recent window (confirm with Stephanie).**
+
+### 2026-11-30 (Mon) — Morning report 🟢 (son care handover)
+- **Status:** 6:28am check — feeling okay. Carer informed her she'd be going out for rounds; **son came 7:30am to take care of her**; carer entrusted brunch (Granola with milk) and left 7:40am — Mum + son in the house.
+- **Vitals:** none captured (no BP/pulse/temp reported).
+- **Breakfast (~8am):** Granola with milk (served by son; ate all per afternoon report). Log: Mood Fair · Appetite Fair · Swelling Same · Skin Okay.
+
+### 2026-11-30 (Mon) — Afternoon report 🟢
+- **Status:** Carer back 12:50pm — Mum sitting with son in living room, said okay; **she ate the Granola @8am**. Son brought **pasta with chicken 1:20pm** — carer heated it, she ate all. **💊 AVS kidney capsule served 1:40pm with warm water ✓.** Son left 2:25pm; she went to her room; check 3pm — sitting on bed. **4pm: boiled rice + boiled beans + tatale — ate ALL the tatale + beans, NOT the rice ("didn't want to chew much")** — soft-texture preference noted (watch chewing; consistent with soft-texture protocol).
+- **Vitals:** none captured.
+- **Log:** Mood Fair · Appetite Fair · Swelling Same · Skin Okay.
+
+### 2026-11-30 (Mon) — Evening report 🟢
+- **Status:** Tea 4:40pm (requested, done); kitchen foodstuff review with carer 5pm; 10-min chat 5:13pm; brief chat 5:30pm — she said **she'd been asked by her son to go for something**; **went out to run an errand and came back 5:48pm** 🚶 (self-mobility ✓); bedroom lights off + laid in bed 6:49pm; goodnight 7:42pm. Calm, early night.
+- **Vitals:** none captured.
+- **Log:** Mood Fair · Appetite Fair · Swelling Same · Skin Okay.
+
+### Cross-day notes (30 Nov recovery)
+- ✅ **CHAIN RESTORED** — first Stephanie reports captured since 24 Nov 20:09 (25–29 Nov + 18–19 Nov remain unlogged — confirm).
+- ✅ **No falls, no pain complaints, no perceptual-episode recurrence** in the 30 Nov reports.
+- ⚠️ **No BP/pulse/temp captured all day 30 Nov** — last reading still 24 Nov (122/85). Ask for vitals tomorrow.
+- ⚠️ **Furosemide NOT reported 30 Nov** — do not assume given (BP not taken → consistent with stop-rule caution; confirm dosing status).
+- ✅ **AVS kidney capsule taken 1:40pm** ✓ (Dr Morris med).
+- 🍽️ Meals 30 Nov: Granola w/ milk · pasta w/ chicken · rice+beans+tatale (rice skipped — chewing) · tea. **Tatale = fried plantain cake (phase-out drift)**; pasta/chicken not on the strict protocol but eaten fully — appetite good.
+- 🧡 **Uplift: son visit + care handover (family moment); she got OUT to run an errand herself (mobility/independence ✓).**
+- ⚠️ Diarrhoea (23 Nov, 3×) not re-flagged 30 Nov — presumed resolved, confirm; **Imodium STILL not stocked (12+ wks).**
+
+## 2026-12-01 (Tue) — Evening ⏰ CHECK-IN PREPARED — DELIVERY SUPPRESSED (superseded by 2 Dec morning run)
+
+- **Status:** 🟢 30 Nov reports captured and ingested (see capture above) by the concurrent 2 Dec morning run; **25–29 Nov + 18–19 Nov remain unlogged (7 days) — confirm with Stephanie.** No new 1 Dec report captured at this run. ✅ Clean low-normal BP streak holds (… → 24 Nov 122/85) — **Furosemide stop-rule (<100/>140) never triggered.** ⚠️ No BP since 24 Nov (6+ days). No falls/pain/perceptual recurrence in 30 Nov data. ⚠️ **Imodium STILL not stocked (12+ wks); 23 Nov diarrhoea not re-flagged 30 Nov (presumed resolved).** Na 161 🚩 fluids priority; sodium-recheck labs STILL unconfirmed (due ~24 Sep).
+- **Uplift:** TUE timetable = 💆 **MASSAGE (1st of week)** · TV/kitchen chats · Epsom soak offered · warm milk. 🧡 Son care handover + self-run errand 30 Nov · 🥛 milk made + stored 24 Nov · 🗣️ life-story reminiscence. 🎀 **Kenus-spa (21 Oct) recurrence ask STILL OPEN** (owner-mandated: NEVER assume). 💆 **Masseuse sessions (24 + 27 Nov) status UNKNOWN — reschedule 17 Nov no-show.**
+- **Vitals:** none captured 30 Nov (**last: 24 Nov morning BP 122/85 · P 80 · T 36.4 ✅; diastolic 85 high-normal — watch**). Evening vitals pending caregiver report.
+- **Medication:** Furosemide 20mg — not reported 30 Nov; do not assume given. **STOP/HOLD if BP <100 or >140 (RIGHT arm, standardise).** 💊 AVS kidney capsule (powdered, Dr Morris med) — taken 30 Nov 1:40pm ✓; status today pending.
+- **Dinner:** 30 Nov logged (rice+beans+tatale — rice skipped, "didn't want to chew much" ⚠️ soft-texture watch). 1 Dec dinner pending (→ MUM_FOOD_MASTER once received; TWO-MEAL/DAY ~10am + ~4pm pattern).
+- **Check-in:** ⏰ Evening prompt PREPARED for topic 4 (dinner, evening Furosemide + BP, pain/discomfort, energy/mood, day summary + missing 25–29 Nov reports, Imodium, fluids) — **NOT sent: the 2 Dec morning check-in was already posted to topic 4 minutes earlier covering the same asks; delivery suppressed this run to avoid a duplicate prompt to the caregiver.**
+- **ONE-LEVER:** **Confirm Mum is safe across the missing 25–29 Nov stretch and get Imodium stocked — the chain is back (30 Nov captured) but 7 days are still unlogged and there's been no BP reading since 24 Nov; a quick BP + the missing reports would close the gap, and Imodium (12+ wks out) covers any diarrhoea recurrence given Furosemide + Na 161 🚩 dehydration risk.**
+
+---
+
+## 2026-12-02 (Wed) — Morning ⏰ MORNING CHECK-IN
+
+- **Status:** 🟡 **Chain partial-recovery — 30 Nov full-day reports ingested (see above); 25–29 Nov + 1 Dec still unlogged** (joins 18–19 Nov = ~6 unaccounted days in the last ~2 wks). No acute red flags in the 30 Nov data: **calm day, Mood/Appetite Fair, no falls, no perceptual-episode recurrence, back settled, diarrhoea not re-flagged**. STEPHANIE_SILENT_INTAKE: **2 unprocessed → ingested (30 Nov) — remaining gap 25–29 Nov + 1 Dec**. ⚠️ **Still no BP captured since 24 Nov (122/85) — ~8 days**; Furosemide-vs-BP logging still absent.
+- **Uplift:** 🧡 **Son cared for her 30 Nov while carer out** · 🍲 kitchen foodstuff walk-through · 🏃 ran an errand. 🎀 **Kenus-spa (21 Oct) recurrence ask STILL OPEN** (owner-mandated: NEVER assume). 💆 **Masseuse cadence (24 + 27 Nov) status UNKNOWN — reschedule 17 Nov no-show.**
+- **Vitals:** not captured this morning — **last reading 24 Nov BP 122/85 · P 80 · T 36.4 ✅** (no BP in ~8 days). Asking caregiver for morning vitals — **RIGHT arm, standardised, before Furosemide dosing** (left-arm gap ~10–17 pts, 24 Sep).
+- **Medication:** Furosemide 20mg — not reported for today; do not assume given. **STOP/HOLD if BP <100 or >140 (RIGHT arm).** 💊 AVS kidney capsule — taken 30 Nov 1:40pm w/ warm water ✅; today pending.
+- **Check-in:** ⏰ **Posting the morning check-in to topic 4: breakfast (what + how much) · morning Furosemide 20mg + BP before dosing (RIGHT arm) · pain/discomfort (back settled 20–30 Nov — confirm; leg/foot numbness recurrence after 22 Nov 3:38am?) · energy/mood · mobility. Plus: FLAG the still-missing 25–29 Nov + 1 Dec reports (paste if they exist to close the ~6-day gap); confirm 23 Nov diarrhoea is fully resolved (Imodium STILL not stocked — 8 Sep, 12+ wks; with Furosemide + Na 161 🚩, any recurrence = dehydration risk); fluids through the day (Na 161 🚩); confirm masseuse sessions 24 + 27 Nov + reschedule 17 Nov no-show; kidney-capsule product name/photo for Dr Morris; sodium-recheck labs (due ~24 Sep — STILL unconfirmed); Kenus-spa recurrence ask; respect autonomy refusals (calm, not episodes).**
+- **ONE-LEVER:** **⛔ ESCALATION STANDS — H call Stephanie 0548236698 for a live verbal catch-up: only 30 Nov of the silent stretch is filled; 25–29 Nov + 1 Dec (5 days) remain unverified, and Imodium is still not stocked (12+ wks) with the 23 Nov diarrhoea not formally re-confirmed as settled — with Furosemide + Na 161 🚩, any recurrence is a dehydration risk.**
+
+---
+
+## 📋 STEPHANIE INBOX CAPTURE — 1 Dec morning (2 Dec afternoon run; CHAIN ADVANCING ✅)
+
+> Source: STEPHANIE_SILENT_INTAKE snapshot (1 entry: 1 Dec morning report — received 2 Dec 10:54). Ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER; inbox header marked [PROCESSED]. **25–29 Nov + 1 Dec afternoon/evening + 2 Dec remain the unlogged window (confirm with Stephanie).**
+
+### 2026-12-01 (Tue) — Morning report 🟢
+- **Status:** 6:30am check — feeling okay. **Lemon water brought 6:46am — she drank ALL** ✅ (fluids good, Na 161 context). Refused morning exercises with carer (7am) despite carer explaining importance — autonomy respected, no episode. 30-min chat with carer 7:45am; phone on bed 8:30am; **walk in the living room 9am** ✓ (mobility); 30-min chat 9:18am.
+- **Vitals:** **BP 118/78 · P 80 · T 36.4 ✅ healthy** (10:40am) — first BP captured since 24 Nov, and it closes the ~8-day vitals gap. Furosemide-stop rule (<100/>140) NOT triggered.
+- **Breakfast (~10am):** Corn dough porridge + 2 boiled eggs — ate all (→ MUM_FOOD_MASTER 1 Dec). Log: Mood Fair · Appetite Fair · Swelling Same · Skin Okay.
+- **Medication:** Furosemide 20mg — not explicitly reported; BP 118/78 in range so dose permitted per routine. 💊 AVS kidney capsule — not reported for 1 Dec.
+
+### Cross-day notes (1 Dec recovery)
+- ✅ **Chain now extends to 1 Dec** — 30 Nov + 1 Dec morning captured. **25–29 Nov + 1 Dec afternoon/evening + 2 Dec still unlogged (confirm).**
+- ✅ **First BP since 24 Nov captured: 118/78 healthy** — vitals gap closing; no stop-rule trigger.
+- 🍽️ Meals 1 Dec: corn dough porridge + 2 boiled eggs (breakfast, ate all). Lunch/dinner pending.
+- ✅ No falls, no pain complaints, no perceptual-episode recurrence in the 1 Dec morning report.
+- 🧡 **Uplift: lemon water all drunk + living-room walk + two long carer chats (positive interaction day).**
+- ⚠️ Furosemide + AVS not explicitly reported 1 Dec — confirm dosing. Diarrhoea not re-flagged (presumed resolved); **Imodium STILL not stocked (12+ wks).**
+
+## 2026-12-02 (Wed) — Afternoon ⏰ CHECK-IN POSTED (13:00 run)
+
+- **Status:** 🟡 **Chain advancing — 30 Nov + 1 Dec morning now ingested** (1 Dec morning: BP 118/78 ✅ healthy, first reading since 24 Nov); **25–29 Nov + 1 Dec afternoon/evening + 2 Dec still unlogged** (joins 18–19 Nov). No acute red flags in captured data: BP healthy, Mood/Appetite Fair, no falls, no perceptual-episode recurrence, back settled. STEPHANIE_SILENT_INTAKE: **1 unprocessed → ingested (1 Dec morning).** ⚠️ **Imodium STILL not stocked (8 Sep — 12+ wks); 23 Nov diarrhoea presumed resolved but not formally re-confirmed.** Na 161 🚩 fluids priority; sodium-recheck labs STILL unconfirmed (due ~24 Sep).
+- **Uplift:** 🧡 Son care handover + self-ran errand 30 Nov · 🗣️ two long carer chats + living-room walk 1 Dec · 🥛 milk made + stored 24 Nov. 🎀 **Kenus-spa (21 Oct) recurrence ask STILL OPEN** (owner-mandated: NEVER assume). 💆 **Masseuse cadence (24 + 27 Nov) status UNKNOWN — reschedule 17 Nov no-show.**
+- **Vitals:** **1 Dec morning BP 118/78 · P 80 · T 36.4 ✅ healthy** (first since 24 Nov — gap closed). Afternoon vitals pending caregiver report.
+- **Medication:** Furosemide 20mg — not explicitly reported 1 Dec; dose tolerated at 118/78 in-range. **STOP/HOLD if BP <100 or >140 (RIGHT arm, standardise).** 💊 AVS kidney capsule — not reported 1 Dec.
+- **Lunch:** 2 Dec lunch not yet reported (meals last logged 1 Dec breakfast: corn dough porridge + 2 boiled eggs, ate all). TWO-MEAL/DAY ~10am + ~4pm Dr Morris pattern.
+- **Check-in:** ⏰ **Posting the afternoon prompt to topic 4: lunch (what + how much) · afternoon Furosemide 20mg + BP before dosing (RIGHT arm) · pain/discomfort (back settled 20–30 Nov — confirm; leg/foot numbness recurrence after 22 Nov 3:38am?) · energy/mood · any incidents since morning. Plus: FLAG the still-missing 25–29 Nov + 1 Dec afternoon/evening + 2 Dec morning reports (paste if they exist to close the gap); confirm 23 Nov diarrhoea fully resolved (Imodium STILL not stocked — 8 Sep, 12+ wks; with Furosemide + Na 161 🚩 any recurrence = dehydration risk); fluids through the day (Na 161 🚩); confirm masseuse sessions 24 + 27 Nov + reschedule 17 Nov no-show; kidney-capsule product name/photo for Dr Morris; sodium-recheck labs (due ~24 Sep — STILL unconfirmed); Kenus-spa recurrence ask; respect autonomy refusals (calm, not episodes).**
+- **ONE-LEVER:** **⛔ ESCALATION TONED DOWN (no longer CRITICAL) but stands — H call Stephanie 0548236698: the recovery is real (30 Nov + 1 Dec morning captured, BP 118/78 healthy) but 25–29 Nov + 1 Dec afternoon/evening + 2 Dec still unverified (~5–6 days), and Imodium remains unstocked (12+ wks) with the 23 Nov diarrhoea not formally re-confirmed settled — with Furosemide + Na 161 🚩 any recurrence is a dehydration risk.**
+
+---
+
+## 📋 STEPHANIE INBOX CAPTURE — 1 Dec afternoon + evening (2 Dec evening run; 1 Dec gap CLOSED ✅)
+
+> Source: STEPHANIE_SILENT_INTAKE snapshot (2 entries: 1 Dec afternoon report — received 2 Dec 15:13; 1 Dec evening report — received 2 Dec 17:50). Ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER; inbox headers marked [PROCESSED]. **25–29 Nov + 2 Dec remain the unlogged window (confirm with Stephanie).**
+
+### 2026-12-01 (Tue) — Afternoon report 🟡 back-pain recurrence (first since 17 Nov)
+- **Status:** Refused walk with carer 11am (carer explained importance; she still refused — autonomy respected, no episode); **⚠️ back pain complaint 11:32am — refused hot-water massage AND refused ointment application** (first pain complaint since 17 Nov; back had been settled 20–30 Nov); porch sit ~15min 12pm; **compound walk 12:46pm ✓** (mobility); 30-min chat with carer 2pm; kitchen chat 3pm; **made fufu with carer 3:30pm — taught her exactly how she wants it** 🧡 (purposeful/directing activity — Leiths-trained cooking-direct style uplift).
+- **Vitals:** none captured (no BP/pulse/temp).
+- **Medication:** 💊 **AVS kidney capsule taken 1:30pm ✓**; Furosemide 20mg — not explicitly reported.
+- **Dinner (meal 2/2, 3:52pm):** **Fufu with chicken soup — ate all** ⚠️ chicken = meat (protocol is vegan + fresh fish ONLY) — noted drift; appetite good. (→ MUM_FOOD_MASTER 1 Dec Dinner)
+- **Log:** Mood Fair · Appetite Fair · Swelling Same · Skin Okay.
+
+### 2026-12-01 (Tue) — Evening report 🟢
+- **Status:** Sitting on bed 5:15pm; **refused Epsom-salt feet soak 6pm and evening exercises 6:31pm** (declines consistent with afternoon refusals — autonomy, no episodes); phone on bed 7pm; lights off + laid in bed 7:23pm; goodnight 7:30pm — calm, early night.
+- **Vitals:** none captured.
+- **Log:** Mood Fair · Appetite Fair · Swelling Same · Skin Okay.
+
+### Cross-day notes (1 Dec recovery)
+- ✅ **1 Dec gap now fully closed** (morning ingested 2 Dec afternoon run; afternoon + evening now) — chain extends through 1 Dec.
+- ⚠️ **Back pain RECURRED 1 Dec 11:32am** — first pain complaint since 17 Nov; she refused both massage and ointment. Watch: any recurrence/worsening? (Known issue since Aug 2026; standing ibuprofen gel + paracetamol PRN.)
+- ⚠️ **No BP/pulse/temp captured in 1 Dec afternoon/evening reports** — latest reading remains 1 Dec morning **BP 118/78 · P 80 · T 36.4 ✅ healthy**.
+- ✅ 💊 **AVS kidney capsule taken 1:30pm ✓** (Dr Morris med).
+- ⚠️ Furosemide 20mg not explicitly reported 1 Dec — confirm dosing status.
+- 🍽️ Meals 1 Dec: corn dough porridge + 2 boiled eggs (am, all) · **fufu + chicken soup** (3:52pm, all) ⚠️ chicken meat drift.
+- 🧡 **Uplift: taught carer to make fufu her exact way (purposeful/directing activity); compound walk; two long carer chats — positive interaction day.**
+- ⚠️ Diarrhoea not re-flagged (23 Nov episode presumed resolved); **Imodium STILL not stocked (8 Sep — 12+ wks).**
+
+## 2026-12-02 (Wed) — Evening ⏰ EVENING CHECK-IN POSTED
+
+- **Status:** 🟢 **1 Dec full-day now captured (morning + afternoon + evening)** — chain extends through 1 Dec; **25–29 Nov + 2 Dec still unlogged** (joins 18–19 Nov). 🟡 **Back pain RECURRED 1 Dec 11:32am (first since 17 Nov) — she refused massage + ointment; confirm status today.** BP healthy at last reading (1 Dec am 118/78). No falls, no perceptual-episode recurrence. ⚠️ **Imodium STILL not stocked (8 Sep — 12+ wks); 23 Nov diarrhoea not re-flagged (presumed resolved, not formally re-confirmed).** Na 161 🚩 fluids priority; sodium-recheck labs STILL unconfirmed (due ~24 Sep).
+- **Uplift:** 🧡 **Fufu-making session 1 Dec — taught carer her exact method (purposeful/directing activity)** · 🚶 compound walk 1 Dec · 🗣️ two 30-min carer chats 1 Dec · 🧡 son care handover 30 Nov · 🥛 milk made + stored 24 Nov. 🎀 **Kenus-spa (21 Oct) recurrence ask STILL OPEN** (owner-mandated: NEVER assume — did she enjoy wax+pedicure+manicure, want a recurrence?). 💆 **Masseuse cadence (24 + 27 Nov) status UNKNOWN — reschedule 17 Nov no-show.**
+- **Vitals:** none captured 1 Dec afternoon/evening — **last: 1 Dec morning BP 118/78 · P 80 · T 36.4 ✅ healthy** (first since 24 Nov). Evening vitals pending caregiver report.
+- **Medication:** Furosemide 20mg — not explicitly reported 1 Dec; do not assume given. **STOP/HOLD if BP <100 or >140 (RIGHT arm, standardise).** 💊 AVS kidney capsule — taken 1 Dec 1:30pm ✓.
+- **Dinner:** 1 Dec logged (fufu + chicken soup, all ⚠️ meat drift). 2 Dec dinner pending (→ MUM_FOOD_MASTER once received; TWO-MEAL/DAY ~10am + ~4pm is the Dr Morris pattern).
+- **Check-in:** ⏰ **Posted evening prompt to topic 4 (delivered via this job's `deliver` target) asking about dinner (what + how much), evening Furosemide 20mg + BP before dosing (RIGHT arm), pain/discomfort (⚠️ back recurred 1 Dec 11:32am — she refused massage + ointment; any recurrence today? status?), energy/mood, and an overall day summary. Plus: FLAG the still-missing 25–29 Nov + 2 Dec morning/afternoon reports (paste if they exist to close the gap); confirm 23 Nov diarrhoea fully resolved (Imodium STILL not stocked — 8 Sep, 12+ wks; with Furosemide + Na 161 🚩 any recurrence = dehydration risk); fluids through the day (Na 161 🚩); confirm masseuse sessions 24 + 27 Nov + reschedule 17 Nov no-show; kidney-capsule product name/photo for Dr Morris; sodium-recheck labs (due ~24 Sep — STILL unconfirmed); Kenus-spa recurrence ask; respect autonomy refusals (calm, not episodes).**
+- **ONE-LEVER:** **Confirm the 1 Dec back pain has not returned and get Imodium stocked — back pain recurred 1 Dec (she refused massage + ointment), and with 2 Dec's reports still due, a quick evening BP + confirmation the back settled is the priority; Imodium remains 12+ wks out and with Furosemide + Na 161 🚩 any diarrhoea recurrence is a dehydration risk.**

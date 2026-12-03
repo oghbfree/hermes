@@ -36,7 +36,6 @@ Single source of truth for recurring hard deadlines and open loops that must not
 | **Faulty-grinder repair bench decision** | 18 Nov | daily-sales-log 18/11 | 2nd dead grinder cleared as-is (Bosch 8115C 250, £10 cost; B&D 12/11 270). Working unit would fetch 500-700 — is a repair bench worth it, or keep selling as-is? H decision |
 | **20 Nov sales row — MISSING** | 20 Nov | daily-sales-log | No 20/11 (Fri) entry logged — now ~8 days overdue. Get figures from H / log them |
 | **17 Nov + 26 Nov sales rows — MISSING** | 17/26 Nov | daily-sales-log | 17/11 (Tue) and 26/11 (Thu) are working days with no rows — confirm whether sales happened; log or close |
- **25 Nov sales row — dated 27/11 (typo)** | 25 Nov | daily-sales-log | RESOLVED 28/11 — row logged (3,440, Ske-man clearance bulk 3,000) but dated "27/11" when 27 Nov = Fri; actual day Tue 25/11 — date typo, figures present |
 | **Ske-man bulk clearance COGS (3,000)** | 25 Nov | daily-sales-log 27/11-row | 10 Amazon bags + 10 TVs + 4 carpet + table + 4 garden machines = 3,000 — cost NOT stated (clearance stock); confirm for true margin |
 | **Ironing board cost (19 Nov walk-in)** | 19 Nov | daily-sales-log 19/11 | Sold 100, cost not stated — confirm for COGS entry |
 | **B2B repeat-buyer broadcast** | ongoing | b2b-wholesale-leads.md + sales log | WhatsApp **Eric** (Enterprise Ins) when office/IT stock lands; **Dr Lomotey** (Cocoa Clinic) for furniture/office; **tool lover** 0245849519 for mechanic's tools; **Edwin Kwabena Adubofuor** (0550253348, contractor w/ ministries contract); **Theophilus** (0500599813, Airbnb host); **Emmanuel** (tennis Mon) for rackets/sports |
@@ -61,5 +60,6 @@ No sourcing action taken automatically — H evaluates each for arbitrage. Suppl
 ## ✅ Resolved
 
 *(move items here with date when done)*
+- **25 Nov sales row — dated 27/11 (typo)** — resolved 28/11: row logged (3,440, Ske-man clearance bulk 3,000) but dated "27/11" (27 Nov = Fri); actual day 25/11 — date typo, figures present. (Moved from Open 02/12.)
 - **Christmas UK order** — deadline passed 31 Oct 2026; order LOCKED 31 Oct, pivot to local suppliers (resolved 2 Nov 26). Xmas gap ~291 still tracked separately
 - **Olymech RFQ** — submitted 01 Oct (RFQ 6000997164) → now tracking as follow-up above

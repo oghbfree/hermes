@@ -107,8 +107,10 @@
 | C1 | **Front room window doesn't open / rotting** | Also the **front bay window** — chasing Southwark Council as Plan B (see below) |
 | C2 | **Kitchen window not opening** | |
 | C3 | **Front door lock not closing properly** — have to push hard | Overlaps item 1 above |
-| C4 | **Washing machine — motor** | Repair or replace |
+| C4 | **Washing machine — not spinning, not extracting water** | ✅ **NOW WITH DREAD (Tasleem)** — not Costa. Logged 2/12/26 |
 | C5 | **Bathroom door doesn't lock — needs new lock**, also paint | Overlaps item 6 (paint) |
+| C6 | **Microwave — not heating, turntable not turning** | ✅ **DREAD**, logged 2/12/26 |
+| C7 | **Collection of bed base + sofa** | ✅ **DREAD** (removals), logged 2/12/26 |
 
 **Workmen — 21A Philip Walk**
 
@@ -126,6 +128,15 @@
 **Costa — +44 7917 459373** (has worked here before)
 - Carried out work previously; supplied the outstanding list C1–C5 above.
 - Contact him for the window works + washing machine motor.
+
+**Dread Removals — Tasleem +44 7956 990748**
+- Furnished 21A on 23 Nov 2026 (sofa bed free, washing machine £70, microwave £15, delivery £75).
+- ✅ **2 Dec 2026:** H spoke to him. Taking **C4 washing machine** (not spinning/extracting),
+  **C6 microwave** (not heating, turntable dead) and **C7 collection of the bed base + sofa**.
+  Available **Thu 3 or Fri 4 Dec**. Message sent (`3EB0559D086DB12FB78EF2`) to lock Thursday,
+  quoting that Friday is held for the council contractor, and to price the collections.
+- ⚠️ Both machines were cheap second-hand buys — **if repair costs more than replacement, replace.**
+  That question is put to him directly.
 
 **Southwark Council — Plan B for the front bay window**
 - If Costa can't do the front bay window (rot), escalate to Southwark Council as the
@@ -760,7 +771,11 @@ Rather than removing the ~40+ mature palm trees for 1,500-2,000 GHS, they're bei
 - [ ] **C1 — Front room window doesn't open / rotting** (+ front bay window)
 - [ ] **C2 — Kitchen window not opening**
 - [ ] **C3 — Front door lock not closing properly (have to push hard)**
-- [ ] **C4 — Washing machine motor** ⚠️ **NOT in Costa's revised brief** — confirm with H whether it's dropped or missed
+- [ ] **C4 — Washing machine (not spinning / not extracting)** ✅ **RESOLVED WHO DOES IT:** goes to
+      **Dread / Tasleem 07956 990748**, NOT Costa. H spoke to him 2/12/26; he can attend Thu 3 or
+      Fri 4 Dec. Message sent asking him to confirm Thursday + price.
+- [ ] **C6 — Microwave (not heating, turntable not turning)** → Dread, same visit
+- [ ] **C7 — Collection of bed base + sofa** → Dread, same visit
 - [ ] **C5 — Bathroom door doesn't lock — new lock needed, plus paint** → now with **Costa**
 - [x] **Message Costa (07917 459373)** ✅ SENT then REVISED by H — Costa to do ALL the work,
       cheaply and ASAP. One price for the job + when he can get there.

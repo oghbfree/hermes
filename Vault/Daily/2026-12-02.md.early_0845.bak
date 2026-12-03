@@ -1,0 +1,29 @@
+# 2026-12-02 (Wed) — Daily Note
+
+## Related
+- [[INTEGRATED_INSIGHTS_2026-12-02]] · [[INTEGRATED_INSIGHTS_2026-11-30]] · [[2026-11-30]] · [[daily-sales-log]]
+- [[MUM_MEDICAL_MASTER]] · [[STEPHANIE_INBOX]] · [[H_MEDICAL_MASTER]] · [[SECURITY_AUDIT_2026-12-02]]
+
+---
+
+## Day at a glance
+- **Mum:** 🟡 Chain PART-recovered — 30 Nov reports ingested (morning/afternoon/evening; AVS capsule ✅). **25–29 Nov + 1 Dec still unlogged; NO BP since 24 Nov (~8d); Imodium OUT (12+ wks).** ESCALATION: H call Stephanie 0548236698.
+- **H:** 🔴 Food diary 19-day silence; no vitals ~100d; Renerve ZERO 65d; acute-free 64d 🟢. Morning check posted (topic 2).
+- **Dad:** Check-in sent 30 Nov (no reply); winter-jab window closing ~6 Dec — ONE GP call.
+- **Business:** 🔴 **Tue 1 Dec row MISSING from ledger** (DEADLINES shows 3 spray cans = 30 GHS only). Jiji 1,416 live / 1,452 ledger, 27 left-Jiji, 1,443 unzoned. FB 886 price-drop proposals await H OK. Hagija 4,000 overdue.
+- **Security:** 🟡 ATTENTION — TG token VALID, 0 .env ✅; **MATRIX err RECURRED 08:39** (restart pending); sub-profile TG fatal dup-credential; c3db50 flooder still enabled.
+- **System:** Dec 1 morning provider failures (~10 jobs, 12:13–12:44) self-healed; Dec 2 morning wave 08:33–08:39 catch-up OK; github-memory-backup SUCCESS (c015416, 129 files); backup verified 29 Nov, next 6 Dec.
+
+## Files written / updated
+- `Vault/insights/INTEGRATED_INSIGHTS_2026-12-02.md` (full synthesis)
+- `memories/MEMORY.md` (consolidated: 02 Dec state, stale 30 Nov detail pruned)
+- This note. (Retroactive `2026-12-01.md` also created — Dec 1 had no daily note.)
+
+## Open priorities today
+1. H call Stephanie 0548236698 — Mum safety across 25–29 Nov + 1 Dec; fresh BP; Imodium.
+2. Log 01/12 (Tue) sales row (spray cans 30 GHS) + 17/20/26 Nov rows.
+3. Kill c3db50 checkin-mum flooder (still ~1 output/min).
+4. `hermes gateway restart` (MATRIX err 08:39).
+5. H: BP now + Renerve reorder + one meal · Dad: GP call before 6 Dec · Chase Hagija 4,000.
+
+*Daily note by integrated-daily-synthesis · 2026-12-02 (catch-up AM run).*

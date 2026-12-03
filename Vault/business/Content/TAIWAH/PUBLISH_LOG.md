@@ -52,6 +52,13 @@ metrics**, and the only number that matters at the end is sales.
 
 ---
 
+| Watched Closer | FB / IG / TikTok / YT / WA | 2 Dec 2026 | | | | | | | | |
+| Roscomar Cross Canvas (BF) | FB / IG / TikTok / YT / WA | 2 Dec 2026 | | | | | | | | |
+
+> Blank stays blank — views are only filled when actually measured. Posted = H's direct word, 2 Dec 2026.
+> ⚠️ Roscomar is a **dated** promo (window closed 2 Dec) — it breaches the timeless rule §2b and must not be re-run.
+> ⚠️ Watched Closer shipped at 480×854 (floor) with **no series-ID pill**.
+
 ## Known evidence so far (from before this log existed)
 
 - **Facebook Page reels outperform text badly:** 07/11 reel = **224 views / 10m17s watch**; 05/11 reel

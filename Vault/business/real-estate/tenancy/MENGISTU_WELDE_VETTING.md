@@ -189,7 +189,72 @@ Also worth knowing: **EPC in this block is E** on several flats — E is the leg
 
 ---
 
-## 10. Pre-screening sent 1 Dec 2026 (8 questions in one message)
+## 11. HIS ANSWERS — RECEIVED 1 Dec 2026 (8/8 answered)
+
+| # | Question | Answer | Verdict |
+|---|----------|--------|---------|
+| 1 | Occupants | **3 only** — Mengistu Eshete Welde (17/07/1982, 44) · Yeabnew Mengistu Eshete (07/10/2013, **13**) · Natay Mengistu Eshete (30/09/2015, **11**) | ✅ no 4th adult — no extra Right to Rent exposure |
+| 2 | Benefits + amount | Housing support **£1,738.37** + child benefit **£194.78** = **£1,933.15/mo**; salary net **£2,383**; total **£4,316** | ⚠️ figure is *his verbal number* — needs the award letter |
+| 3 | Guarantor | No homeowner guarantor. Can provide a **paid professional guarantor**, or offers **2 months' rent as a guarantee** | ⚠️ **the 2-month offer CANNOT be accepted — see §11b** |
+| 4 | Current address | **Living with friends** for the last few months; can give a reference from a previous tenancy | ⚠️ weakest point — no current landlord ref |
+| 5 | Move-in date | **Immediately** on agreed terms | ✅ flat empty since 10 Sept |
+| 6 | Right to Rent | Share code to follow | 🟡 outstanding |
+| 7 | Employment | Payslips to follow + **manager's contact** (phone + email), manager already briefed | 🟡 outstanding |
+| 8 | Schooling | **Boys already at Southwark schools** — that is why he wants to stay in the borough | ✅ strongest stability signal in the file |
+
+## 11a. The affordability maths, re-run on HIS figures (1/12/26)
+
+| Measure | Figure |
+|---|---|
+| Benefits / month | **£1,933.15** |
+| Salary net / month | **£2,383** |
+| **Total net / month** | **£4,316.15** |
+| Rent | £1,800 |
+| Rent as % of net | **41.7%** |
+| **Annual net vs annual rent** | £51,794 vs £21,600 = **2.40×** |
+| Monthly headroom after rent | £2,516 |
+| **Housing support vs rent** | **£1,738.37 covers 96.6% of £1,800** |
+
+### The two things this shows
+
+1. **He fails the 2.5× rule on net income (2.40×)** — passing only if you count benefits as
+   income, which referencing will. It is a thin pass at best, with two dependent children.
+2. **The rent is 96.6% funded by housing support.** Salary net alone is only £2,383 — rent
+   would be 75.5% of it. **Without the benefit award this tenancy does not exist.** Any
+   reassessment, LHA cap change or move that alters the award is an instant arrears risk.
+   → **A guarantor is not optional here. It is the whole security of the deal.**
+
+## 11b. ⚠️ THE 2-MONTH "GUARANTEE" OFFER — LEGALLY UNTAKEABLE
+
+He offers **2 months' rent = £3,600** as security. That is **£1,523.08 above the legal cap.**
+
+| Item | Amount |
+|---|---|
+| Max permitted deposit (5 weeks' rent) | **£2,076.92** |
+| He offers | £3,600.00 |
+| **Excess — a prohibited payment** | **£1,523.08** |
+
+Under the **Tenant Fees Act 2019** a deposit cannot exceed 5 weeks' rent, and calling it a
+"guarantee" to get round the cap is a prohibited payment. Taking it exposes H to a
+tribunal repayment order plus a penalty of up to 3× the amount. **Decline it, clearly and
+in writing, and offer the lawful alternative.**
+
+## 11c. Decision gate — what to accept
+
+| Requirement | Why |
+|---|---|
+| **Deposit capped at £2,076.92** (5 weeks) | the law; no negotiation possible |
+| **A regulated UK guarantor** — name the company, 12-month cover, contractual liability (e.g. Housing Hand) | with 2.40× on net and 96.6% benefit funding, this is the only real assurance. A fee-paid "guarantor service" that is not on the hook is worthless |
+| **Benefit award letter** showing £1,738.37 housing support, and **how it is paid** (to him or direct) | if direct/APA, that materially de-risks the rent |
+| **3 months' payslips + employer reference** confirming permanent, not agency | as asked |
+| **Previous landlord reference** + why he has been with friends | last-tenancy conduct is unknown |
+| **Share code + face check** against the man who viewed | statutory, and guards against relay fraud |
+
+**Recommendation: proceed, but conditionally.** He is a genuine, engaged, well-schooled
+applicant with two boys already settled in Southwark schools — that stability is worth
+something real. But at 2.40× net with the rent almost entirely benefit-funded, **without an
+acceptable guarantor this is a decline.**
+
 
 Sent through the OpenRent thread (47975955), answered so far: **none yet**.
 
@@ -216,3 +281,41 @@ Sent through the OpenRent thread (47975955), answered so far: **none yet**.
 4. **Then and only then** — OpenRent referencing (£30) → Right to Rent face-check against the
    person who attended → AST + deposit protection within 30 days (§7).
 
+---
+
+## §12 — UPDATE 2 DEC 2026 (WhatsApp, 14:46–15:08)
+
+Three more messages, self-driven, no prompting:
+
+| # | Point | His words (essence) | Verdict |
+|---|---|---|---|
+| 1 | Deposit | "hopefully you gonna take £1800 as deposit as it was advertised on openrent" | ✅ **LAWFUL — accept.** £1,800 is £276.92 UNDER the 5-week cap (£2,076.92). He has dropped the £3,600 offer himself. |
+| 2 | Guarantor funding | wants to pay the guarantor fee "as extra deposit" | ⚠️ **REDIRECT.** Fee must go direct to the guarantor company. Any sum held above 5 weeks is a deposit in law → prohibited payment. |
+| 3 | Housing benefit | "I can choose an option that the council will deposit the rent direct to your bank account" | ✅ **BEST NEWS IN THE FILE.** Removes the payment-timing risk. Instruct him to elect it, in writing. |
+| 4 | Schools (now named) | **Ark Walworth Academy** (secondary) + **Michael Faraday Primary** | ✅ Genuinely local to Walworth. Strengthens stability case. |
+| 5 | School horizon | wants them to continue this academic year, "joined closer schools next academic year" | ℹ️ Disclosed honestly, unprompted. Plan for a ~1-year tenancy, not long-let. |
+| 6 | Documents | "I think I tried to provide the details you asked me for" | ❌ **NOTHING HAS ARRIVED.** No share code, no payslips, no manager details, no landlord reference, no award letter. He believes he sent them. |
+
+### Deposit position — final
+
+| Figure | Amount | Status |
+|---|---|---|
+| Advertised on OpenRent | £1,800 | ✅ offered by him, lawful, under cap |
+| 5-week legal maximum | £2,076.92 | ceiling |
+| Headroom | £276.92 | he is BELOW the cap — no compliance issue |
+| Earlier 2-month offer | £3,600 | ❌ withdrawn; was £1,523.08 over the cap |
+
+No prohibited payment risk remains **provided** the guarantor fee never passes through the landlord's hands.
+
+### Effect on the verdict
+
+**Conditional yes → conditional yes, marginally stronger.**
+- Affordability unchanged at 2.40× (fails the 2.5× screen) — the guarantor is still the deciding factor
+- Benefit direct payment materially improves the risk profile
+- Still a **decline without an acceptable named guarantor**
+
+### Open items
+
+1. Guarantor company name + terms — **the only genuine blocker now**
+2. All six documents — he believes sent, none received
+3. Written confirmation he will elect direct payment

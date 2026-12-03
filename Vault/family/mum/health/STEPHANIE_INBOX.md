@@ -723,7 +723,7 @@ Skin: Okay
 ## 2026-11-24 20:09 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER 25 Nov morning (milk made + stored; National Lotteries reminiscence = cognitive engagement)]
 - I've done the milk and it's being stored in the fridge. Yes, she talks about the fact that she used to work at the National Lotteries and many other stories about her.
 
-## 2026-11-30 20:48 (from 233548236698)
+## 2026-11-30 20:48 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 1 Dec]
 - 30/11/2026 MORNING REPORT
 @6:28am: A quick check was done and she said she is feeling okay. Carer made her know she will be going out to make some rounds for herself. Carer made her also know that her son will be coming to take care of her while she’s absent.
 @7:30am: Her son came and carer entrusted Madam Comfort’s brunch(Granola with milk) when she’s absent.
@@ -746,8 +746,8 @@ Appetite: Fair
 Swelling: Same
 Skin: Okay
 
-## 2026-11-30 20:53 (from 233548236698)
-- 30/11/2026 EVENING REPORT
+## 2026-11-30 20:53 (from 233548236698) [PROCESSED]
+- 30/11/2026 EVENING REPORT [PROCESSED]
 @4:40pm: She requested for tea which was done and brought to her.
 @5pm: She came to kitchen and went through the foodstuff with her carer.
 @5:13pm: She had a chat with her carer for about 10mins and went back to her room.
@@ -755,6 +755,54 @@ Skin: Okay
 @5:48pm: She went to run an errand and came back.
 @6:49pm: She turned off her bedroom lights and laid in her bed.
 @7:42pm: They bid each other goodnight.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
+
+## 2026-12-02 10:54 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 2 Dec (1 Dec morning report: BP 118/78 ✅ P80 T36.4; breakfast corn dough + 2 eggs all)]
+- 1/12/2026 MORNING REPORT [PROCESSED]
+@6:30am: A quick check was done and she said she is feeling okay.
+@6:46am: Lemon water was brought to her and she drank all of it.
+@7am: Carer asked to do some morning exercises with her but she refused. Carer elaborated on the importance of it but she still refused.
+@7:45am: She had a chat with her carer for about 30mins.
+@8:30am: She was sitting on her bed, looking through her phone.
+@9am: She had a walk in the living room and went back to her room.
+@9:18am: She called carer to her room and had a chat with her for about 30mins.
+@10am: Breakfast (Corn dough porridge with 2 boiled eggs) was brought to her and she ate all of it.
+@10:40am: Vital signs was BP: 118/78, P: 80, T: 36.4
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
+
+## 2026-12-02 15:13 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 2 Dec evening (1 Dec afternoon report: back pain ⚠️ refused treatment, AVS ✓ 1:30pm, fufu + chicken soup all)]
+- 1/12/2026 AFTERNOON REPORT [PROCESSED]
+@11am: Carer asked her to go for a walk with her but she refused. Carer told her about importance of it and how she keeps refusing won’t help her but she still refused.
+@11:32am: She complained of back pain. Carer asked to massage her with hot water but she said no. Carer then asked to just apply ointment on the site but she still refused.
+@12pm: She went to sit at the porch for about 15mins.
+@12:46pm: She had a walk in the compound and came back to her room.
+@1:30pm: She took her AVS medication.
+@2pm: She had a chat with her carer for about 30mins.
+@3pm: She came to the kitchen and had a brief chat with her carer and went back to her room.
+@3:30pm: She came to the kitchen and made fufu with her carer. She taught her carer exactly how she wants it and went back to her room.
+@3:52pm: Fufu with chicken soup was brought to her and she ate all of it.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
+
+## 2026-12-02 17:50 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER 2 Dec evening (1 Dec evening report: calm early night; refused Epsom soak + evening exercises)]
+- 1/12/2026 EVENING REPORT [PROCESSED]
+@5:15pm: She was in her room sitting on her bed.
+@6pm: Carer asked her to do Epsom salt feet soak but she said no.
+@6:31pm: Carer asked her to do evening exercises with her but she refused.
+@7pm: She was sitting on her bed, looking through her phone.
+@7:23pm: She turned off her bedroom lights and laid in her bed.
+@7:30pm: They bid each other goodnight.
 LOG KEYS
 Mood: Fair
 Appetite: Fair

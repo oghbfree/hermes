@@ -1,0 +1,178 @@
+{
+  "_meta": {
+    "system": "CONTENT QUEUE — machine-readable state",
+    "doctrine": "QUEUE_README.md (single source of truth, merged 30/11/26)",
+    "view": "WEEKLY_DASHBOARD.canvas",
+    "week": "2026-11-29/2026-12-05",
+    "week_label": "Sun 29 Nov – Sat 5 Dec 2026",
+    "generated": "2026-12-02T16:30:00+00:00",
+    "generated_by": "sat-nav",
+    "counts": {
+      "slots": 7,
+      "ready": 0,
+      "produced": 1,
+      "empty": 4,
+      "posted": 2,
+      "skipped": 0
+    }
+  },
+  "slots": [
+    {
+      "id": "sun-2026-11-29",
+      "date": "2026-11-29",
+      "day": "SUN",
+      "series": "2Real general (rotation)",
+      "title": "Sunday groups bundle — 5 stills + 5 captions",
+      "hook": null,
+      "runtime_s": null,
+      "resolution": null,
+      "type": "stills",
+      "file": "content-output/sunday-groups/2026-11-29/",
+      "status": "produced",
+      "note": "Sunday engine (cron 97102385b430) output — NOT video. 5 stills: A1 akoma-parents, G1 uk-tool-stack, G2 tool-first-time, G3 gorilla-set, G4 catalogue.",
+      "platforms": {
+        "fb": false,
+        "ig": false,
+        "tiktok": false,
+        "youtube": false,
+        "wa": false
+      }
+    },
+    {
+      "id": "mon-2026-11-30",
+      "date": "2026-11-30",
+      "day": "MON",
+      "series": "2Real product promo (Roscomar/GBP)",
+      "title": "Roscomar Cross Canvas — Black Friday",
+      "hook": "Roscomar White & Black Cross Canvas",
+      "runtime_s": null,
+      "resolution": null,
+      "type": "video",
+      "file": "content-assets/2real/roscomar_blackfriday_video_20261130.mp4",
+      "status": "posted",
+      "note": "POSTED 2/12/26 (H confirmed). Note: dated promo, window closed 2 Dec.",
+      "platforms": {
+        "fb": true,
+        "ig": true,
+        "tiktok": true,
+        "youtube": true,
+        "wa": true
+      },
+      "posted_at": "2026-12-02T16:30:00+00:00"
+    },
+    {
+      "id": "tue-2026-12-01",
+      "date": "2026-12-01",
+      "day": "TUE",
+      "series": "Red Flag + fix",
+      "title": null,
+      "hook": null,
+      "runtime_s": null,
+      "resolution": null,
+      "type": null,
+      "file": null,
+      "status": "empty",
+      "note": "No video produced. Red Flag slot missed.",
+      "platforms": {
+        "fb": false,
+        "ig": false,
+        "tiktok": false,
+        "youtube": false,
+        "wa": false
+      }
+    },
+    {
+      "id": "wed-2026-12-02",
+      "date": "2026-12-02",
+      "day": "WED",
+      "series": "2Real general — craft / reputation",
+      "title": "Watched Closer",
+      "hook": "Being a woman in this trade means I get watched closer.",
+      "runtime_s": 28.04,
+      "resolution": "480x854",
+      "type": "video",
+      "file": "content-output/batch-2026-12-02/wed-2real-watched-closer.mp4",
+      "source_folder": "C:/Users/User/Downloads/12 watched closer/",
+      "script": "TAIWAH/SCRIPTS/new-batch/idea-3-woman-couldnt/3B-watched-closer.md",
+      "status": "posted",
+      "note": "POSTED 2/12/26 (H confirmed). QC: payoff pill 'OUTWORK THE DOUBT' + CTA 0204252252 held to end confirmed on frames; no series-ID pill; 480x854 (floor).",
+      "pills": [
+        "@taiwah.builds (handle, 0s)",
+        "OUTWORK THE DOUBT (payoff)",
+        "0204252252 (CTA, held to end)"
+      ],
+      "caption": "Being a woman in this trade means I get watched closer.\n\nSo I made that work for me. When someone doubts me, I make them look at the finish. The straight lines. The joint that does not shift.\n\nI built a reputation on outworking the doubt, not on shouting back. And now the referrals come from the people who once underestimated me.\n\nThat is the win.\n\n📱 0204252252\n\n#2Real #GhanaCraft #WomenInTrades #AccraBusiness #Woodworking #BuildersOfGhana",
+      "platforms": {
+        "fb": true,
+        "ig": true,
+        "tiktok": true,
+        "youtube": true,
+        "wa": true
+      },
+      "posted_at": "2026-12-02T16:30:00+00:00"
+    },
+    {
+      "id": "thu-2026-12-03",
+      "date": "2026-12-03",
+      "day": "THU",
+      "series": "Product showcase",
+      "title": null,
+      "hook": null,
+      "runtime_s": null,
+      "resolution": null,
+      "type": null,
+      "file": null,
+      "status": "empty",
+      "note": "Hero item must pass the stock gate (§2c) — repeat-stocked lines only.",
+      "platforms": {
+        "fb": false,
+        "ig": false,
+        "tiktok": false,
+        "youtube": false,
+        "wa": false
+      }
+    },
+    {
+      "id": "fri-2026-12-04",
+      "date": "2026-12-04",
+      "day": "FRI",
+      "series": "2Real general — craft advice",
+      "title": null,
+      "hook": null,
+      "runtime_s": null,
+      "resolution": null,
+      "type": null,
+      "file": null,
+      "status": "empty",
+      "note": null,
+      "platforms": {
+        "fb": false,
+        "ig": false,
+        "tiktok": false,
+        "youtube": false,
+        "wa": false
+      }
+    },
+    {
+      "id": "sat-2026-12-05",
+      "date": "2026-12-05",
+      "day": "SAT",
+      "series": "2Real general (rotation)",
+      "title": null,
+      "hook": null,
+      "runtime_s": null,
+      "resolution": null,
+      "type": null,
+      "file": null,
+      "status": "empty",
+      "note": "Rotation week: Motivational → Weekend Prep → Book Quote → Lighter.",
+      "platforms": {
+        "fb": false,
+        "ig": false,
+        "tiktok": false,
+        "youtube": false,
+        "wa": false
+      }
+    }
+  ]
+}

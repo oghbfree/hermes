@@ -3,93 +3,108 @@
     {
       "id": "header",
       "type": "text",
-      "text": "# 📅 CONTENT QUEUE — Week of [DATE]\n\n**7 videos queued · 0 posted · 0 skipped**\n\nSay **\"what posts today?\"** in chat for today's video + caption.\n\nClick **[View]** to preview video · Click **[Post]** to mark posted.",
+      "text": "# 📅 CONTENT QUEUE — Sun 29 Nov → Sat 5 Dec 2026\n\n**7 slots · 2 POSTED · 1 PRODUCED · 4 EMPTY · 0 READY**\n\n`queue.json` = the state · `QUEUE_README.md` = the doctrine · this canvas = the view.\n\nSay **\"what posts today?\"** for today's video + caption · **\"posted\"** to log it.",
       "x": 0,
       "y": 0,
-      "width": 800,
-      "height": 150,
+      "width": 1570,
+      "height": 170,
+      "color": "5"
+    },
+    {
+      "id": "sun",
+      "type": "text",
+      "text": "## SUN · 29 Nov 2026\n**Series:** 2Real general · rotation\n\n### Sunday groups bundle\n**Hook:** —\n**Runtime:** n/a (stills)\n**Resolution:** n/a\n**Status:** 🔵 PRODUCED\n\n**File:** `content-output/sunday-groups/2026-11-29/`\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n**Note:** Sunday engine output (cron `97102385b430`) — 5 stills + 5 captions, not video.",
+      "x": 0,
+      "y": 210,
+      "width": 370,
+      "height": 440,
       "color": "5"
     },
     {
       "id": "mon",
       "type": "text",
-      "text": "## MON [DATE]\n**UK-vs-Ghana Series**\n\n### [TITLE HERE]\n\n**Hook:** [hook text]\n\n**Runtime:** [XX]s\n\n**Status:** 🟦 QUEUED\n\n---\n\n[[mon-uk-vs-ghana-SCRIPT.md|View Script]]\n\n**Video:** `content-output/batch-YYYY-MM-DD/mon-*.mp4`\n\n**Caption:**\n```\n[caption here]\n```\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n---\n\n**Mark Posted:** Say `posted` in chat after uploading to all 5 platforms.",
-      "x": 0,
-      "y": 180,
-      "width": 350,
-      "height": 400,
-      "color": "1"
+      "text": "## MON · 30 Nov 2026\n**Series:** 2Real product promo · Roscomar\n\n### Roscomar Cross Canvas — Black Friday\n**Hook:** Roscomar White & Black Cross Canvas\n**Runtime:** n/a\n**Resolution:** n/a\n**Status:** ✅ POSTED 2 Dec · ⚠️ window now closed\n\n[[GBP_FIRST_POST_ROSCOMAR|View GBP post]]\n\n**File:** `content-assets/2real/roscomar_blackfriday_video_20261130.mp4`\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n**Note:** Dated promo — window closes 2 Dec. Breaches timeless rule §2b, so it cannot run after today.",
+      "x": 400,
+      "y": 210,
+      "width": 370,
+      "height": 440,
+      "color": "2"
     },
     {
       "id": "tue",
       "type": "text",
-      "text": "## TUE [DATE]\n**Red Flag Series**\n\n### [TITLE HERE]\n\n**Hook:** [hook text]\n\n**Runtime:** [XX]s\n\n**Status:** 🟦 QUEUED\n\n---\n\n[[tue-red-flag-SCRIPT.md|View Script]]\n\n**Video:** `content-output/batch-YYYY-MM-DD/tue-*.mp4`\n\n**Caption:**\n```\n[caption here]\n```\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n---\n\n**Mark Posted:** Say `posted` in chat after uploading.",
-      "x": 370,
-      "y": 180,
-      "width": 350,
-      "height": 400,
-      "color": "2"
+      "text": "## TUE · 1 Dec 2026\n**Series:** Red Flag + fix\n\n### — nothing produced —\n**Hook:** —\n**Runtime:** —\n**Resolution:** —\n**Status:** ⬜ EMPTY\n\n**File:** —\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n**Note:** Red Flag slot missed — no video on disk for this date.",
+      "x": 800,
+      "y": 210,
+      "width": 370,
+      "height": 440,
+      "color": "1"
     },
     {
       "id": "wed",
       "type": "text",
-      "text": "## WED [DATE]\n**Akoma Series**\n\n### [TITLE HERE]\n\n**Hook:** [hook text]\n\n**Runtime:** [XX]s\n\n**Status:** 🟦 QUEUED\n\n---\n\n[[wed-akoma-SCRIPT.md|View Script]]\n\n**Video:** `content-output/batch-YYYY-MM-DD/wed-*.mp4`\n\n**Caption:**\n```\n[caption here]\n```\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n---\n\n**Mark Posted:** Say `posted` in chat after uploading.",
-      "x": 740,
-      "y": 180,
-      "width": 350,
-      "height": 400,
-      "color": "3"
+      "text": "## WED · 2 Dec 2026 · TODAY\n**Series:** 2Real general · craft / reputation\n\n### Watched Closer\n**Hook:** Being a woman in this trade means I get watched closer.\n**Runtime:** 28.04s\n**Resolution:** 480×854\n**Status:** ✅ POSTED 2 Dec — H confirmed\n\n[[3B-watched-closer|View Script]]\n\n**File:** `content-output/batch-2026-12-02/wed-2real-watched-closer.mp4`\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n**Caption:** full copy in `queue.json` → slot `wed-2026-12-02`\n\n**Note:** Pills = @taiwah.builds · OUTWORK THE DOUBT · 0204252252 held to end. ⚠️ no series-ID pill · ⚠️ 480×854 is the floor, not the target · ⚠️ 28.04s is 0.04s over cap.",
+      "x": 1200,
+      "y": 210,
+      "width": 370,
+      "height": 440,
+      "color": "4"
     },
     {
       "id": "thu",
       "type": "text",
-      "text": "## THU [DATE]\n**Product Showcase**\n\n### [TITLE HERE]\n\n**Hook:** [hook text]\n\n**Runtime:** [XX]s\n\n**Status:** 🟦 QUEUED\n\n---\n\n[[thu-product-SCRIPT.md|View Script]]\n\n**Video:** `content-output/batch-YYYY-MM-DD/thu-*.mp4`\n\n**Caption:**\n```\n[caption here]\n```\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n---\n\n**Mark Posted:** Say `posted` in chat after uploading.",
-      "x": 1110,
-      "y": 180,
-      "width": 350,
-      "height": 400,
-      "color": "4"
+      "text": "## THU · 3 Dec 2026\n**Series:** Product showcase\n\n### — nothing produced —\n**Hook:** —\n**Runtime:** —\n**Resolution:** —\n**Status:** ⬜ EMPTY\n\n**File:** —\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n**Note:** Hero item must pass the stock gate §2c — repeat-stocked lines only, never a single unit.",
+      "x": 0,
+      "y": 690,
+      "width": 370,
+      "height": 440,
+      "color": "6"
     },
     {
       "id": "fri",
       "type": "text",
-      "text": "## FRI [DATE]\n**2Real General**\n\n### [TITLE HERE]\n\n**Hook:** [hook text]\n\n**Runtime:** [XX]s\n\n**Status:** 🟦 QUEUED\n\n---\n\n[[fri-2real-SCRIPT.md|View Script]]\n\n**Video:** `content-output/batch-YYYY-MM-DD/fri-*.mp4`\n\n**Caption:**\n```\n[caption here]\n```\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n---\n\n**Mark Posted:** Say `posted` in chat after uploading.",
-      "x": 0,
-      "y": 610,
-      "width": 350,
-      "height": 400,
-      "color": "1"
+      "text": "## FRI · 4 Dec 2026\n**Series:** 2Real general · craft advice\n\n### — nothing produced —\n**Hook:** —\n**Runtime:** —\n**Resolution:** —\n**Status:** ⬜ EMPTY\n\n**File:** —\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n**Note:** Timeless only — no dates, no scarcity, no exit narrative.",
+      "x": 400,
+      "y": 690,
+      "width": 370,
+      "height": 440,
+      "color": "6"
     },
     {
       "id": "sat",
       "type": "text",
-      "text": "## SAT [DATE]\n**2Real General**\n\n### [TITLE HERE — Rotation Week X]\n\n**Vibe:** Motivational / Weekend Prep / Book Quote / Lighter Content\n\n**Hook:** [hook text]\n\n**Runtime:** [XX]s\n\n**Status:** 🟦 QUEUED\n\n---\n\n[[sat-2real-SCRIPT.md|View Script]]\n\n**Video:** `content-output/batch-YYYY-MM-DD/sat-*.mp4`\n\n**Caption:**\n```\n[caption here]\n```\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n---\n\n**Mark Posted:** Say `posted` in chat after uploading.",
-      "x": 370,
-      "y": 610,
-      "width": 350,
-      "height": 400,
-      "color": "2"
+      "text": "## SAT · 5 Dec 2026\n**Series:** 2Real general · rotation\n\n### — nothing produced —\n**Hook:** —\n**Runtime:** —\n**Resolution:** —\n**Status:** ⬜ EMPTY\n\n**File:** —\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n**Note:** Rotation: Motivational → Weekend Prep → Book Quote → Lighter. Book Quote lands once every 4 weeks, never weekly.",
+      "x": 800,
+      "y": 690,
+      "width": 370,
+      "height": 440,
+      "color": "6"
     },
     {
-      "id": "sun",
+      "id": "qc",
       "type": "text",
-      "text": "## SUN [DATE]\n**2Real General**\n\n### [TITLE HERE]\n\n**Hook:** [hook text]\n\n**Runtime:** [XX]s\n\n**Status:** 🟦 QUEUED\n\n---\n\n[[sun-2real-SCRIPT.md|View Script]]\n\n**Video:** `content-output/batch-YYYY-MM-DD/sun-*.mp4`\n\n**Caption:**\n```\n[caption here]\n```\n\n**Platforms:** ☐ FB ☐ IG ☐ TikTok ☐ YT ☐ WA\n\n---\n\n**Mark Posted:** Say `posted` in chat after uploading.",
-      "x": 740,
-      "y": 610,
-      "width": 350,
-      "height": 400,
+      "text": "## 🔍 QC GATE — every video\n\n☐ Hook inside 2s\n☐ Voiceover present — a silent reel is rejected\n☐ 28s max\n☐ **Exactly 3 pills** — series ID · payoff · phone CTA\n☐ CTA `0204252252` held to the end\n☐ Numbers and phone never spoken\n☐ 1080×1920 primary · 720×1280 ok · 480×854 floor\n☐ No COGS · no margin · no exit story · no scarcity\n☐ No logo or on-screen text described in prompts\n☐ SlopMonster 5/5 CLEAN\n☐ **Nothing goes live without H's direct word**",
+      "x": 1200,
+      "y": 690,
+      "width": 370,
+      "height": 440,
       "color": "3"
     },
     {
-      "id": "instructions",
+      "id": "legend",
       "type": "text",
-      "text": "## 📖 HOW TO USE THIS DASHBOARD\n\n**Daily workflow (5 min):**\n1. 12:05 AM: Hermes messages you\n2. Say **\"what posts today?\"** in chat\n3. Hermes shows video + caption\n4. Post to FB/IG/TikTok/YT/WA Status\n5. Say **\"posted\"** in chat\n6. Hermes logs to sent-log, archives video, queues tomorrow\n\n**Weekly planning:**\n- Open this Canvas Sunday after batch render\n- Review all 7 videos, check sequence\n- Click [[SCRIPT.md]] links to review scripts\n- Reorder if needed (tell Hermes \"swap wed/thu\")\n\n**Status colors:**\n- 🟦 QUEUED = ready to post\n- ✅ POSTED = done, logged to sent-log\n- ⚠️ SKIPPED = rescheduled\n\n**Commands:**\n- `what posts today?` — show today's video\n- `posted` — mark posted, log, archive\n- `queue status` — show full week\n- `skip [day]` — reschedule video\n- `ingest batch YYYY-MM-DD` — rebuild queue after render\n\n---\n\n**This Canvas auto-updates** after you say \"posted\" or \"skip\" in chat.\n\nIf stuck, say **\"queue help\"** in chat.",
-      "x": 1110,
-      "y": 610,
-      "width": 350,
-      "height": 400,
+      "text": "## 🎨 LEGEND — one visual language across every file\n\n**Status vocabulary:** ✅ READY · 🔵 PRODUCED · 🟡 DRAFTED · ⬜ EMPTY · ⚠️ BLOCKED\n\n**Colour:** 🟥 Red Flag · 🟧 dated/promo · 🟩 ready to post · 🟦 produced · 🟨 QC · 🟪 empty slot\n\n**Every day node carries the same fields in the same order:**\nSeries → Title → Hook → Runtime → Resolution → Status → File → Platforms\n\n**Files in this folder — one job each, no duplicates**\n`QUEUE_README.md` = doctrine · `queue.json` = state · `WEEKLY_DASHBOARD.canvas` = view · `_archive/` = superseded copies only\n\n**To rebuild the week:** say `ingest batch YYYY-MM-DD`.",
+      "x": 0,
+      "y": 1170,
+      "width": 1570,
+      "height": 300,
       "color": "5"
     }
   ],
-  "edges": []
+  "edges": [
+    {"id": "e1", "fromNode": "header", "fromSide": "bottom", "toNode": "sun", "toSide": "top"},
+    {"id": "e2", "fromNode": "header", "fromSide": "bottom", "toNode": "mon", "toSide": "top"},
+    {"id": "e3", "fromNode": "header", "fromSide": "bottom", "toNode": "tue", "toSide": "top"},
+    {"id": "e4", "fromNode": "header", "fromSide": "bottom", "toNode": "wed", "toSide": "top"}
+  ]
 }

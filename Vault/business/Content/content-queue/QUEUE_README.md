@@ -7,6 +7,33 @@
 
 ---
 
+## 0. FOLDER CONTRACT — one file, one job (aligned 2/12/26)
+
+This folder holds **exactly four things and nothing else.** If a file does not fit one of these
+roles, it does not belong here.
+
+| File / dir | Role | Never |
+|---|---|---|
+| `QUEUE_README.md` | **DOCTRINE** — the rules, the formula, the QC gate | never holds live state |
+| `queue.json` | **STATE** — the current week, machine-readable: 7 slots, statuses, captions, paths | never holds rules |
+| `WEEKLY_DASHBOARD.canvas` | **VIEW** — the same week rendered for a human, one node per slot | never disagrees with `queue.json` |
+| `FLOW_PRODUCE_A_REEL.md` | **THE RUNBOOK** — the 9 steps to make one reel, with real paths | never restates the rules, only points at them |
+| `_archive/` | **HISTORY** — superseded templates and old `.bak` copies only | never opened for working |
+
+**Why this exists:** on 2/12/26 this folder held a doctrine file, a 406-line stale `.bak` that
+contradicted it, and a dashboard that was still a `[DATE]`/`[TITLE HERE]` template — three files
+with three different ideas of the system. The `.bak` now sits in `_archive/`; the dashboard is real.
+
+**Uniform field order — every slot, every file:**
+`Series → Title → Hook → Runtime → Resolution → Status → File → Platforms`
+
+**Uniform status vocabulary:** ✅ READY · 🔵 PRODUCED · 🟡 DRAFTED · ⬜ EMPTY · ⚠️ BLOCKED.
+Do not invent new emoji or synonyms. A status that isn't on this list is a bug.
+
+---
+
+---
+
 ---
 
 # ⭐ THE DOCTRINE — ONE SOURCE OF TRUTH FOR TAIWAH CONTENT

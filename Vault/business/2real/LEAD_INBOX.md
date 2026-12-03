@@ -6,6 +6,31 @@
 
 ---
 
+## WHATSAPP / B2B — 1 Dec 2026
+
+| Time | Name | Ask | Status |
+|------|------|-----|--------|
+| 16:45 | **Remgee 0508947567** | **6-line electrical-panel spec**: Master Lock **A1107KAMKCLR** (silver, 38mm body/76mm shackle, keyed-alike master-keyed) · **A1107KAMKGRN** (green, same) · **A1105KACLR** (silver, 25mm shackle, keyed alike) · 304 stainless flip lock / mini buckle latch · **Bosch 220-240V hand-held blower** · **DeWalt 18V 4.0Ah cordless blower** | ✅ replied `3EB07018E74BB0CFECF47B`. **0 of 6 exact specs in stock.** Offered 12 closest padlocks (100–700) + 5 blowers (220–3,000) with the differences stated. Asked quantities + whether master-keyed is a hard requirement + deadline. **Electrician / facilities buyer — sourcing opportunity** → `business/2real/SPEC_REMGEE_ELECTRICAL_02DEC26.md` |
+| 18:05 | **Tete +233 53 648 7666** | 20-item **welding department** shopping list (LIST.pdf) — "do we have any of these?" | ✅ replied twice: availability (`3EB05E98E63A0092618941`) then **full price list** (`3EB04FC224D367973C7407`). **15 of 20 lines suppliable**; asked quantities. ⚠️ no cobalt bits, no 6-32mm spanners, no true voltage tester, gloves are 10.5" not 14-16" |
+
+**Why Tete matters:** a 20-line departmental list is a **trade buyer**, not a walk-in. Even fulfilling a
+third of it is a bigger single order than most Jiji sales. Whoever supplies a welding shop's consumables
+gets the repeat order every month.
+
+---
+
+## WHATSAPP / B2B — 3 Dec 2026
+
+| Time | Contact | Ask | Reply sent | Status |
+|---|---|---|---|---|
+| 04:20 | WhatsApp "Unknown" (3 photos) | Price 3 hand planes: Irwin Record No.4 245mm · Stanley 180mm/7" block plane · Irwin Record 060 low-angle block 6" | **Draft ready, NOT sent — no customer number in the zip** | 1 of 3 in stock |
+
+**Stock answer:** Stanley 180mm/7" block plane (12-220) = **GH₵ 400 IN STOCK** (exact match, our listing details confirm 180mm / 12-220). Irwin Record No.4 245mm = **NOT STOCKED**; nearest Stanley SB3 smoothing plane 210mm/8¼" (1-12-033) GH₵ 750, or Irwin Record bench plane 152mm/6" GH₵ 420. Irwin Record 060 block plane = **NOT STOCKED**; nearest Stanley Surform block plane 140mm (5-21-104) GH₵ 300 — different tool (rasp, not cutting iron) — or Silverline 41×1mm metal block plane GH₵ 160.
+
+**Blocked on:** the customer's WhatsApp number. The zip came from an unsaved contact, so the reply must be forwarded by H or the number supplied.
+
+---
+
 ## JIJI — 18 UNREAD + 2 UNANSWERED (captured 1/12/26)
 
 | Time | Name | Listing asked about | Their message | State |
