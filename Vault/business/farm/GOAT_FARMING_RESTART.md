@@ -116,6 +116,7 @@ Start breeding operation with freshly weaned goats (male + female).
 | Date | Milestone | Status |
 |------|-----------|--------|
 | 27/11/26 | Project started, contacts identified | ✅ Done |
+| 03/12/26 | WhatsApp to Ben — wood frames ready? + goat news (msgId 3EB019909C06F30D1B2882) | ✅ Sent |
 | TBD | Uncle Peter quote requested | ⏳ Pending |
 | TBD | Ben's contact quote requested | ⏳ Pending |
 | TBD | Quotes received, decision made | ⏳ Pending |

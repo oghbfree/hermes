@@ -1,0 +1,11 @@
+sales:14 no numeric ACTUAL (raw='') — row kept at 0.00 | 2026-07-12 | First entry — fill in after today's sales
+sales:16 no numeric ACTUAL (raw='—') — row kept at 0.00 | 2026-08-17 | Day off (with mum)
+sales:17 no numeric ACTUAL (raw='—') — row kept at 0.00 | 2026-08-19 | Day off (property viewing)
+sales:18 no numeric ACTUAL (raw='—') — row kept at 0.00 | 2026-08-20 | Day off
+sales:40 no numeric ACTUAL (raw='—') — row kept at 0.00 | 2026-09-17 | No sales
+sales:54 no numeric ACTUAL (raw='—') — row kept at 0.00 | 2026-10-03 | Zero sales — quiet. **Plan: open Monday to catch container t
+sales:79 no numeric ACTUAL (raw='—') — row kept at 0.00 | 2026-08-23 | Closed
+sales:80 no numeric ACTUAL (raw='—') — row kept at 0.00 | 2026-08-24 | Closed
+expenses:10 unparseable amount '300 (quoted, not yet paid)' — skipped | 2026-10-13 | Driving mirror fix quote — Abbosey Okai
+expenses:32 unparseable amount '2500 charged (1,500 PAID, 1,000 due)' — skipped | 2026-11-06 | Solo sprayer — spraying
+expenses:34 unparseable amount '—' — skipped | 2026-11-06 | Sony XB100 receipt (Mr Tweneboah 700 sale)

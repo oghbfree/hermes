@@ -1,7 +1,8 @@
 # Mengistu — REPLY DRAFT v2 (2 Dec 2026)
 
 **Channel:** WhatsApp +44 7944 961103 (he has moved off the OpenRent thread)
-**Status:** DRAFTED — awaiting H approval. NOT SENT.
+**Status:** ✅ **SENT 3 Dec 2026** — `messageId=3EB066FA705CF99C63D2F7`
+**H edited the draft** before send: added a question asking Mengistu what he suggests about covering rent while housing benefit is being set up, and asked for a copy of the direct-payment election.
 **Supersedes:** v1 (1 Dec) — v1 asked for £2,076.92; he has countered with £1,800 and named his schools.
 
 ---

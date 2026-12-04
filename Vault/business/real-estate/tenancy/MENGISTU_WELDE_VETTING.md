@@ -319,3 +319,187 @@ No prohibited payment risk remains **provided** the guarantor fee never passes t
 1. Guarantor company name + terms — **the only genuine blocker now**
 2. All six documents — he believes sent, none received
 3. Written confirmation he will elect direct payment
+
+### §12.1 — REPLY SENT 3 DEC 2026
+
+Sent to **+44 7944 961103** via WhatsApp, `messageId=3EB066FA705CF99C63D2F7`.
+
+H adjusted the draft before sending and added one point of his own:
+
+> *"while waiting for the housing benefit payment to start coming to me maybe put some money aside or pay in advance, what do you suggest?"*
+
+This is a legitimate ask — **rent in advance is lawful** and is not caught by the deposit cap. Keep it to **one month's rent in advance maximum**; anything further and it starts to look like security again.
+
+Also tightened: the direct-payment election must be **sent to me as a copy**, not just elected in the portal.
+
+### Still outstanding after this message
+
+1. Guarantor company name + terms — the only genuine blocker
+2. All six documents — he believes sent, none received
+3. Copy of the direct-payment election once he applies
+
+---
+
+## §13 — DOCUMENT RECEIVED 3 DEC 2026 · PAYSLIP (not the share code)
+
+He replied by WhatsApp with a **single-page PDF**: a payslip. Filed at
+`docs/MENGISTU_PAYSLIP_07AUG2026_BayleyAndSage.pdf`.
+
+### What the slip actually says
+
+| Field | Value |
+|---|---|
+| Employee | MENGISTU ESHETE WELDE |
+| Employer | **Bayley & Sage Ltd** |
+| Header date | **07-08-2026** — nearly 4 months old |
+| Hours × rate | **93.53 h × £14.90 = £1,393.60** (arithmetic checks exactly) |
+| Total gross pay (period) | **£1,393.60** |
+| PAYE tax | £181.80 |
+| National Insurance | £72.77 |
+| Pension | £46.14 |
+| Student loan | £38.00 (Plan 2 type deduction) |
+| **Net pay (period)** | **£1,054.89** — reconciles exactly: 1,393.60 − 181.80 − 72.77 − 46.14 − 38.00 |
+| Tax code | **1257L** (standard, no restriction) |
+| Tax period | 18 · Department 14 · Payment method BACS · **Period: FORTNIGHTLY** |
+| Year-to-date | Gross £12,056.64 · Tax £1,539.60 · NI £616.06 · Pension £190.33 · Employer NI £1,547.95 |
+| Address on slip | 91–95 Newington Butts, London **SE1 6SF** |
+
+### Income — recomputed from the slip, not from his claim
+
+| Measure | Figure |
+|---|---|
+| Net per period | £1,054.89 |
+| Monthly net (×26 ÷ 12) | **£2,285.60** |
+| Annual gross (×26) | **£36,233.60** |
+| His claimed monthly net | £2,383 — **he overstates by ~£97/month** (4%) |
+| Total net incl. benefits (payslip-based) | **£4,218.75** (he claimed £4,316.15) |
+| Rent as % of income | **42.7%** |
+| Income multiple on rent | **2.34×** — fails the 2.5× screen |
+| Salary alone vs rent | 1.27× |
+
+### Two things the slip does not settle
+
+1. ~~YTD does not reconcile with the period figure.~~ **CORRECTED 3 DEC 2026 — my error, not his.** With eight consecutive slips the chain is exact: period numbers step **16 → 18 → 20 → 22 → 24 → 26 → 28 → 30** (tax periods are WEEKLY, pay is FORTNIGHTLY) and each TD gross rises by exactly that slip's gross to the penny. £10,663.04 + 1,393.60 = £12,056.64. **There is no discrepancy. Withdraw this point entirely — do not raise it with him.**
+2. **The address is almost certainly the employer's payroll address**, not his home. He has told us he is staying with friends. His current residential address is still unverified.
+
+### Honest read
+
+This is a **genuine payslip and it corroborates the shape of his story** — real employer, real tax code, deductions that all tie out to the penny, income in the same band he claimed. It is the first document that supports rather than contradicts him.
+
+It is also **one payslip, four months old**, and it is **not the share code**.
+
+### Still outstanding (5 of 6 + the blocker)
+
+- ❌ Share code — **not sent**; this PDF was passed off as "the details"
+- ⚠️ Payslips — 1 received (Aug), **3 recent months still needed**
+- ❌ Manager's name, phone, email
+- ❌ Previous landlord reference + dates
+- ❌ Benefit award letter (£1,738.37)
+- ❌ Guarantor company name + terms — **the decider**
+
+### Verdict after this document
+
+**Conditional yes, unchanged — but the evidence base is now real rather than asserted.**
+2.34× on verified income means the guarantor is not a nice-to-have; without an acceptable one this is a decline.
+
+---
+
+## §14 — FULL DOCUMENT SWEEP 3 DEC 2026 (WhatsApp batch + PDFs)
+
+He sent **eight payslips**, the **HMRC child benefit proof**, the **benefit-calculator screenshot**, the **right-to-rent share code**, the **employer reference**, the **previous landlord reference** and named **Housing Hand** as guarantor.
+All filed in `docs/`.
+
+### A. PAYSLIPS — 8 consecutive fortnights, all reconcile
+
+| Slip date | Tax period | Hours × £14.90 | Gross | PAYE | NI | SL | Pension | **Net** | Gross TD |
+|---|---|---|---|---|---|---|---|---|---|
+| 24-07-2026 | 16 | 98.47 | 1,467.20 | 196.60 | 78.66 | 45.00 | 49.09 | **1,097.85** | 10,663.04 |
+| 07-08-2026 | 18 | 93.53 | 1,393.60 | 181.80 | 72.77 | 38.00 | 46.14 | **1,054.89** | 12,056.64 |
+| 21-08-2026 | 20 | 93.22 (+2 h bonus) | 1,418.98 | 187.40 | 74.80 | 41.00 | 47.16 | **1,068.62** | 13,475.62 |
+| 04-09-2026 | 22 | 50.20 + 48 hol | 1,463.18 | 196.20 | 78.33 | 45.00 | 48.93 | **1,094.72** | 14,938.80 |
+| 18-09-2026 | 24 | 49.93 + 48 hol | 1,459.16 | 195.40 | 78.01 | 44.00 | 48.77 | **1,092.98** | 16,397.96 |
+| 02-10-2026 | 26 | 84.93 | 1,265.46 | 156.60 | 62.52 | 27.00 | 41.02 | **978.32** | 17,663.42 |
+| 16-10-2026 | 28 | 90.63 (+2 h bonus) | 1,380.39 | 179.60 | 71.71 | 37.00 | 45.62 | **1,046.46** | 19,043.81 |
+| 30-10-2026 | 30 | 98.72 (+4 h bonus) | 1,530.93 | 209.80 | 83.75 | 51.00 | 51.64 | **1,134.74** | 20,574.74 |
+
+- Every net figure reconciles to the penny against gross less deductions
+- **TD chain is exact** — each slip's TD gross rises by precisely its own gross (see §13 correction)
+- Employer **Bayley & Sage Ltd**, tax code changes from **1257L W1 → 1252T W1** on 21-08-2026 (a T code with W1 = HMRC adjusting something, non-cumulative; mild query, not a red flag)
+- Payment: **BACS, fortnightly**, dept 14, employee ref TJ560502C
+- **Average: gross £1,422.36 · net £1,071.07 per fortnight**
+
+**Derived: monthly net £2,320.66 · monthly gross £3,081.79 · annual gross £36,981.42**
+
+### B. CHILD BENEFIT (HMRC, proof of entitlement, generated 28 Apr 2026)
+
+- Claimant **Mengistu Eshete Welde**, address **91–95 Newington Butts, London SE1 6SF**
+- **£44.95 per week** = £27.05 (eldest) + £17.90 (additional) → **£194.78/month** — matches his stated figure exactly
+- Yeabnew b. 07/10/2013 · Natay b. 30/09/2015 · claim start 4 Aug 2025 · end 5 Sep 2032
+- ⚠️ Document is **7 months old** (28 Apr 2026) — acceptable, but a current one is preferable
+
+### C. THE BENEFIT THAT DOESN'T EXIST YET — biggest finding
+
+The screenshot is **entitledto.co.uk — a benefits CALCULATOR**, not an award:
+
+> Total benefits entitlement **£1,933.15/month**, of which Universal Credit **£1,738.37/month**
+> "estimate ... does not guarantee entitlement"
+
+He said so himself: *"the data I sent you yesterday was taken from benefit calculator; to get the benefit award I'm required to have a rent agreement."*
+
+**So £1,738.37 of the income he quoted is a projection, contingent on him first getting this tenancy.** It is not income he has today.
+
+### D. RIGHT TO RENT — VERIFIED ONLINE, 3 DEC 2026
+
+Share code **RML 3RR 6RW** + DOB 17/07/1982 checked on the Home Office service:
+
+> **MENGISTU ESHETE WELDE — has the right to rent in the UK from 8 September 2023 until 8 September 2028.**
+> Landlord recorded: **herbert blankson** · Date of check **3 December 2026** · Reference **RL-ZZ7WR63-KB** · Photo on file
+
+✅ **Time-limited right to rent, valid to 08/09/2028 — statutory excuse established.**
+Evidence PDF retained: `docs/RIGHT_TO_RENT_MENGISTU_03DEC2026.pdf` (statutory requirement is to keep it for the tenancy + 1 year). Follow-up check required by 8 Sep 2028 at the latest.
+
+### E. REFERENCES SUPPLIED
+
+| Referee | Detail | Read |
+|---|---|---|
+| Employer | **Daniel Thomson** · +44 7515 034191 · daniel@bayley-sage.co.uk | ✅ **Domain matches the employer on the payslips** — internally consistent |
+| Previous landlord | **Mr Eddie Kujore** · +44 7428 134710 · Greenwich, Kidbrooke, London **SE3 8HF** · **Jan 2024 – Aug 2025** | ✅ Consistent with "staying with friends since" |
+| Guarantor | **Housing Hand** | ✅ The benchmark I named. Well-established UK rent guarantor. **Terms still needed.** |
+
+### F. AFFORDABILITY — RECOMPUTED ON VERIFIED INCOME ONLY
+
+| Basis | Monthly | Rent £1,800 as % | Multiple |
+|---|---|---|---|
+| Salary net (8 slips) | £2,320.66 | 77.6% | 1.29× |
+| + Child benefit | £2,515.44 | **71.6%** | **1.40×** |
+| + UC if/once it starts (£1,738.37) | £4,253.81 | 42.3% | 2.36× |
+
+**On money he actually has today this is 1.40× — far below any normal referencing standard (2.5×).** It only works once Universal Credit is live, and UC housing element typically takes **5+ weeks** to start and is paid **in arrears**.
+
+### G. VERDICT
+
+**Conditional yes — materially stronger file, but the payment gap is the real risk, not the man.**
+
+What is now solid:
+- Identity and right to rent verified by the Home Office ✅
+- 4 months of continuous, reconciling payslips ✅
+- Employer contact with a matching domain ✅
+- Landlord reference for a genuine 20-month let ✅
+- Deposit at £1,800 is lawful ✅
+- Named guarantor, the right one ✅
+- Children in local Southwark schools ✅
+
+What is not:
+- **Zero confirmed benefit income today** — £1,738.37 is a calculator output
+- Verified multiple **1.40×**
+- UC will not pay the landlord until a tenancy exists and is processed
+- Address on every document is SE1 6SF — he says he is staying with friends; **current residential address still unconfirmed**
+
+### H. CONDITIONS TO PROCEED
+
+1. **Housing Hand terms** — their cover, their acceptance criteria, who pays the fee and when (never via the landlord)
+2. **First month's rent in advance** (lawful, not a deposit) to bridge the UC gap — one month maximum
+3. **UC claim ready to submit** the day the tenancy is signed, with housing element elected **direct to landlord**
+4. **Current residential address** confirmed in writing
+5. A **current** child benefit proof (the one supplied is 7 months old) and ideally the UC award once it exists
+6. Bank statements (3 months) — not yet requested, but 1.40× makes them essential

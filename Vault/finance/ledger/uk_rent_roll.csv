@@ -1,0 +1,10 @@
+line,property_or_party,tenant_ref,expected_monthly,currency,due_day,type,actual_paid,paid_on,status,notes,
+1,Kingsley,?,?,GBP,1st,income,,,awaiting_h,,['H to supply ref + amount; 1st of month']
+2,Ethel,?,825,GBP,1st,income,825,2026-12-01,PAID,,['H to supply ref + amount; 1st of month']
+3,Kuvir,?,?,GBP,1st,income,,,awaiting_h,moved in 1st but pays 5th — first payment due 5 Dec,
+4,Croy 1,?,?,GBP,1st,income,,,awaiting_h,Croydon property — room/unit 1,
+5,Croy 2,?,?,GBP,1st,income,,,awaiting_h,Croydon property — room/unit 2,
+6,Croy 3,?,?,GBP,1st,income,,,awaiting_h,Croydon property — room/unit 3,
+7,Melford,?,1800,GBP,?,income,,,pending,VACANT since 10 Sep 2026 — target rent 1800; no income expected until let,
+8,Hughie,?,?,GBP,25th,income,,,awaiting_h,confirmed as an OUTGOING in CFO_DASHBOARD (standing payable,[' 25th) — not rent received']
+9,Norwood,?,?,GBP,?,income,,,awaiting_h,direction not established — H to confirm income or outgoing,

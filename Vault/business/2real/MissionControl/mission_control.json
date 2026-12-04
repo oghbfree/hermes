@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03 07:56",
+  "generated": "2026-12-03 08:31",
   "day": "Thursday 03 Dec 2026",
   "kanban": {
     "total": 272,
@@ -1010,7 +1010,7 @@
     "total_impressions": 1423
   },
   "credits": {
-    "rem": 6.05,
+    "rem": 5.75,
     "total": 490
   },
   "sales": {
@@ -1031,7 +1031,7 @@
     ]
   },
   "fb_messages": {
-    "generated": "2026-11-29 12:07",
+    "generated": "2026-12-03 08:30",
     "source": "facebook.com/marketplace/inbox",
     "status": "ok",
     "thread_count": 2,
@@ -1039,8 +1039,7 @@
     "threads": [
       "Go to Feed",
       "Visit Help Centre"
-    ],
-    "note": " (stale >26h)"
+    ]
   },
   "fb": {
     "published": 22,

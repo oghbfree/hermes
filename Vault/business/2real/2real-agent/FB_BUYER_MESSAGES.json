@@ -679,6 +679,18 @@
       "buyer": "Nana",
       "item": "Ryobi 18V ONE+ Cordless Impact Driver",
       "price": 1200
+    },
+    {
+      "id": "cecilia_skate_board_pre_owned",
+      "nudges_sent": 0,
+      "status": "open",
+      "created": "2026-12-03T13:13:48.695720",
+      "buyer": "Cecilia",
+      "item": "Skate Board Pre Owned From Uk \u2014 UK Imported, Quality Checked",
+      "last_direction": "us",
+      "last_msg": "Hi Cecilia, yes it is available - GHS 400, UK pre-owned and quality checked. MoMo or cash only, no credit. Pickup in Oyarifa by appointment or delivery can be arranged. WhatsApp 0204252252",
+      "last_ts": "2026-12-03T13:13:48.695669",
+      "nudge_count": 0
     }
   ],
   "nudge_policy": {

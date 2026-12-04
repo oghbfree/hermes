@@ -34,3 +34,4 @@
 | 06/11/26 | Sony XB100 receipt (Mr Tweneboah 700 sale) | — | vehicle/governance | **ACTION: prepare receipt for Tweneboah's Sony XB100** |
 | 29/11/26 | Farmer Habib — bicycle repair | 80 | business | Paid Sun 29/11/26 so Habib can get his bicycle repaired. Farm transport/logistics |
 | 30/11/26 | K.O. — commentary books balance (given on DAD'S BEHALF) | 1,000 | family | Cousin Andrew's funeral postponed; 1,000gh paid to K.O. on Dad's behalf against the outstanding balance for the commentary books. Not H's own expense — Dad's. Ref: family/ANDREW_FUNERAL.md |
+| 02/12/26 | **Joycelyn** — December wages paid | 2500 | payroll | Paid 02/12/26 (confirmed by H 3/12/26). Part of the 7,650 net run verified 1/12/26. Ref: staff/PAYROLL_LEDGER.md. NOTE: rest of the run (Sammy 1,350, Habib 700, Stephanie 2,500, Kyei 600) payment dates NOT confirmed — do not log until H says. |

@@ -95,3 +95,6 @@ Knowledge → Playbook → AI Analysis → Software → Training → Community
 
 ### 📋 Latest Meals (logged)
 See `Vault/family/H/health/H_FOOD_MASTER.md` for full food diary
+
+## Email accounts
+- **h_blankson@yahoo.co.uk** — Yahoo (personal; added 3 Dec 2026). Primary Hermes/Gmail contact is paapablankson@gmail.com.

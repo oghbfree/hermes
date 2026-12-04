@@ -1,0 +1,104 @@
+date,stream,account,type,category,description,amount,currency,cogs,source,source_line
+2026-07-12,2real,cash-dome,income,stock-sales,First entry — fill in after today's sales,0.0,GHS,,daily-sales-log.md,14
+2026-08-17,2real,cash-dome,income,stock-sales,Day off (with mum),0.0,GHS,,daily-sales-log.md,16
+2026-08-18,2real,cash-dome,income,stock-sales,Logged via 4:30 AM briefing,200.0,GHS,,daily-sales-log.md,15
+2026-08-19,2real,cash-dome,income,stock-sales,Day off (property viewing),0.0,GHS,,daily-sales-log.md,17
+2026-08-20,2real,cash-dome,income,stock-sales,Day off,0.0,GHS,,daily-sales-log.md,18
+2026-08-21,2real,cash-dome,income,stock-sales,Good day,3310.0,GHS,,daily-sales-log.md,19
+2026-08-22,2real,cash-dome,income,stock-sales,"John, Jiji, walk-in",3020.0,GHS,,daily-sales-log.md,20
+2026-08-23,2real,cash-dome,income,stock-sales,Closed,0.0,GHS,,daily-sales-log.md,79
+2026-08-24,2real,cash-dome,income,stock-sales,Closed,0.0,GHS,,daily-sales-log.md,80
+2026-08-25,2real,cash-dome,income,stock-sales,sales takings,800.0,GHS,,daily-sales-log.md,21
+2026-08-26,2real,cash-dome,income,stock-sales,sales takings,640.0,GHS,,daily-sales-log.md,22
+2026-08-27,2real,cash-dome,income,stock-sales,sales takings,400.0,GHS,,daily-sales-log.md,23
+2026-08-28,2real,cash-dome,income,stock-sales,Paid Frederick 200gh for repairs on 3 items,2200.0,GHS,,daily-sales-log.md,24
+2026-08-29,2real,cash-dome,income,stock-sales,Good day,3000.0,GHS,,daily-sales-log.md,25
+2026-09-03,2real,cash-dome,income,stock-sales,"Gross 6,200. Less: cash given 300, house shopping 360, taxi 100, bus 18, lunch 33. Net takings ~5,400. Rain damage to so",6200.0,GHS,,daily-sales-log.md,28
+2026-09-04,2real,cash-dome,income,stock-sales,Quiet day after the big one,50.0,GHS,,daily-sales-log.md,29
+2026-09-05,2real,cash-dome,income,stock-sales,Online + walk-in mixed,4680.0,GHS,,daily-sales-log.md,30
+2026-09-08,2real,cash-dome,income,stock-sales,"Expenses: Yango van moving spray paint (408), taxi home (77). Net ~1,478. Buyer for condemned items stopped by",1963.0,GHS,,daily-sales-log.md,31
+2026-09-09,2real,cash-dome,income,stock-sales,Via Jiji online,1900.0,GHS,,daily-sales-log.md,32
+2026-09-10,2real,cash-dome,income,stock-sales,Mixed walk-in + online,4230.0,GHS,,daily-sales-log.md,33
+2026-09-11,2real,cash-dome,income,stock-sales,Ben from farm bought 3 grass cutters,1820.0,GHS,,daily-sales-log.md,34
+2026-09-12,2real,cash-dome,income,stock-sales,Big toy day — 2 regular toy customers (Blessed + Hajia) + strong Jiji,3790.0,GHS,,daily-sales-log.md,35
+2026-09-13,2real,cash-dome,income,stock-sales,Sunday — unexpected Oyarifa sales via Jiji,970.0,GHS,,daily-sales-log.md,36
+2026-09-14,2real,cash-dome,income,stock-sales,Laminator — overheating. Frederick unavailable → refunded 25/9,1230.0,GHS,,daily-sales-log.md,37
+2026-09-15,2real,cash-dome,income,stock-sales,Strong day — Casios + camping gear + online staples,3750.0,GHS,,daily-sales-log.md,38
+2026-09-16,2real,cash-dome,income,stock-sales,Standing fan (200),200.0,GHS,,daily-sales-log.md,39
+2026-09-17,2real,cash-dome,income,stock-sales,No sales,0.0,GHS,,daily-sales-log.md,40
+2026-09-18,2real,cash-dome,income,stock-sales,Paid John up to date — unsure if he stays,2270.0,GHS,,daily-sales-log.md,41
+2026-09-19,2real,cash-dome,income,stock-sales,Muller took 4 spray cans last week + 7 today @ 10ea — waiting for his sales to come in (110 owed),40.0,GHS,,daily-sales-log.md,42
+2026-09-22,2real,cash-dome,income,stock-sales,"Coconuts: brought 60 from farm 20/9, gave samples, now 49 left + 2 sold (price TBD)",780.0,GHS,,daily-sales-log.md,43
+2026-09-23,2real,cash-dome,income,stock-sales,Walk-in: IT suitcase (200). Jiji: Bose Wave adapter (200),400.0,GHS,,daily-sales-log.md,44
+2026-09-24,2real,cash-dome,income,stock-sales,"Paid Paul 2,000 part-payment for Kia",430.0,GHS,,daily-sales-log.md,45
+2026-09-25,2real,cash-dome,income,stock-sales,Trampoline net: free UK pickup → pure profit. **Refunded Stephen 500 — Frederick unavailable to fix laminator**,2800.0,GHS,,daily-sales-log.md,46
+2026-09-26,2real,cash-dome,income,stock-sales,Coconuts moving at 5ea. **Lost: belt hole punch** — not at warehouse,395.0,GHS,,daily-sales-log.md,47
+2026-09-27,2real,cash-dome,income,stock-sales,Sunday Jiji sales — Lux plan working,1120.0,GHS,,daily-sales-log.md,48
+2026-09-28,2real,cash-dome,income,stock-sales,Customer irate — wrong location given. Rider brought item back. Net 500,500.0,GHS,,daily-sales-log.md,49
+2026-09-29,2real,cash-dome,income,stock-sales,"Motorised projector screen (600), 2× spray paint (20)",620.0,GHS,,daily-sales-log.md,50
+2026-09-30,2real,cash-dome,income,stock-sales,"Red travelling bag (150), Plantronics headphones (380), Yamaha PSS-460 keyboard (950)",1480.0,GHS,,daily-sales-log.md,51
+2026-10-01,2real,cash-dome,income,stock-sales,sales takings,1000.0,GHS,,daily-sales-log.md,26
+2026-10-01,2real,cash-dome,income,stock-sales,Customer paid 60 Yango delivery to North side near Trassaco,740.0,GHS,,daily-sales-log.md,52
+2026-10-02,2real,cash-dome,income,stock-sales,"Water 100, Food/soap 200, Taxi home 100 = net 600",1000.0,GHS,,daily-sales-log.md,27
+2026-10-02,2real,cash-dome,income,stock-sales,Erbauer router non-working — repair candidate. Heat pad from 2 containers ago cleared,2800.0,GHS,,daily-sales-log.md,53
+2026-10-03,2real,cash-dome,income,stock-sales,Zero sales — quiet. **Plan: open Monday to catch container traffic**,0.0,GHS,,daily-sales-log.md,54
+2026-10-05,2real,cash-dome,income,stock-sales,Monday opening caught container foot traffic. Both items sourced,630.0,GHS,,daily-sales-log.md,55
+2026-10-06,2real,cash-dome,income,stock-sales,**Mr Berry's number saved → added to Jiji catalog.** Strong day beat target,3090.0,GHS,,daily-sales-log.md,56
+2026-10-07,2real,cash-dome,income,stock-sales,**Tool lover — said he wants more mechanic's tools. Save for broadcast list**,2170.0,GHS,,daily-sales-log.md,57
+2026-10-08,2real,cash-dome,income,stock-sales,Gorilla line keeps moving — 3 adhesive products to 2 customers,510.0,GHS,,daily-sales-log.md,58
+2026-10-09,2real,cash-dome,income,stock-sales,"HP EliteBook 850 G3 sold — faulty buy at 200, flip at 400",500.0,GHS,,daily-sales-log.md,59
+2026-10-10,2real,cash-dome,income,stock-sales,Eric buying business headsets — B2B lead for office/IT supplies,1620.0,GHS,,daily-sales-log.md,60
+2026-10-10,2real,cash-dome,income,stock-sales,"Jiji: 43-piece children's set @195 — buyer **Theresa Elorm Seshie** (0543871100), for her children's club Christmas part",195.0,GHS,,daily-sales-log.md,73
+2026-10-13,2real,cash-dome,expense,vehicle,Air-condition refill (paid to Paul),320.0,GHS,,daily-expenses-log.md,9
+2026-10-13,2real,cash-dome,expense,operating,Sammy transport allowance,50.0,GHS,,daily-expenses-log.md,11
+2026-10-13,2real,cash-dome,expense,vehicle,H transport to La Paz (car check before work),75.0,GHS,,daily-expenses-log.md,12
+2026-10-13,2real,cash-dome,income,stock-sales,Swindoll promotes balm — barter accepted,490.0,GHS,,daily-sales-log.md,61
+2026-10-14,2real,cash-dome,income,stock-sales,Briefcase getting calls despite no key — demand signal,755.0,GHS,,daily-sales-log.md,62
+2026-10-15,2real,cash-dome,income,stock-sales,Kuber Realty = B2B lead — invoice INV-KUB-20261015,340.0,GHS,,daily-sales-log.md,63
+2026-10-16,2real,cash-dome,income,stock-sales,Dr Lomotey = B2B (medical clinic). Spray-separation tactic WORKED day one,2380.0,GHS,,daily-sales-log.md,64
+2026-10-17,2real,cash-dome,income,stock-sales,"Sat market day. **Neighbour's bulk clearance: her goods sold ~5,000 to a wholesaler (medium Kia Bongo truckful via Yango",810.0,GHS,,daily-sales-log.md,65
+2026-10-18,2real,cash-dome,income,stock-sales,Both delivered by **Yango**. Piano Paradise invoice INV-PIA-20261018; 2nd invoice INV-CSH-20261018. COGS £17 (glue £7 + ,1050.0,GHS,255.0,daily-sales-log.md,66
+2026-10-19,2real,cash-dome,income,stock-sales,"4 sales, all Jiji. COGS £44 @15 = 660. **Gross profit 3,670, 85% margin.** Berkey + Bosch = high-value.",4330.0,GHS,660.0,daily-sales-log.md,67
+2026-10-20,2real,cash-dome,income,stock-sales,"Walk-in only. COGS £16.30 @15 = 245 (sprays 40p ea=£0.80, friend £3, Bosch £12, Kilner 50p). **Jiji online: act ICT — 50",810.0,GHS,245.0,daily-sales-log.md,68
+2026-10-21,2real,cash-dome,expense,personal,Fredrick — illness support,400.0,GHS,,daily-expenses-log.md,13
+2026-10-21,2real,cash-dome,expense,personal,Eastwood — child's lodging fee contribution,200.0,GHS,,daily-expenses-log.md,14
+2026-10-21,2real,cash-dome,expense,family,Mum — wax + pedicure + manicure from **Kenus**,10000.0,GHS,,daily-expenses-log.md,15
+2026-10-21,2real,cash-dome,expense,operating,**Godwin** rider delivery — 500W inverter returned from act,30.0,GHS,,daily-expenses-log.md,16
+2026-10-21,2real,cash-dome,income,stock-sales,"**COGS £7.60 @15 = 114** (Technics £5 + spray 4×40p £1.60 + geo £1). Technics = old stock held years, £5 cost. **Margin ",390.0,GHS,114.0,daily-sales-log.md,69
+2026-10-22,2real,cash-dome,income,stock-sales,**COGS £18.50 @15 = 284** (deck £15 + karaoke £3 + spray 40p + pump 50p). **White paint price + cost not stated — flag t,340.0,GHS,284.0,daily-sales-log.md,70
+2026-10-23,2real,cash-dome,income,stock-sales,"**COGS £32.60 @15 = 489** (AC £20 + table £5 + 4×spray 40p=£1.60 + 2×tape £3=£6). **Margin 78%, profit 1,731.** AC + bed",2220.0,GHS,489.0,daily-sales-log.md,71
+2026-10-24,2real,cash-dome,income,stock-sales,"**COGS £25 @15 = 375** (Gorilla £8 + Rolson £10 + Panasonic £7). **Margin 71%, profit 905.** Gorilla contact adhesive = ",1280.0,GHS,375.0,daily-sales-log.md,72
+2026-10-27,2real,cash-dome,income,stock-sales,"**COGS £39 @15 = 585** (Edwin £8 + Theophilus £12 + Emmanuel £10 + Gorilla £4 + Makita £5). **Margin 78%, profit 2,025.*",2610.0,GHS,585.0,daily-sales-log.md,74
+2026-10-28,2real,cash-dome,expense,operating,**Sammy** wage advance,230.0,GHS,,daily-expenses-log.md,17
+2026-10-28,2real,cash-dome,income,stock-sales,"**COGS £0.40 @15 = 6** (spray can unit cost). **Margin 76%, profit 19.**",25.0,GHS,6.0,daily-sales-log.md,75
+2026-10-29,2real,cash-dome,income,stock-sales,"**COGS £4.60 @15 = 69** (Gorilla £3 + blue £0.80 + white £0.80). **Margin 69%, profit 151.** Sprays keep moving — 3 line",220.0,GHS,69.0,daily-sales-log.md,77
+2026-10-30,2real,cash-dome,expense,operating,Tennis rackets restock — Dunlop Revelation Exact (Gold/Black) 250 + Dunlop M-Fil 700 (Orange/Silver) 250 + Artengo Tenni,600.0,GHS,,daily-expenses-log.md,27
+2026-10-30,2real,cash-dome,expense,operating,Tennis racket/bag delivery,34.0,GHS,,daily-expenses-log.md,28
+2026-10-30,2real,cash-dome,income,stock-sales,"**COGS £8.80 @15 = 132** (TV £7 + blue £0.80 + Delta £1). **Margin 69%, profit 288.** TV = big-ticket walk-in win.",420.0,GHS,132.0,daily-sales-log.md,76
+2026-10-31,2real,cash-dome,income,stock-sales,"**COGS £20 @15 = 300** (Mitre £17 + extension £3). Toys cost not stated — flag. **Hagija balance 4,000 = RECEIVABLE, due",300.0,GHS,,daily-sales-log.md,85
+2026-11-03,2real,cash-dome,income,stock-sales,"**COGS £0.50 @15 = 7.5** (DVD-R unit cost). **Margin 70%, profit 17.5**",25.0,GHS,7.5,daily-sales-log.md,86
+2026-11-04,2real,cash-dome,income,stock-sales,"**COGS £1.60 @15 = 24** (4 × 40p can unit cost). **Margin 40%, profit 16.** Sprays = repeat line still moving",40.0,GHS,24.0,daily-sales-log.md,87
+2026-11-05,2real,cash-dome,income,stock-sales,"**COGS £3 @15 = 45**. **Margin 78%, profit 155.** Gorilla line keeps moving — repeat geometry",200.0,GHS,45.0,daily-sales-log.md,88
+2026-11-06,2real,cash-dome,adjustment,vehicle,masterpaul — conversion discount,-1000.0,GHS,,daily-expenses-log.md,29
+2026-11-06,2real,cash-dome,expense,vehicle,Welder — straighten the Kia,800.0,GHS,,daily-expenses-log.md,30
+2026-11-06,2real,cash-dome,expense,vehicle,Kasoa — mend silver trim on bumper,150.0,GHS,,daily-expenses-log.md,31
+2026-11-06,2real,cash-dome,expense,vehicle,Solo sprayer — oven,300.0,GHS,,daily-expenses-log.md,33
+2026-11-06,2real,cash-dome,income,stock-sales,"**COGS 625** (spray 60 + colander 15 + rack 250 + speaker 225 + lamp 75). **Margin 63%, profit 1,055.** Tweneboah = 700/",1680.0,GHS,625.0,daily-sales-log.md,89
+2026-11-08,2real,cash-dome,income,stock-sales,"**COGS 1,167 @15** (grinder 300 + sprays 60 + tape 60 + adhesive/spray 72 + racket 75 + inverter 600). **Margin 57%, pro",2705.0,GHS,1167.0,daily-sales-log.md,90
+2026-11-11,2real,cash-dome,income,stock-sales,"**COGS £35.60 @15 = 534** (sprays £9.60 + GHD £10 + Lumix £10 + saw £4 + MySims £2). **Margin 76%, profit 1,661.** Blue ",2195.0,GHS,534.0,daily-sales-log.md,91
+2026-11-12,2real,cash-dome,income,stock-sales,"**COGS £30 @15 = 450** (Makita £15 + B&D £10). **Margin 48%, profit 420.** Both angle grinders same walk-in day. **B&D s",870.0,GHS,450.0,daily-sales-log.md,92
+2026-11-13,2real,cash-dome,income,stock-sales,"**COGS £7 @15 = 105** (bag £2 + woofer £5). **Margin 74%, profit 295.** Comfort = bofrot seller, new walk-in contact (fo",400.0,GHS,105.0,daily-sales-log.md,93
+2026-11-14,2real,cash-dome,income,stock-sales,"**COGS £6 @15 = 90** (compressor £1 + multi tool £5). **Margin 85%, profit 510.** Two new contacts: **G Decor curtain-sh",600.0,GHS,90.0,daily-sales-log.md,94
+2026-11-18,2real,cash-dome,income,stock-sales,"**COGS £15.40 @15 = 231**. **Margin 55%, profit 279.** T-Rex = premium-brand tape line (ShurTech) — tape keeps selling: ",510.0,GHS,231.0,daily-sales-log.md,96
+2026-11-19,2real,cash-dome,income,stock-sales,"**COGS £140 @15 = 2,100** (rice cooker £10 + bistro £60 + laptops £50 + red table free + Xbox £10 + glow £2 + Gorilla £4",4980.0,GHS,2100.0,daily-sales-log.md,97
+2026-11-21,2real,cash-dome,income,stock-sales,"**COGS £4 @15 = 60**. **Margin 70%, profit 140.** Gorilla tape line continues strong (08/11 Maxx 20kg, 19/11 Mounting 25",200.0,GHS,60.0,daily-sales-log.md,98
+2026-11-24,2real,cash-dome,income,stock-sales,"**COGS £6 @15 = 90** (Gorilla £3 + peel £3). **Margin 82%, profit 410.** ⚠️ **Sunday sale** (day off) — walk-in opportun",500.0,GHS,90.0,daily-sales-log.md,100
+2026-11-27,2real,cash-dome,income,stock-sales,"**COGS £12.40 @15 = 186†** (sink £10 + spray £0.40 + massager £2). ⚠️ **Ske man bulk 3,000 cost NOT stated — warehouse c",3440.0,GHS,,daily-sales-log.md,101
+2026-11-28,2real,cash-dome,income,stock-sales,"**COGS £6 @15 = 90** (extensions £4 + adapter £2). **Margin 68%, profit 190.** Small-ticket walk-in day — extensions + a",280.0,GHS,90.0,daily-sales-log.md,102
+2026-11-29,2real,cash-dome,expense,operating,Farmer Habib — bicycle repair,80.0,GHS,,daily-expenses-log.md,35
+2026-11-30,2real,cash-dome,expense,family,K.O. — commentary books balance (given on DAD'S BEHALF),1000.0,GHS,,daily-expenses-log.md,36
+2026-11-30,2real,cash-dome,income,stock-sales,"**COGS £10 @15 = 150. Margin 75%, profit 450.** ⚠️ **Monday sale (day off)** — Jiji order landed on its own, logged norm",600.0,GHS,150.0,daily-sales-log.md,103
+2026-12-01,2real,cash-dome,income,stock-sales,"**COGS £11 @15 = 165** (lens £4 + tape £7). **Margin 74%, profit 465.** Erbauer tape at 450 is the biggest single online",630.0,GHS,165.0,daily-sales-log.md,99
+2026-12-02,2real,cash-dome,expense,payroll,**Joycelyn** — December wages paid,2500.0,GHS,,daily-expenses-log.md,37
+2026-12-02,2real,cash-dome,income,stock-sales,"Walk-in: 1 spray paint 10gh. Online: 2x Erbauer 10m measuring tapes 450 each = 900, gave 50gh discount = 850, cost £8 ea",1710.0,GHS,471.0,daily-sales-log.md,105
+2026-12-01,uk-property,bank-uk,income,rent,Ethel — December rent (paid 1st),825,GBP,,uk_rent_roll.csv,2
