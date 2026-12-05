@@ -87,3 +87,8 @@ The failure is structural: leads live in 4 places that each need a separate visi
 4. flags anything older than 48h with no reply as **COLD**
 
 That turns "I can't find them" into "they arrive on my phone at 8am".
+
+## CLOSED - 4 Dec 2026 (H)
+**Plane prices (3 hand planes, WhatsApp zip from unsaved contact)** - H handled it directly and
+delivered to the customer. No reply needed. Do not re-open. Lesson: quote from a saved contact
+number or it dies at the door.

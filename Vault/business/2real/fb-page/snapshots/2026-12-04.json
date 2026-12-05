@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-04",
+  "captured_at": "2026-12-04T07:02:35",
+  "tabs": [
+    {
+      "label": "published",
+      "url": "chrome-error://chromewebdata/",
+      "len": 162,
+      "text": "Press space to play\n\nTry:\n\nChecking the network cables, modem, and router\nReconnecting to Wi-Fi\nRunning Windows Network Diagnostics\nDNS_PROBE_FINISHED_NO_INTERNET"
+    },
+    {
+      "label": "scheduled",
+      "url": "chrome-error://chromewebdata/",
+      "len": 162,
+      "text": "Press space to play\n\nTry:\n\nChecking the network cables, modem, and router\nReconnecting to Wi-Fi\nRunning Windows Network Diagnostics\nDNS_PROBE_FINISHED_NO_INTERNET"
+    }
+  ]
+}

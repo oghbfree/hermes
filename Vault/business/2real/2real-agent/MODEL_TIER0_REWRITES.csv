@@ -1,10 +1,52 @@
-url,price,model,current_title,proposed_rewrite
-/accra-metropolitan/power-tools/dewalt-extreme-runtime-xr-flexvolt-250mm-circular-mitre-saw-blade-36t-s370nryEI0i9iKVmmqxI3wQ3.html?page=5&pos=19&cur_pos=19&ads_per_page=20&ads_count=1419&lid=KoAS39liIN8F8k8r,800,DT99572-QZ,DeWALT Extreme Runtime XR FlexVolt 250mm Circular Mitre Saw Blade 36T,DeWALT Runtime XR FlexVolt 250mm Circular Mitre [Model DT99572-QZ]
-/adenta-municipal/lighting/luceco-solar-guardian-5w-floodlight-pir-motion-sensor-stand-bracket-xatQr9WeMjYCNc6EFyWCA9TC.html?page=63&pos=13&cur_pos=13&ads_per_page=20&ads_count=1419&lid=9kbVd_49p109gy1t,500,LEDSF4040,Luceco Solar Guardian 5W Floodlight PIR Motion Sensor Stand Bracket,Luceco Solar Guardian 5W Floodlight PIR Motion [Model LEDSF4040]
-/oyarifa/hand-and-power-tools/dewalt-extreme-flextorq-10-piece-pivoting-screwdriver-bit-set-g5MW3afUfOg4K5x7cwj9dOtQ.html?page=24&pos=11&cur_pos=11&ads_per_page=20&ads_count=1419&lid=zHvJIPeQ8fTgkYO0,380,DT70518T,DeWalt Extreme FlexTorq 10-Piece Pivoting Screwdriver Bit Set,DeWalt FlexTorq 10-Piece Pivoting Screwdriver Bit Set [Model DT70518T]
-/oyarifa/hand-and-power-tools/stanley-fatmax-19-piece-connectable-screwdriver-bit-set-tstak-km0KsByorxmm4YQpZH8t6aMg.html?page=45&pos=8&cur_pos=8&ads_per_page=20&ads_count=1419&lid=7exqoRQkv3Wczfla,350,STA88552,Stanley FatMax 19-Piece Connectable Screwdriver Bit Set TSTAK,Stanley FatMax 19-Piece Connectable Screwdriver Bit [Model STA88552]
-/dome/video-games-and-consoles/original-vintage-sega-master-system-mega-drive-ac-mains-power-adapter-fGUmrVynz74bA9sxxm98Qd2N.html?page=28&pos=20&cur_pos=20&ads_per_page=20&ads_count=1419&lid=iOCkln0UxZF5n3Lz,280,mk-1636-05,Original Vintage Sega Master System Mega Drive AC Mains Power Adapter,Original Sega Master System Mega Drive AC Mains [Model mk-1636-05]
-/oyarifa/other-repair-and-constraction-items/stanley-125mm-80-grit-quick-fit-ros-sanding-discs-5-pack-fEH0I4XzjjBeSQmCKCUnQSNt.html?page=35&pos=6&cur_pos=6&ads_per_page=20&ads_count=1419&lid=W8Usc5YI3-t5fhr0,120,STA32032,Stanley 125mm 80 Grit Quick Fit ROS Sanding Discs (5-Pack),Stanley 125mm 80 Grit ROS Sanding Discs (5-Pack) [Model STA32032]
-/oyarifa/hand-and-power-tools/stanley-125mm-assorted-quick-fit-ros-sanding-discs-5-pack-5wTtSStPbVG9NFnGLguiT7IU.html?page=34&pos=17&cur_pos=17&ads_per_page=20&ads_count=1419&lid=xdDEeKrbFNMJFodY,120,STA32047,Stanley 125mm Assorted Quick Fit ROS Sanding Discs (5-Pack),Stanley 125mm Assorted ROS Sanding Discs (5-Pack) [Model STA32047]
-/oyarifa/hand-and-power-tools/stanley-93mm-x-190mm-1-3-sheet-sanding-sheets-5-pack-80-grit-coarse-95Gn3AXarKe1W1o2diEUKugB.html?page=71&pos=1&cur_pos=1&ads_per_page=19&ads_count=1419&lid=4L94u2X0dDvmHJUG,120,STA31517,"Stanley 93mm X 190mm 1/3 Sheet Sanding Sheets (5-Pack, 80 Grit Coarse)",Stanley 93mm X 190mm Sanding Sheets (5-Pack) [Model STA31517]
-/oyarifa/hand-and-power-tools/stanley-quick-fit-detail-delta-sanding-sheets-5-pack-120-grit-medium-lhtB88QMEtEX2BjsajVYl9Zq.html?page=64&pos=9&cur_pos=9&ads_per_page=20&ads_count=1419&lid=yFvhst0ZfN8WdxDy,120,STA31720,Stanley Quick Fit Detail / Delta Sanding Sheets 5-Pack 120 Grit Medium,Stanley Detail / Delta Sanding Sheets 120 Grit Medium [Model STA31720]
+category,original_title,orig_len,sku,sku_source,proposed_title,new_len,headroom,status
+Saw,STANLEY FatMax 300mm / 12-Inch PVC Plastic Pull Saw Model 2-17-206,66,2-17-206,already in title,STANLEY FatMax 300mm / 12-Inch PVC Plastic Pull Saw Model 2-17-206,66,4,ALREADY_OK
+Saw,STANLEY 305mm / 12-Inch Enclosed Grip Hacksaw (Model 1-15-122),62,1-15-122,already in title,STANLEY 305mm / 12-Inch Enclosed Grip Hacksaw (Model 1-15-122),62,8,ALREADY_OK
+Saw,Stanley TCT Circular Saw Blade 210mm X 30mm 24T (STA13040),58,STA13040,already in title,Stanley TCT Circular Saw Blade 210mm X 30mm 24T (STA13040),58,12,ALREADY_OK
+Saw,Stanley FatMax Coping Saw,25,,not evidenced in listing,,0,45,MODEL_NEEDED
+Combination square,Stanley 300mm / 12-Inch Diecast Combination Square With Spirit Level,68,,not evidenced in listing,,0,2,MODEL_NEEDED
+Hammer,Stanley 16oz / 450g Fibreglass Shaft Curved Claw Hammer (STHT0-51309),69,STHT0-51309,already in title,Stanley 16oz / 450g Fibreglass Shaft Curved Claw Hammer (STHT0-51309),69,1,ALREADY_OK
+Hammer,Stanley Graphite Ball Pein Hammer Heavy-Duty Machinist & Metalworking,69,,not evidenced in listing,,0,1,MODEL_NEEDED
+Hammer,STANLEY SharpShooter Heavy-Duty Hammer Tacker Model PHT150 / PHT150C,68,PHT150,already in title,STANLEY SharpShooter Heavy-Duty Hammer Tacker Model PHT150 / PHT150C,68,2,ALREADY_OK
+Hammer,Stanley 16oz / 450g Tubular Steel Curved Claw Hammer,52,,not evidenced in listing,,0,18,MODEL_NEEDED
+Hammer,Stanley Graphite Hammer,23,,not evidenced in listing,,0,47,MODEL_NEEDED
+Locking pliers,"Stanley Maxsteel Locking Pliers, 190mm Straight Jaw - Brand New",63,,not evidenced in listing,,0,7,MODEL_NEEDED
+Locking pliers,Stanley MaxSteel 190mm (7.5-Inch) Straight Jaw Locking Pliers,61,,not evidenced in listing,,0,9,MODEL_NEEDED
+Locking pliers,Stanley MaxSteel Curved Jaw Locking Pliers Model: 0-84-810,58,0-84-810,already in title,Stanley MaxSteel Curved Jaw Locking Pliers Model: 0-84-810,58,12,ALREADY_OK
+Locking pliers,Stanley Long Nose Locking Pliers 170mm,38,,not evidenced in listing,,0,32,MODEL_NEEDED
+Staple gun,STANLEY Heavy Duty Steel Staple Gun Type G / 140 Staples Model 6-Tr150,70,Tr150,already in title,STANLEY Heavy Duty Steel Staple Gun Type G / 140 Staples Model 6-Tr150,70,0,ALREADY_OK
+Staple gun,STANLEY SharpShooter Heavy-Duty Hammer Tacker Model PHT150 / PHT150C,68,PHT150,already in title,STANLEY SharpShooter Heavy-Duty Hammer Tacker Model PHT150 / PHT150C,68,2,ALREADY_OK
+Staple gun,Stanley Tr250 Sharpshooter Plus Heavy-Duty Staple/Nail Gun,58,Tr250,already in title,Stanley Tr250 Sharpshooter Plus Heavy-Duty Staple/Nail Gun,58,12,ALREADY_OK
+Staple gun,Stanley 2-in-1 Tacker Staple Cable Gun 6ct10x,45,,not evidenced in listing,,0,25,MODEL_NEEDED
+Staple gun,Stanley Light Duty Staple Gun 704400,36,704400,already in title,Stanley Light Duty Staple Gun 704400,36,34,ALREADY_OK
+Staple gun,Stanley Light Duty Staple Gun Tr40,34,Tr40,already in title,Stanley Light Duty Staple Gun Tr40,34,36,ALREADY_OK
+Adjustable wrench,Stanley 6-Inch Control-Grip Adjustable Wrench,45,,not evidenced in listing,,0,25,MODEL_NEEDED
+Adjustable wrench,Stanley Adjustable Wrench 150mm,31,,not evidenced in listing,,0,39,MODEL_NEEDED
+Adjustable wrench,Stanley Adjustable Wrench 250mm,31,,not evidenced in listing,,0,39,MODEL_NEEDED
+Adjustable wrench,Stanley Adjustable Wrench 300mm,31,,not evidenced in listing,,0,39,MODEL_NEEDED
+Vice,,0,,no listing found in audit,,0,70,NO_LISTING
+Knife,Stanley FatMax Fixed Blade Heavy Duty Utility Knife With Belt Holster,69,,not evidenced in listing,,0,1,MODEL_NEEDED
+Knife,Stanley FatMax Retractable Utility Knife With Instant Blade Change,66,,not evidenced in listing,,0,4,MODEL_NEEDED
+Knife,Stanley Fatmax Retractable Blade Utility Knife Fmht010288,57,Fmht010288,already in title,Stanley Fatmax Retractable Blade Utility Knife Fmht010288,57,13,ALREADY_OK
+Knife,Stanley Fmht10500-0 Fatmax Heavy Duty Utility Knife Black,57,Fmht10500-0,already in title,Stanley Fmht10500-0 Fatmax Heavy Duty Utility Knife Black,57,13,ALREADY_OK
+Knife,Stanley 0-10-825 Fatmax Retractable Folding Utility Knife,57,0-10-825,already in title,Stanley 0-10-825 Fatmax Retractable Folding Utility Knife,57,13,ALREADY_OK
+Knife,Stanley FatMax Retractable Utility Knife (Model 0-10-819),57,0-10-819,already in title,Stanley FatMax Retractable Utility Knife (Model 0-10-819),57,13,ALREADY_OK
+Knife,Stanley Fatmax Retractable Folding Utility Knife 010825,55,010825,already in title,Stanley Fatmax Retractable Folding Utility Knife 010825,55,15,ALREADY_OK
+Knife,Stanley InstantChange Retractable Utility Knife,47,,not evidenced in listing,,0,23,MODEL_NEEDED
+Knife,Stanley Quickslide Pocket Utility Knife 010810,46,010810,already in title,Stanley Quickslide Pocket Utility Knife 010810,46,24,ALREADY_OK
+Knife,Stanley Classic 99E Retractable Utility Knife,45,,not evidenced in listing,,0,25,MODEL_NEEDED
+Knife,Stanley FatMax Exo Retractable Utility Knife,44,,not evidenced in listing,,0,26,MODEL_NEEDED
+Knife,Stanley 010481 Fatmax Snap Off Knife 18mm,41,010481,already in title,Stanley 010481 Fatmax Snap Off Knife 18mm,41,29,ALREADY_OK
+Tape measure,Stanley 30m/100ft Closed Case Fibreglass Long Tape Measure (0-34-262),69,0-34-262,already in title,Stanley 30m/100ft Closed Case Fibreglass Long Tape Measure (0-34-262),69,1,ALREADY_OK
+Tape measure,STANLEY FatMax Xtreme 10m / 33ft Tape Measure Model 33-896 / 0-33-896,69,33-896,already in title,STANLEY FatMax Xtreme 10m / 33ft Tape Measure Model 33-896 / 0-33-896,69,1,ALREADY_OK
+Tape measure,Stanley Tylon 3m/10ft Pocket Tape Measure (Model 30-686),56,30-686,already in title,Stanley Tylon 3m/10ft Pocket Tape Measure (Model 30-686),56,14,ALREADY_OK
+Tape measure,Stanley Control-Lock 8m Tape Measure Model: STHT37236,53,STHT37236,already in title,Stanley Control-Lock 8m Tape Measure Model: STHT37236,53,17,ALREADY_OK
+Tape measure,Stanley Tylon 8m/26' Tape Measures Twin Pack From Uk,52,,not evidenced in listing,,0,18,MODEL_NEEDED
+Tape measure,2-Pack (5m 8m) Set of Stanley Tylon Tape Measures,49,,not evidenced in listing,,0,21,MODEL_NEEDED
+Tape measure,Stanley FatMax 5m Tape Measure Model: 33-719,44,33-719,already in title,Stanley FatMax 5m Tape Measure Model: 33-719,44,26,ALREADY_OK
+Tape measure,Stanley Tape Measure Power Lock 5m/16’,38,,not evidenced in listing,,0,32,MODEL_NEEDED
+Tape measure,Stanley 8m/26 Ft. Basic Tape Measure,36,,not evidenced in listing,,0,34,MODEL_NEEDED
+Tape measure,Stanley 5m/16ft Pocket Tape Measure,35,,not evidenced in listing,,0,35,MODEL_NEEDED
+Tape measure,Stanley Tylon Tape Measure (5m/16'),35,,not evidenced in listing,,0,35,MODEL_NEEDED
+Tape measure,Stanley Tylon 8m/26ft Tape Measure,34,,not evidenced in listing,,0,36,MODEL_NEEDED
+Tape measure,Stanley Tape Measure Tylon 5m/16’,33,,not evidenced in listing,,0,37,MODEL_NEEDED
+Tape measure,Stanley Tape Measure 5m,23,,not evidenced in listing,,0,47,MODEL_NEEDED

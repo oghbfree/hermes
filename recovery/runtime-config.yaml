@@ -1,4 +1,4 @@
-_config_version: 52
+_config_version: 56
 GATEWAY_ALLOW_ALL_USERS: true
 agent:
   api_max_retries: 3
@@ -482,7 +482,7 @@ moa:
       enabled: true
       max_tokens: 4096
       reference_models:
-        - model: gpt-5.5
+        - model: gpt-6.1-sol
           provider: openai-codex
         - model: deepseek/deepseek-v4-pro
           provider: openrouter
@@ -566,6 +566,7 @@ platforms:
       user_id: '123286468'
   whatsapp:
     enabled: true
+    reply_prefix: ''
     home_channel:
       chat_id: '-1003784520976'
       name: Agent Hermes
@@ -874,6 +875,7 @@ web:
   search_backend: ddgs
 whatsapp:
   allow_all_users: true
+  reply_prefix: ''
 x_search:
   model: grok-4.20-reasoning
   retries: 2

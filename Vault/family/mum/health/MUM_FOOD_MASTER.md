@@ -142,6 +142,9 @@
 | 29 Nov | — (no report — gap) | — (no report — gap) | — (no report — gap) |
 | 30 Nov | **Granola with milk** (~8am, son-served, all) | **Pasta with chicken** (1:20pm, all) | **Boiled rice + boiled beans + tatale** (4pm — ate tatale + beans all, skipped rice "didn't want to chew much") · tea 4:40pm |
 | 1 Dec | **Corn dough porridge + 2 boiled eggs** (10am, all) · lemon water (all 6:46am ✅) | — (none reported) | **Fufu + chicken soup** (3:52pm, all) ⚠️ chicken = meat drift vs vegan+fresh-fish protocol |
+| 2 Dec | — (no report — gap) | — (no report — gap) | — (no report — gap) |
+| 3 Dec | — (no report — gap) | — (no report — gap) | — (no report — gap) |
+| 4 Dec | — (no report — gap) | — (no report — gap) | — (no report — gap) |
 
 > **Backfill complete (12 Oct 26):** Meals to 12 Oct. 🥛 **MILK SPOILT — discarded (strained w/ new cheesecloth + heated, still off; heat ≠ safe with spoiled milk). Perishable protocol: check on arrival, refrigerate immediately, date, carer spot-checks before serving.** Cheesecloth delivered 11 Oct ✓ (rider). Gentle swaps: Don Simon → watermelon juice; kelewele occasional.
 
