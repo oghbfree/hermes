@@ -54,9 +54,13 @@
     {
       "date": "2026-11-29",
       "gap_remaining": 280
+    },
+    {
+      "date": "2026-12-06",
+      "gap_remaining": 279
     }
   ],
-  "gap_remaining": 280,
+  "gap_remaining": 279,
   "notes": [
     {
       "date": "2026-11-15",

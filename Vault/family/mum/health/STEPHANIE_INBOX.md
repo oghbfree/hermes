@@ -808,3 +808,87 @@ Mood: Fair
 Appetite: Fair
 Swelling: Same
 Skin: Okay
+
+## 2026-12-05 12:15 (from 233548236698) [PROCESSED]
+- [owner reply] Hi Stephanie,
+
+Hope Mum is well. Could you take her blood pressure on the right arm before the Furosemide dose, and let me know if the back pain from Tuesday has settled?
+
+Also ask her what she remembers of walking by the seaside from Senya to Winneba as a little girl with Uncle Gyachie — I'd love to note her words.
+
+Thanks,
+- [PROCESSED 5 Dec afternoon — owner's outgoing standing follow-up, NOT new Mum clinical data. Carried into the 5 Dec afternoon check-in: (1) RIGHT-arm BP before Furosemide dose; (2) confirm status of the 1 Dec (Tue) back-pain recurrence; (3) capture Mum's Senya→Winneba seaside memory w/ Uncle Gyachie = cognitive/reminiscence uplift item for H.]
+
+## 2026-12-05 19:00 (from 233548236698) [PROCESSED]
+- 4/12/2026 MORNING REPORT [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 5 Dec evening run]
+@6:20am: Carer went to check up on her but she was still asleep so she left.
+@7:32am: She was still asleep in her bed.
+@8am: A quick check was done and she said she is feeling okay. She said she didn’t sleep at night that how she was able to sleep for king in the morning.
+@8:30am: Lemon water was brought to her but she didn’t drink it. She told carer that from now onwards, she would not dunk it anymore. Carer asked why but she said she just doesn’t feel okay when she drinks it. Carer tried asking her questions to understand her point of view but she didn’t bother answering carer’s questions.
+@9am: She came to the living room and talked out of anger asking carer why she keeps telling her what to do. Carer asked why the sudden anger and she pointed out about why carer brought her Lemon juice when she hasn’t told her to bring it. Carer made it clear to her that she asked her just like everyday. She expressed that she drinks it everyday and even drunk it yesterday. Carer told her she didnt bring it to her yesterday because she told her she won’t drink it. Madam Comfort continued talking even when she went to her room. Carer remained silent and waited for her to calm down.
+@9:35am: Carer was going to check up on her but she was sitting on her bed, making a phone call so carer went back.
+@9:50am: Carer asked if she was okay and she said yes and she further expressed again that she won’t be drinking Lemon water again. Carer didn’t say anything else because it might trigger her again. Carer said okay, and took the lemon water away.
+@10am: Breakfast (Pawpaw with scrambled eggs) was brought to her and she ate all of it.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
+
+## 2026-12-05 22:21 (from 233548236698)
+- He came once this week and last week
+
+## 2026-12-05 22:21 (from 233548236698)
+- Okay please. Is the idea from the doctor please?
+
+## 2026-12-05 23:11 (from 233548236698)
+- 4/12/2026 AFTERNOON REPORT
+@11pm: She complained of pruritus. Carer told her to take a cold bath. Carer took pictures of the sites and sent them to her son. Carer asked her son to show them to her doctor to figure out the solution.
+@12pm: She had a cold bath. 
+@12:30pm: Carer went to run some errands.
+@12:53pm: Carer was back and Madam Comfort applied sivoderm powder on her itchy sites.
+@1:30pm: Carer checked up on her and according to Madam Comfort, the powder has soothe her itchy skin.
+@2pm: Roasted plantain was brought to her and she ate all of it.
+@2:46pm: She had her AVS medication.
+@3:24pm: Carer went to check up on her and she was laying comfortably in her bed.
+@4pm: Fufu with light soup was brought to her and she ate all of it.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: New Marks
+4/12/2026 EVENING REPORT
+@5:30pm: She was laying in her bed, watching videos on her phone.
+@6pm: Aloe Vera was applied on her skin, mainly on where it’s itchy and reddish.
+@6:32pm: Carer went to her room and she had a brief chat with her.
+@6:49pm: Carer left and she continued watching her videos.
+@7pm: She turned off her bedroom lights and laid in her bed.
+@7:30pm: They bid each other goodnight.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: New marks
+[owner reply] no to soothe any itching while we were waiting
+[owner reply] I see
+
+Is it paining her please?
+[owner reply] ive heard from him
+
+## 2026-12-06 03:35 (from 233548236698)
+- No, she said she feels no pain just itchiness.
+5/12/2026 MORNING REPORT
+@3:12am: She called carer and complained to her that she can’t sleep and she’s seeing things. Carer reassured her and told her there is no one in the room for she should be rest assured. 
+@5:44am: She called carer and told her she was feeling cold and needed something hot to drink. Carer brought her hot tea and she drank all of it.
+@7am: A quick check was done and she said she is feeling okay but didn’t have a good sleep.
+@7:30am: She had a chat with her carer.
+@8am: She took a walk in the living room.
+@8:20am: Carer asked how her itchy skin is today and she said it’s not itchy now and us far better than yesterday.
+@9:35am: She was laying on her bed.
+@10am: Breakfast (Corn dough porridge and 2 boiled eggs) was brought to her and she ate all of it.
+@10:48am: Vital signs was BP: 118/62, P: 78, T: 36.6
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: New marks

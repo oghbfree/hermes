@@ -5,3 +5,5 @@
 - Cron 501cde9025c2 has a one-off exception: no morning send; single daily check-in goes after 14:30.
 
 [2026-12-04 09:00] | subject=Stephanie morning check-in | platform=whatsapp | status=SEND_FAILED | to=233548236698 | error=wa_send bridge HTTP 401 Unauthorized (bridge reachable at 127.0.0.1:3000 but rejects auth) — retried once, same result. Message NOT delivered. Pending topic prompt: confirm 1 Dec back-pain settled + right-arm BP before dose + dressmaking memoir prompt. Needs WA bridge re-auth/re-pair.
+
+[2026-12-05 12:05] | subject=Stephanie daily check-in | platform=whatsapp | status=SEND_FAILED | to=233548236698 | error=wa_send bridge unreachable at http://127.0.0.1:3000 — timed out (attempt 1: "send failed (timed out)"; retry: "bridge unreachable (timed out)"). Message NOT delivered. NEW failure mode vs 4 Dec (timeout, not 401) — bridge not responding at all. Pending topic prompt: right-arm BP before Furosemide dose + confirm 1 Dec back-pain settled + seaside-walk-to-Winneba memoir prompt (Uncle Gyachie). Needs WA bridge restart/re-pair.

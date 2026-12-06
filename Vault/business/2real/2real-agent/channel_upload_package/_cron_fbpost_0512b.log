@@ -1,0 +1,16 @@
+posting 16544783 | Pako Plastic Skateboard 22 Inches — UK Imported, Quality Checked | 400 | cat: Tools | cond: USED | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16544783_v16544783.jpg
+desc: '22in plastic cruiser deck, ABEC-7 bearings, PU wheels, adult weight rated ~100kg, no assembly Good used condition - qual' ...
+attempt 0 -> FAIL no photo preview
+attempt 1 -> PUBLISHED
+LOGGED 16544783
+GROUP-SHARE 16544783 -> LOOKUP failed for 'Pako Plastic Skateboard 22 Inches — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 16793606 | Huawei B593 4G LTE CPE Wireless Wi-Fi Router SIM Card Unlocked — UK Imported, Quality Checked | 400 | cat: Electronics & computers | cond: USED | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16793606_v16793606.jpg
+desc: '4G LTE CPE router, SIM-free, up to 150Mbps download, Wi-Fi for 32 devices, 4 LAN + 2 USB ports Used, tested and working.' ...
+attempt 0 -> FAIL exc: ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None)
+attempt 1 -> FAIL exc: ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None)
+attempt 2 -> FAIL exc: ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None)
+GAVE UP 16793606
+
+BATCH SUMMARY:
+  16544783: published
+  16793606: gave_up

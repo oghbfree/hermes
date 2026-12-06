@@ -1,6 +1,6 @@
 # Content Calendar — 2 Real Enterprises & Akoma Robotics
 
-_Last updated: 2026-11-29_
+_Last updated: 2026-12-06_
 
 > Pipeline tracker for the multi-brand content engine. Moves each piece Idea → Draft → Review → Scheduled → Published.
 > This is the **effectiveness layer**: it tracks cadence adherence, what actually went live, and what to repurpose — closing the "we post every day but don't see results" gap.
@@ -38,6 +38,7 @@ _Last updated: 2026-11-29_
 | C-1119 | 2Real Sat Weekend deal Gorilla + testimonial | Post+testimonial+reel#3 | IG/FB/Marketplace/WA/LI | Scheduled | Sat 31/10 | week-2026-10-26/saturday-2real · MA LI KE quote |
 | C-1120 | Sunday 1/11 WA+FB group posts | Group adverts | 11 WA + 4 FB groups | Published | Sun 1/11 | content-output/sunday-groups/2026-11-01/SUNDAY-GROUPS-PASTE-READY.md · 5 stills QC-PASS + 13 SlopMonster CLEAN · merged + delivered for approval |
 | C-1121 | Sunday 29/11 WA+FB group posts | Group adverts | 11 WA + 4 FB groups | Scheduled | Sun 29/11 | content-output/sunday-groups/2026-11-29/SUNDAY-GROUPS-PASTE-READY.md · 5 stills QC-PASS + 13 SlopMonster CLEAN · prices live Jiji ACTIVE 29/11 02:33 · ROTATED vs 22/11 · AWAITING H approval |
+| C-1122 | Sunday 06/12 WA+FB group posts | Group adverts | 11 WA + 4 FB groups | Scheduled | Sun 06/12 | content-output/sunday-groups/2026-12-06/SUNDAY-GROUPS-PASTE-READY.md · 5 stills QC-PASS + 14 SlopMonster CLEAN · prices live Jiji ACTIVE 06/12 02:33 (1,416 live) · ROTATED vs 29/11 · AWAITING H approval |
 | — | (Sunday broadcast/distribution RETIRED 04/10 — replaced by group adverts) | | | | | |
 
 ### Staged (generated, AWAITING H approval to post — nothing posts without H)

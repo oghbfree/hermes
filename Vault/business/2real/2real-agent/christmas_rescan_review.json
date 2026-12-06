@@ -1,5 +1,22 @@
 {
- "generated": "2026-11-29T02:49:25",
+ "generated": "2026-12-06T02:47:03",
  "note": "ambiguous matches - a human must confirm live vs unlisted",
- "rows": []
+ "rows": [
+  {
+   "inventory_name": "Stanley FatMax Drill Bit Set X14 STA88561",
+   "best_live_candidate": "Stanley Fatmax Drill Bits 31 Pieces [Model STA88540]",
+   "score": 0.747,
+   "how": "difflib(0.75)",
+   "inventory_price": 370.0,
+   "stock": 1
+  },
+  {
+   "inventory_name": "Stanley FatMax Drill Bit Set X13 STA88553",
+   "best_live_candidate": "Stanley Fatmax Drill Bits 31 Pieces [Model STA88540]",
+   "score": 0.747,
+   "how": "difflib(0.75)",
+   "inventory_price": 350.0,
+   "stock": 1
+  }
+ ]
 }

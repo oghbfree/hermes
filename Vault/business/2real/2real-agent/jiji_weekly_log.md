@@ -258,3 +258,44 @@ unanswered (813/832)** · 43 contact views + 24 saved-ads NOT followed up · GH�
 5. **682 live ads with ≥1 chat** — first reply wins.
 6. GH¢0 balance persists → recharge to run promos; Pro Sales still sliding (6,147).
 7. **Reverse-flow up 140→175 (+25%)** — reworks from prior weeks still NOT holding; re-attack title/photo/price + phone-chase on top 3.
+
+
+## 2026-12-05 (Sat) — Weekly Harvest + Review
+
+**Harvest status:** ✅ **SUCCESS — fresh per-listing harvest via CDP harvester** (`jiji_ads_harvest_cdp.py`, persistent Chrome :9222 live, Jiji logged in as Two Real Enterprises). Saved **1,416 active ads** to `jiji_ads_performance.json` (scraped 2026-12-05 07:07, 57 pages). All ads populated with real nested totals — no fabricated numbers.
+
+**Account totals (THIS week, live harvest):**
+| Metric | Total | vs 29/11 (backup, 7d) |
+|--------|-------|----------------------|
+| Ads | 1,416 | −7 (−0.5%) |
+| Impressions | 335,647 | +24,654 (+7.9%) |
+| Visitors | 37,576 | −14,285 (**−27.5%** ⚠) |
+| Chats | 1,417 | −543 (**−27.7%** ⚠) |
+| Chats/visitors (conversion) | **3.77%** | −0.01pp (stable) |
+| Count-contacts | 1,181 | −385 (−24.6%) |
+| Ads with ≥1 chat | 595 | −87 (−12.8%) |
+| Ads with 0 chats | 821 | — |
+| Zero-impression ads | **0** (healthy) | 0 |
+| Reverse-flow flags (vis≥20, 0 chats) | **166** | −11 (−6.2%) |
+
+*⚠ Impressions rose +7.9% but visitors/chats fell ~27% WoW. Weighted-average visitors-per-ad down 51,861/1,423→37,576/1,416. Flags as a REACH-CONVERSION CONTRACTION: reach is up, converting reach is down. Note today's snapshot (07:07) catches early-morning only: chats_today=1, views_today=431 across 95 ads — low "today" counts are time-of-day artifacts, not a full-day trend.*
+
+**TOP-10 by chats (live 05/12):** Panasonic Lumix Digital Camera (30c) · Live-in Private Nurse (26c) · Elite Construction Team Wanted (20c) · Live-in Graduate Nurse (17c) · Female Private Driver (17c) · Xyzprinting Da Vinci Jr 3D Printer (16c) · Farm Workers/Farming Family (13c) · Building an Elite Construction Team (13c) · Laptop ASUS X200MA (13c) · Energizer AA Recharge 4-Pack (12c) · Karcher 900 Pressure Washer (12c).
+
+**Reverse-flow fixes (strong flags, vis≥20 & 0 chats — TOP 3):**
+1. **Marvin's Magic Executive Magic Collection Set** — **840 visitors / 1,515 imp / 0 chats** → CRITICAL, biggest dead-end in the shop, persistent since 07/11 (831→840). Rework title/photo/price; phone-chase.
+2. **Learning Resources 5-in-1 Outdoor Measure-Mate** — **205 visitors / 813 imp / 0 chats** (worsening: 194→205). Rework.
+3. **Lowenergie Dusk-to-Dawn Auto-Light Switch** — **129 visitors / 466 imp / 0 chats** (persistent). Rework.
+*(Also high: Belkin BoostUp Wireless Charging Pad 123 vis/0 ch · DeWalt Table/Mitre Saw Blade DT4323 111 vis/0 ch · Akai 3-Way Loudspeaker 85 vis/0 ch.)*
+
+**Account picture (no newer daily-history capture — latest **30 Oct**, 36-day gap persists 🔴):** Active 1,351 · Followers 342 · Clients 1 · Declined 5 (older; no new decline data in this live harvest — all 1,416 ads active) · Closed 133 · Balance **GHS 0** 🔴 · Pro Sales bonus 6,147 (declining) · WhatsApp ads **still dark since 17 Oct** 🔴 (now **49 days**).
+
+**URGENT action items for H/John:**
+1. **Reach-conversion contraction**: impressions +7.9% but chats −27.7% WoW → conversion velocity slipping. Re-attack title/photo/price on top dead-ends; keep service ads (nurse/driver/construction = biggest chat pullers) warm.
+2. **Marvin's Magic (840 visitors, 0 chats)** — highest-reach dead-end in the whole shop; rework + phone NOW.
+3. **Renew WhatsApp ads** — expired since **17 Oct** (now **49 days dark**, longest yet); GH¢180 add-on (20 ads/14 days) available. Critical before Christmas push.
+4. **Panasonic Lumix camera = 30 chats** — hottest item in shop; follow up now.
+5. **595 live ads with ≥1 chat** — first reply wins.
+6. GH¢0 balance persists → recharge to run promos; Pro Sales still sliding (6,147).
+7. **35-day daily-history capture gap** — restore Jiji account-overview daily cron so active/followers/clients/declined stay tracked.
+8. **Reverse-flow 177→166** (−6.2%) — improvement but still high; re-attack top-3 dead-ends.

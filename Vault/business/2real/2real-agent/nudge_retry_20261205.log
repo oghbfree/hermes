@@ -1,0 +1,8 @@
+Logged 2 confirmed-delivered uncertains, queue now 302
+Retrying 4 undelivered leads
+[1/4] ok: David Mawufemor Tsatsaku | verified in thread
+[2/4] ok: Kwadwo | verified in thread
+[3/4] uncertain: kwame annor | verify: {"compEmpty":true,"hasCta":false,"hasName":true}
+[4/4] uncertain: Benjamin Akwei Junior | verify: {"compEmpty":true,"hasCta":false,"hasName":true}
+
+RETRY DONE: 2 sent, 2 failed. Queue now 300

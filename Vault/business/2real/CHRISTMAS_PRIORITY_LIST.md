@@ -1,14 +1,14 @@
-# 2Real — Christmas Priority List (re-scan 2026-11-29)
+# 2Real — Christmas Priority List (re-scan 2026-12-06)
 
-_Source: 1423 live Jiji ads scraped 2026-11-29 02:48. Matched by model code + brand/spec + fuzzy + alias map._
+_Source: 1416 live Jiji ads scraped 2026-12-05 07:07. Matched by model code + brand/spec + fuzzy + alias map._
 
 | Verdict | Count |
 |---|---|
 | Confirmed LIVE on Jiji (already posted) | 46 |
-| Ambiguous — needs your eye | 0 |
-| **Genuinely unlisted** | **234** |
+| Ambiguous — needs your eye | 2 |
+| **Genuinely unlisted** | **231** |
 
-**Verifiable profit still unlisted: GH₵ 26,744** (plus 131 items with no COGS recorded)
+**Verifiable profit still unlisted: GH₵ 26,744** (plus 130 items with no COGS recorded)
 
 ## Tier A — unlisted, known COGS, ranked by profit potential (margin × stock)
 
@@ -66,6 +66,13 @@ Price-only ranking. Backfill cost before treating these as priority.
 | Spray Paint 500ml Dark Green | 75 | 4 |
 | Textured Flexible Sand | 75 | 4 |
 | Parkside Electric Tacker And Nailer | 450 | 3 |
+
+## Needs your eye (ambiguous match)
+
+| Inventory name | Closest live ad | Score | How |
+|---|---|---|---|
+| Stanley FatMax Drill Bit Set X14 STA88561 | Stanley Fatmax Drill Bits 31 Pieces [Model STA88540] | 0.747 | difflib(0.75) |
+| Stanley FatMax Drill Bit Set X13 STA88553 | Stanley Fatmax Drill Bits 31 Pieces [Model STA88540] | 0.747 | difflib(0.75) |
 
 ---
 

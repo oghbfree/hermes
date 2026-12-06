@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04 06:45",
-  "day": "Friday 04 Dec 2026",
+  "generated": "2026-12-05 06:45",
+  "day": "Saturday 05 Dec 2026",
   "kanban": {
     "total": 272,
     "unique": 125,
@@ -1010,8 +1010,8 @@
     "total_impressions": 1423
   },
   "credits": {
-    "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
-    "rem": null
+    "rem": 2.37,
+    "total": 490
   },
   "sales": {
     "last": {
@@ -1039,7 +1039,8 @@
     "threads": [
       "Go to Feed",
       "Visit Help Centre"
-    ]
+    ],
+    "note": " (stale >26h)"
   },
   "fb": {
     "published": 22,

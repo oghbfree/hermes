@@ -28,4 +28,8 @@
 | 29/11 | Accra Buy and Sell | POST 2 trade still (G2) · staged · Makita/Stanley site tools | G2-tool-first-time.png | — | — |
 | 29/11 | GHANA MARKET PLACE | POST 1 provenance still (G1) · staged · Makita/DeWalt/Bosch UK tools | G1-uk-tool-stack.png | — | — |
 | 29/11 | Construction Workers in Ghana | POST 2 trade still + farm-labour (G2) · staged | G2-tool-first-time.png | — | — |
-| 29/11 | Parents United GH | POST 5 Akoma (A1) · staged · 10wk Robotics Ages 7-14 | A1-akoma-parents-united.png | — | — |
+| 29/11 | Akoma Parents United | FRESH bundle 2026-11-29: G1 provenance + G2 trade + A1 Akoma staged | G1-uk-tool-stack.png / G2-tool-first-time.png / A1-akoma-parents-united.png | — | — |
+| 06/12 | Accra Buy and Sell | POST 2 trade still (G2) · staged · Irwin/Bosch/Stanley site tools | G2-tool-first-time.png | — | — |
+| 06/12 | GHANA MARKET PLACE | POST 1 provenance still (G1) · staged · Makita/DeWalt/Bosch UK tools | G1-uk-tool-stack.png | — | — |
+| 06/12 | Construction Workers in Ghana | POST 2 trade still + farm-labour (G2) · staged | G2-tool-first-time.png | — | — |
+| 06/12 | Parents United GH | POST 5 Akoma (A1) · staged · 10wk Robotics Ages 7-14 | A1-akoma-parents-united.png | — | — |

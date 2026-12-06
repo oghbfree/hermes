@@ -117,6 +117,7 @@ Start breeding operation with freshly weaned goats (male + female).
 |------|-----------|--------|
 | 27/11/26 | Project started, contacts identified | ✅ Done |
 | 03/12/26 | WhatsApp to Ben — wood frames ready? + goat news (msgId 3EB019909C06F30D1B2882) | ✅ Sent |
+| 05/12/26 | WhatsApp to Ben — follow-up: wood frames + goat news (msgId 3EB08D76703BC28A767597) | ✅ Sent |
 | TBD | Uncle Peter quote requested | ⏳ Pending |
 | TBD | Ben's contact quote requested | ⏳ Pending |
 | TBD | Quotes received, decision made | ⏳ Pending |
@@ -235,7 +236,7 @@ I also have Uncle Peter (+233 24 809 7935) sourcing goats — will compare quote
 
 ---
 
-**Last Updated:** 27/11/26  
+**Last Updated:** 05/12/26  
 **Next Review:** After quotes received (within 3 days)
 
 ---

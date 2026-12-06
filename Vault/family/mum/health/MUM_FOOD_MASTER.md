@@ -144,7 +144,7 @@
 | 1 Dec | **Corn dough porridge + 2 boiled eggs** (10am, all) · lemon water (all 6:46am ✅) | — (none reported) | **Fufu + chicken soup** (3:52pm, all) ⚠️ chicken = meat drift vs vegan+fresh-fish protocol |
 | 2 Dec | — (no report — gap) | — (no report — gap) | — (no report — gap) |
 | 3 Dec | — (no report — gap) | — (no report — gap) | — (no report — gap) |
-| 4 Dec | — (no report — gap) | — (no report — gap) | — (no report — gap) |
+| 4 Dec | **Pawpaw + scrambled eggs** (10am, all) ✅ · ⚠️ **lemon water REFUSED — she declared she won't drink it anymore** | — (no report — gap) | — (no report — gap) |
 
 > **Backfill complete (12 Oct 26):** Meals to 12 Oct. 🥛 **MILK SPOILT — discarded (strained w/ new cheesecloth + heated, still off; heat ≠ safe with spoiled milk). Perishable protocol: check on arrival, refrigerate immediately, date, carer spot-checks before serving.** Cheesecloth delivered 11 Oct ✓ (rider). Gentle swaps: Don Simon → watermelon juice; kelewele occasional.
 
