@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05 06:45",
-  "day": "Saturday 05 Dec 2026",
+  "generated": "2026-12-06 06:45",
+  "day": "Sunday 06 Dec 2026",
   "kanban": {
     "total": 272,
     "unique": 125,
@@ -927,8 +927,8 @@
   ],
   "routine_count": 76,
   "jiji": {
-    "total": 1419,
-    "active": 1416,
+    "total": 1416,
+    "active": 1413,
     "top_categories": [
       [
         "Hand Tools",
@@ -948,7 +948,7 @@
       ],
       [
         "Lighting",
-        55
+        54
       ],
       [
         "Home Accessories",
@@ -966,51 +966,51 @@
     "top_by_chats": [
       {
         "title": "Panasonic Lumix Digital Camera With Battery a",
-        "chats": 41,
-        "views": 385,
-        "impressions": 1303,
+        "chats": 30,
+        "views": 213,
+        "impressions": 1471,
         "price": "GH₵ 980",
         "status": "active"
       },
       {
         "title": "Live in Private Nurse / Under Graduate Nurse ",
-        "chats": 28,
-        "views": 538,
-        "impressions": 4220,
+        "chats": 26,
+        "views": 389,
+        "impressions": 5269,
         "price": "Commission",
         "status": "active"
       },
       {
         "title": "Elite Construction Team Wanted - Foremen All ",
-        "chats": 28,
-        "views": 520,
-        "impressions": 3701,
+        "chats": 20,
+        "views": 337,
+        "impressions": 4425,
         "price": "Commission",
         "status": "active"
       },
       {
-        "title": "Farm Workers / Farming Family Opportunity",
-        "chats": 25,
-        "views": 300,
-        "impressions": 1933,
-        "price": "GH₵ 800 - 1,000",
+        "title": "Live-in Graduate Nurse For Private Elderly Ca",
+        "chats": 17,
+        "views": 350,
+        "impressions": 4572,
+        "price": "Commission",
         "status": "active"
       },
       {
         "title": "Female Private Driver",
-        "chats": 22,
-        "views": 625,
-        "impressions": 5014,
+        "chats": 17,
+        "views": 403,
+        "impressions": 5807,
         "price": "Commission",
         "status": "active"
       }
     ],
-    "ads_with_chats": 682,
-    "total_chats": 1960,
-    "total_impressions": 1423
+    "ads_with_chats": 595,
+    "total_chats": 1417,
+    "total_impressions": 1416
   },
   "credits": {
-    "rem": 2.37,
+    "rem": 1.29,
     "total": 490
   },
   "sales": {

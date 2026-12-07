@@ -835,13 +835,13 @@ Appetite: Fair
 Swelling: Same
 Skin: Okay
 
-## 2026-12-05 22:21 (from 233548236698)
+## 2026-12-05 22:21 (from 233548236698) [PROCESSED — non-clinical owner replies (masseuse/doctor-visit cadence confirmation); noted, nothing ingested]
 - He came once this week and last week
 
-## 2026-12-05 22:21 (from 233548236698)
+## 2026-12-05 22:21 (from 233548236698) [PROCESSED — non-clinical owner reply]
 - Okay please. Is the idea from the doctor please?
 
-## 2026-12-05 23:11 (from 233548236698)
+## 2026-12-05 23:11 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 6 Dec morning run (4 Dec afternoon + evening report: pruritus/new skin marks)]
 - 4/12/2026 AFTERNOON REPORT
 @11pm: She complained of pruritus. Carer told her to take a cold bath. Carer took pictures of the sites and sent them to her son. Carer asked her son to show them to her doctor to figure out the solution.
 @12pm: She had a cold bath. 
@@ -875,7 +875,7 @@ Skin: New marks
 Is it paining her please?
 [owner reply] ive heard from him
 
-## 2026-12-06 03:35 (from 233548236698)
+## 2026-12-06 03:35 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 6 Dec morning run (5 Dec morning report: 🚨 PERCEPTUAL EPISODE recurrence "seeing things" 3:12am → Dr Morris SAME DAY); vitals BP 118/62 P78 T36.6]
 - No, she said she feels no pain just itchiness.
 5/12/2026 MORNING REPORT
 @3:12am: She called carer and complained to her that she can’t sleep and she’s seeing things. Carer reassured her and told her there is no one in the room for she should be rest assured. 

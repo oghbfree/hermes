@@ -53,6 +53,15 @@ def send_one(lead):
         try: C.wait_for_load()
         except Exception: pass
         time.sleep(5)
+        # RECIPIENT-MISMATCH guard (critical, 27/10/26): assert the open room's header
+        # matches this lead BEFORE typing. Jiji's SPA can show a stale cached room whose
+        # header is a DIFFERENT lead than the URL navigated to.
+        name = (lead.get('name') or '').strip()
+        if name:
+            guard = "(() => { const w=document.querySelector('.qa-messenger-room-wrapper'); if(!w) return 'NOROOM'; const t=(w.innerText||''); return t.includes(%s); })()" % json.dumps(name)
+            g = C.js(guard)
+            if g is not True:
+                return 'fail', f'room header mismatch (guard: {g})'
         # open thread if not auto (click the room row)
         if C.js(f"(() => !!document.querySelector('{COMP}'))()") is not True:
             # find a clickable element containing the lead name and click it
