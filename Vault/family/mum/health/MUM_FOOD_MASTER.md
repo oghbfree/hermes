@@ -146,6 +146,7 @@
 | 3 Dec | — (no report — gap) | — (no report — gap) | — (no report — gap) |
 | 4 Dec | **Pawpaw + scrambled eggs** (10am, all) ✅ · ⚠️ **lemon water REFUSED — she declared she won't drink it anymore** | **Roasted plantain** (2pm, all) ⚠️ plantain = minimized · **Fufu with light soup** (4pm, all) | — (no solid dinner; aloe vera skin treatment, bed) |
 | 5 Dec | **Corn dough porridge + 2 boiled eggs** (10am, all) · hot tea 5:44am (poor sleep night) | — (not yet reported) | — (not yet reported) |
+| 6 Dec | **Baked beans + boiled eggs** (10am, all) ✅ · tea 10:15am | — (not yet reported) | — (not yet reported) |
 
 > **Backfill complete (12 Oct 26):** Meals to 12 Oct. 🥛 **MILK SPOILT — discarded (strained w/ new cheesecloth + heated, still off; heat ≠ safe with spoiled milk). Perishable protocol: check on arrival, refrigerate immediately, date, carer spot-checks before serving.** Cheesecloth delivered 11 Oct ✓ (rider). Gentle swaps: Don Simon → watermelon juice; kelewele occasional.
 

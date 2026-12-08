@@ -892,3 +892,84 @@ Mood: Fair
 Appetite: Fair
 Swelling: Same
 Skin: New marks
+
+## 2026-12-07 16:09 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 7 Dec evening run (6 Dec morning report: 🚨 perceptual episode midnight 5→6 Dec "worm/maggot on walking stick" — Dr Morris same-day escalation stands; BP 113/64 P72 T36.3; breakfast baked beans + boiled eggs all)]
+- 6/12/2026 MORNING REPORT [PROCESSED]
+@6:30am: She was still asleep when carer went to check up on her.
+@7am: She was still sleeping soundly in her bed.
+@8:12am: She was still asleep so carer went back.
+@9:04am: A quick check was done and she said she is feeling okay but she was seeing things at midnight. She said she saw a work or maggot on her walking stick and she took her walking stick outside. Carer took a look at the walking stick and reassured her there is nothing on it.
+@9:20am: She had a brief chat with her carer.
+@9:36am: She applied sivoderm powder on her itchy skin and carer observed her skin is no more resist and the sivoderm soothes her skin.
+@10am: Breakfast (Baked beans with boiled eggs) was brought to her and she ate all of it.
+@10:15am: She requested for tea which was done and brought to her.
+@10:40am: Vital signs was BP: 113/64, P: 72, T: 36.3
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: New marks
+
+## 2026-12-07 19:30 (from 233548236698)
+- 6/12/2026 AFTERNOON REPORT
+@11:30pm: Her son and grandsons came to visit.
+@12pm: She had interactions with her grandsons and son when they came to visit. 
+@1:45pm: She was watching tv with her grandsons and her son.
+@2:30pm: She was still interacting with them.
+@3:35pm: She was still having interactions with them.
+@4pm: Jollof with gizzards was served and she ate all of it.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Urine: Normal
+Skin: Okay
+Okay please
+
+## 2026-12-07 21:10 (from 233548236698)
+- 5/12/2026 AFTERNOON REPORT
+@12pm: She came to the living room and had a chat with her carer.
+@12:30pm: She was still chatting with her carer.
+@1:02pm: She went back to her room and sat on her bed.
+@1:43pm: She came to sit in her sofa in the living room and placed her feet on the circulation booster while chatting with her carer.
+@2:24pm: She went back to her room and sat by the window.
+@2:32pm: Roasted plantain was brought to her and she ate all of it.
+@3pm: She was looking through her phone.
+@4pm: Kokonte with light soup was brought to her and she ate all of it.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: New marks
+Please mum’s furosemide has finished long ago.
+
+## 2026-12-08 00:24 (from 233548236698)
+- 6/12/2026 EVENING REPORT
+@5pm: Her son and grandsons went and she sat in the living room, watching tv.
+@5:24pm: She requested for tea and bread which was brought to her and she ate all of it.
+@6:16pm: She went to her room and sat on her bed.
+@6:50pm: Carer went to her room and she had a brief chat with her.
+@7pm: She turned off her bedroom lights and laid in her bed.
+@7:32pm: Carer went to check up on her and she was laying in her bed. They had a brief chat.
+@7:46pm: They bid each other goodnight.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: New marks
+
+## 2026-12-08 01:14 (from 233548236698)
+- 5/12/2026 EVENING REPORT
+@4:45pm: She had a chat with her carer.
+@5pm: She was sitting on her bed, scrolling through her phone.
+@5:30pm: Lukewarm water + Epsom salt was poured into her pedicure bowl, plugged and tuned into the bubble effect. She puts her both legs into the bowl for 15mins, while chatting with her carer.
+@5:45pm: Her feet was dried with a towel, focusing more on drying in between her toes.
+@5:50pm: Cetraben moisturising cream was used to massage her swollen feet for about 3mins.
+@6:15pm: Carer asked her to do some exercises but she also refused.
+@7pm: She had a brief chat with her carer.
+@7:08pm: She bid her carer goodnight.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
