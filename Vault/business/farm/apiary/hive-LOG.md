@@ -41,6 +41,22 @@ linked_workflow: FARM_WORKFLOW.md
 
 ---
 
+## 🔴 PENDING INSPECTION — 08/12/26 (delegated)
+
+**H, 08/12/26:** Mustapha (new farm helper) to link up with **Kanzoni** and check the bees.
+
+- **Today is Tuesday** — Kanzoni's standing check-in day. The `farm-apiary-check` cron is **PAUSED**, so
+  this is the first look since **20/09/26 → ~11 weeks undocumented.**
+- **Must capture on return:** occupied vs empty per hive (F-01–F-11 + K-01–K-03), queen seen, brood,
+  stores level, any absconding over the dry season, and whether **sugar-water feeding** is needed.
+- **Also verify K-NEW1–3** — 3 colonised hives from Kwasi at **GHS 1,000 each**, purchase confirmed,
+  stand price TBC, **delivery never confirmed on record.**
+- **Cost:** Kanzoni charges **GHS 300–400/trip**. Confirm whether Mustapha travelling with him is one
+  charged trip or an additional cost, and agree it before it is invoiced.
+- Update this registry with the results; do not leave "Last Inspection" in September once the check is done.
+
+---
+
 ## Inspection Template (Per Hive)
 
 ```markdown

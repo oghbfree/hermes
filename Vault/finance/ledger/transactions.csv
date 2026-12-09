@@ -101,4 +101,5 @@ date,stream,account,type,category,description,amount,currency,cogs,source,source
 2026-12-01,2real,cash-dome,income,stock-sales,"**COGS £11 @15 = 165** (lens £4 + tape £7). **Margin 74%, profit 465.** Erbauer tape at 450 is the biggest single online",630.0,GHS,165.0,daily-sales-log.md,99
 2026-12-02,2real,cash-dome,expense,payroll,**Joycelyn** — December wages paid,2500.0,GHS,,daily-expenses-log.md,37
 2026-12-02,2real,cash-dome,income,stock-sales,"Walk-in: 1 spray paint 10gh. Online: 2x Erbauer 10m measuring tapes 450 each = 900, gave 50gh discount = 850, cost £8 ea",1710.0,GHS,471.0,daily-sales-log.md,105
-2026-12-01,uk-property,bank-uk,income,rent,Ethel — December rent (paid 1st),825,GBP,,uk_rent_roll.csv,2
+2026-12-06,2real,cash-dome,income,stock-sales,"**COGS £15 @15 = 225. Margin 75%, profit 675.** Single online ticket on a Sunday. Grooming/personal-care line.",900.0,GHS,225.0,daily-sales-log.md,133
+2026-12-07,2real,cash-dome,income,stock-sales,"**COGS £24 @15 = 360. Margin 82.4%, profit 1,690.** Monday (day off) — orders landed on their own, logged normally per s",2050.0,GHS,360.0,daily-sales-log.md,134

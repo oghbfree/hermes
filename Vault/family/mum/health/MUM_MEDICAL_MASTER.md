@@ -3346,3 +3346,106 @@ Date-range snapshot:
 - **Dinner:** 7 Dec dinner not yet reported (→ MUM_FOOD_MASTER once received; TWO-MEAL/DAY ~10am + ~4pm Dr Morris pattern; last logged 6 Dec breakfast: baked beans + boiled eggs, all).
 - **Check-in:** ⏰ **Posting evening prompt to topic 4 (delivered via this job's `deliver` target): dinner (what + how much) · evening Furosemide 20mg + BP before dosing (RIGHT arm) · pain/discomfort (⚠️ confirm 1 Dec back pain settled; any itch/skin-marks recurrence or spread?; leg/foot numbness after 22 Nov 3:38am?) · energy/mood · overall day summary · **any perceptual episode / "seeing things" recurrence today** · incidents since the afternoon. Plus: FLAG still-missing 5 Dec afternoon/evening + 25–29 Nov + 2–3 Dec reports (paste if they exist); confirm 23 Nov diarrhoea fully resolved (Imodium STILL not stocked — 12+ wks; with Furosemide + Na 161 🚩 any recurrence = dehydration risk); fluids through the day (Na 161 🚩; lemon water OFF — sobolo/watermelon juice/water); confirm masseuse sessions 24 + 27 Nov + reschedule 17 Nov no-show; kidney-capsule product name/photo for Dr Morris; sodium-recheck labs; **capture Senya→Winneba seaside memory w/ Uncle Gyachie in her own words (owner ask)**; Kenus-spa recurrence ask; respect autonomy refusals (calm, not episodes).**
 - **ONE-LEVER:** **🚨 CRITICAL STANDS — confirm Dr Morris has been informed of the 5 Dec + midnight 5→6 Dec perceptual-episode recurrences (same-day rule; now 2 episodes in ~24h — urgent review needed); get an evening RIGHT-arm BP + any recurrence since this morning; while the escalation call is live, confirm Imodium stocking (12+ wks out) and close the remaining 25–29 Nov + 2–3 Dec + 5 Dec afternoon/evening report gaps — with Furosemide + Na 161 🚩 any diarrhoea recurrence is a dehydration risk.**
+
+---
+
+## 📋 STEPHANIE INBOX CAPTURE — 5 Dec afternoon+evening + 6 Dec afternoon+evening reports (8 Dec 04:04 snapshot) 🔴 FUROSEMIDE OUT — CONFIRMED
+
+> Source: STEPHANIE_SILENT_INTAKE snapshot (4 neglected entries): 6/12 afternoon (7 Dec 19:30) · 5/12 afternoon (7 Dec 21:10) · 6/12 evening (8 Dec 00:24) · 5/12 evening (8 Dec 01:14). Ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER; inbox headers marked [PROCESSED]. **🔴 CRITICAL CONFIRMATION — Furosemide is OUT: Stephanie wrote in the 5 Dec afternoon report, *"Please mum's furosemide has finished long ago."* This confirms Furosemide has NOT been administered on 5–6 Dec (dose unavailable) — RESTOCK URGENT, escalate to H (matches the standing memory flag 🔴 FUROSEMIDE OUT).** 25–29 Nov + 2–3 Dec remain historically unlogged.
+
+### 2026-12-05 (Sat) — Afternoon report 🦵 circulation booster · 🔴 FUROSEMIDE OUT CONFIRMED
+- **Status:** Chat with carer 12pm + 12:30pm; to bed 1:02pm; **1:43pm sofa w/ feet on the CILCULATION BOOSTER while chatting with carer** (oedema self-care — good); window seat 2:24pm; phone 3pm.
+- **Vitals:** none captured.
+- **Medication:** 🔴🔴 **FUROSEMIDE OUT — "please mum's furosemide has finished long ago" (Stephanie). Confirms Furosemide NOT administered 5 Dec (dose unavailable). RESTOCK URGENT — flag to H.** 💊 AVS kidney capsule not reported.
+- **Meals:** **Roasted plantain 2:32pm (ate all)** ⚠️ plantain=minimized · **Kokonte with light soup ~4pm (ate all)** ⚠️ grain drift (→ MUM_FOOD_MASTER 5 Dec).
+- **Log:** Mood Fair · Appetite Fair · Swelling Same · **Skin: New marks**.
+
+### 2026-12-05 (Sat) — Evening report 🦶 Epsom foot soak + Cetraben foot massage
+- **Status:** Chat 4:45pm; bed scrolling phone 5:00pm; **5:30pm lukewarm water + Epsom salt pedicure-bowl foot soak (15 min, bubble, both legs) while chatting with carer**; feet dried between toes 5:45pm; **5:50pm Cetraben moisturising cream massage on swollen feet ~3 min**; 6:15pm declined exercise; chat 7pm; goodnight 7:08pm (early).
+- **Vitals:** none captured.
+- **Log:** Mood Fair · Appetite Fair · Swelling Same · Skin Okay.
+- **Uplift:** 🦶 Epsom foot soak + Cetraben massage + long carer chats (self-care/social).
+
+### 2026-12-06 (Sun) — Afternoon report 🧡 family visit (son + grandsons)
+- **Status:** 🧡 **Son + grandsons visited from ~11:30am; interactions + TV together 12pm–3:35pm.** **4pm: Jollof with gizzards served — ate all of it.** (Family moments = social/emotional uplift.)
+- **Vitals:** none captured.
+- **Medication:** Furosemide — not reported (OUT per 5 Dec confirmation — dose unavailable 6 Dec). AVS kidney capsule not reported.
+- **Log:** Mood Fair · Appetite Fair · Swelling Same · Urine Normal · Skin Okay.
+
+### 2026-12-06 (Sun) — Evening report 🍞 tea + bread · early night
+- **Status:** Son + grandsons left 5pm; sat watching TV in living room; **5:24pm requested tea and bread — brought, ate all**; to bed 6:16pm (room, sat on bed); carer chat 6:50pm; lights off, laid in bed 7pm; carer check + brief chat 7:32pm; goodnight 7:46pm (early night).
+- **Vitals:** none captured.
+- **Log:** Mood Fair · Appetite Fair · Swelling Same · **Skin: New marks**.
+- **Meal:** Tea + bread 5:24pm (ate all) ⚠️ bread = wheat drift (occasional) (→ MUM_FOOD_MASTER 6 Dec).
+
+### Cross-day notes (5–6 Dec)
+- 🔴🔴 **CRITICAL — FUROSEMIDE OUT, Stephanie-confirmed.** Furosemide has NOT been given for 5–6 Dec at least (dose unavailable). Oedema log key stays "Same" (not worsening), but **sustained absence of the diuretic risks fluid accumulation and BP control without the <100/>140 dose protection. RESTOCK URGENT — H to refill TODAY.** Matches the standing memory flag (🔴 FUROSEMIDE OUT long ago → restock).
+- ✅ 5 Dec + 6 Dec full-day now captured — chain extends to 6 Dec evening. Still historically unlogged: **25–29 Nov + 2–3 Dec**.
+- ✅ No falls; no NEW perceptual-episode *recording* in these 4 reports (the 5 Dec 3:12am + midnight 5→6 Dec recurrences remain the standing Dr Morris same-day escalation).
+- ✅ Pruritus improving (earlier 5/6 Dec reports); circulation booster + foot soak self-care strong.
+- ⚠️ Imodium STILL not stocked (8 Sep — 12+ wks); sodium-recheck labs unconfirmed; Na 161 🚩 fluids priority (lemon OFF — sobolo/watermelon/water).
+
+---
+
+## 2026-12-08 (Tuesday) — Morning ⏰ MORNING CHECK-IN
+
+- **Status:** 🟢 **New data recovered — 5 Dec + 6 Dec full-day now captured** (4 Stephanie entries ingested this run). **🔴 CRITICAL: FUROSEMIDE OUT — Stephanie-confirmed ("finished long ago"); sustained absence risks fluid accumulation + BP without dose protection — RESTOCK URGENT, H to refill TODAY.** ✅ Last vitals healthy: 6 Dec am BP 113/64 · P 72 · T 36.3 (no reading since). 🟡 Recent days stable: appetite good (jollof+gizzards 6 Dec all, kokonte 5 Dec all), 🧡 family visit 6 Dec, 🦶 Epsom soak + Cetraben massage + 🦵 circulation booster 5 Dec, pruritus improving. 🚨 **STANDING CRITICAL: perceptual-episode cluster 5 Dec 3:12am + midnight 5→6 Dec ("seeing things"/worm-maggot) — Dr Morris same-day rule ACTIVE; H to confirm doctor informed + urgent review.** ⚠️ Imodium STILL not stocked (12+ wks); sodium-recheck labs unconfirmed; Na 161 🚩 fluids. 25–29 Nov + 2–3 Dec historically unlogged.
+- **Uplift:** TUE timetable = 💆 **masseuse day (TUE+FRI) — confirm today's session** · 🦶 foot-spa warmth · TV/kitchen chats. 🧡 **Owner ask (5 Dec): capture Mum's Senya→Winneba seaside memory w/ Uncle Gyachie (reminiscence uplift).** 🎀 **Kenus-spa (21 Oct) recurrence ask STILL OPEN** (never assume). 💆 Masseuse cadence (24 + 27 Nov) UNKNOWN — reschedule 17 Nov no-show.
+- **Vitals:** not captured this morning — **last: 6 Dec am BP 113/64 · P 72 · T 36.3 ✅ in-range** (Furosemide stop-rule NOT triggered; ask RIGHT-arm before dosing).
+- **Medication:** 🔴 **Furosemide 20mg — OUT (Stephanie-confirmed 5 Dec). Dose NOT given 5–6 Dec (unavailable). RESTOCK URGENT — H refill TODAY.** When refilled: **STOP/HOLD if BP <100 or >140 (RIGHT arm, standardise).** 💊 AVS kidney capsule — not reported 5–6 Dec.
+- **Check-in:** ⏰ **Morning prompt (topic 4 deliver): breakfast (what + how much) · 🔴 CONFIRM FUROSEMIDE STOCK — has a refill arrived / any last dose available? (restock urgent) · BP before dosing (RIGHT arm) · pain/discomfort (1 Dec back pain settled? leg numbness after 22 Nov 3:38am? itch/skin-marks spread?) · energy/mood · any perceptual episode / "seeing things" overnight? · mobility. Plus: FLAG missing 25–29 Nov + 2–3 Dec reports (paste if they exist); confirm 23 Nov diarrhoea fully resolved (Imodium STILL not stocked — 12+ wks; with Na 161 🚩 any recurrence = dehydration risk); fluids through the day (lemon OFF — sobolo/watermelon/water); 💆 masseuse session today + reschedule 17 Nov no-show; kidney-capsule name/photo for Dr Morris; sodium-recheck labs; capture Senya→Winneba seaside memory (owner ask); Kenus-spa recurrence ask; respect autonomy refusals (calm, not episodes).**
+- **ONE-LEVER:** **🔴🔴 FUROSEMIDE OUT — H refill TODAY (Stephanie-confirmed, dose missed 5–6 Dec; oedema + BP risk without it) + confirm Dr Morris informed of the 5 Dec + midnight 5→6 Dec perceptual-episode recurrences (same-day rule; 2 episodes in ~24h — urgent review). While on the call: confirm Imodium stocking (12+ wks) and close the 25–29 Nov + 2–3 Dec report gaps.**
+
+---
+
+## 📋 STEPHANIE INBOX CAPTURE — 3 Dec morning report (8 Dec 09:21 snapshot) 💆 massage + skin healing ✅
+
+> Source: STEPHANIE_SILENT_INTAKE snapshot (1 entry: 3 Dec morning report — received 8 Dec 09:21). Ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER; inbox header marked [PROCESSED]. **3 Dec morning gap CLOSED ✅** (only 25–29 Nov + 2 Dec remain historically unlogged).
+
+### 2026-12-03 (Wednesday) — Morning report 💆 masseuse session · skin healing
+- **Status:** Feeling okay at 7am check; chat with carer 7:30am — **"her skin is better today and is healing well"** (pruritus/new marks improving ✅). Declined exercise 7:42am. 8am sitting on bed, phone. **💆 Masseuse arrived 8:20am and gave a ~1-hour massage session (fell in with the massage-therapy programme); masseuse done 9:36am, carer went to run errands.** Breakfast 10:24am: **Oat with milk + 2 boiled eggs — left little of the oat** (small appetite).
+- **Vitals:** **BP 132/67 · Pulse 80 · Temp 36.5** (11:03am) ✅ in-range. Furosemide stop-rule (<100/>140) NOT triggered (systolic 132).
+- **Medication:** Furosemide 20mg — not explicitly reported for 3 Dec; dose permitted at 132/67 in-range. (⚠️ Note: Furosemide later confirmed OUT "finished long ago" on 5 Dec — so 3 Dec dose status is uncertain; treat as likely unavailable given the 5 Dec confirmation. See standing restock flag.) AVS kidney capsule — not reported.
+- **Breakfast (~10:24am):** **Oat with milk + 2 boiled eggs — left little of the oat** (→ MUM_FOOD_MASTER 3 Dec). ⚠️ Oat with milk = grain+dairy drift vs vegan/fresh-fish protocol (occasional).
+- **Log:** Mood Fair · Appetite Fair · Swelling Same · **Skin: Okay** (this morning "better today and is healing well" — first "Okay" skin read since the 4 Dec "New marks" started; though marks were already improving).
+- **Uplift:** 💆 **Masseuse session ~8:20–9:36am (~1h)** — massage-therapy programme active; carer grabbed errands after.
+
+### Cross-day notes (3 Dec morning)
+- ✅ **3 Dec morning gap CLOSED.** Chain now: 1 Dec, 3 Dec AM, 4 Dec, 5 Dec, 6 Dec captured. Still historically unlogged: **25–29 Nov + 2 Dec** (confirm with Stephanie).
+- 🟡 **3 Dec Furosemide status uncertain** — the 5 Dec report established it was "finished long ago," so the 3 Dec dose was very likely NOT given. Sustained absence of the diuretic continues (oedema log key stays "Same", not worsening; BP 132/67 still in-range on 3 Dec). **RESTOCK REMAINS URGENT.**
+- ✅ Skin trend positive: 4 Dec "New marks" → improving 5–6 Dec (sivoderm soothing) → **3 Dec morning report says "better, healing well"** (retro-dated but consistent message).
+- ⚠️ Imodium STILL not stocked (8 Sep — 12+ wks); sodium-recheck labs unconfirmed; Na 161 🚩 fluids priority.
+
+---
+
+## 2026-12-08 (Tuesday) — Afternoon ⏰ AFTERNOON CHECK-IN
+
+- **Status:** 🟢 **New data recovered this run — 3 Dec morning report ingested (masseuse session, skin healing, BP 132/67 ✅).** 🚨 **CRITICAL STANDS: FUROSEMIDE OUT (Stephanie-confirmed 5 Dec, "finished long ago") — missing doses since ~3–5 Dec, RESTOCK URGENT; perceptual-episode cluster 5 Dec 3:12am + midnight 5→6 Dec ("seeing things"/worm-maggot) — Dr Morris same-day rule ACTIVE, H to confirm informed + urgent review.** 🟡 Recent days stable: appetite good, 🧡 family visit 6 Dec, 🦶 foot soak + 🦵 circulation booster 5 Dec, pruritus improving (3 Dec "healing well" + sivoderm continuing). ✅ **Last vitals: 6 Dec am BP 113/64 · P 72 · T 36.3; 3 Dec am BP 132/67 · P 80 · T 36.5 — both in-range.** ⚠️ Imodium STILL not stocked (12+ wks); sodium-recheck labs unconfirmed; Na 161 🚩 fluids. 25–29 Nov + 2 Dec historically unlogged.
+- **Uplift:** TUE timetable = 💆 **masseuse day (TUE+FRI) — confirm today's/3 Dec session; 3 Dec session CONFIRMED (~1h)** · 🦶 foot-spa · TV/kitchen chats. 🧡 **Owner ask (5 Dec): capture Mum's Senya→Winneba seaside memory w/ Uncle Gyachie (reminiscence uplift).** 🎀 **Kenus-spa (21 Oct) recurrence ask STILL OPEN** (never assume). 💆 Masseuse cadence (24 + 27 Nov) UNKNOWN — reschedule 17 Nov no-show.
+- **Vitals:** not captured this afternoon — **last: 6 Dec am BP 113/64 · P 72 · T 36.3 ✅ in-range; 3 Dec am 132/67 · P 80 · T 36.5 ✅** (ask RIGHT-arm before Furosemide dosing).
+- **Medication:** 🔴 **Furosemide 20mg — OUT (Stephanie-confirmed 5 Dec). Missing since ~3–5 Dec. RESTOCK URGENT — H refill TODAY.** When refilled: **STOP/HOLD if BP <100 or >140 (RIGHT arm, standardise).** 💊 AVS kidney capsule — not reported recently.
+- **Lunch:** 8 Dec lunch not yet reported (→ MUM_FOOD_MASTER once received; TWO-MEAL/DAY ~10am + ~4pm Dr Morris pattern; last fully logged lunch 6 Dec: jollof+gizzards 🧡).
+- **Check-in:** ⏰ **Posting afternoon prompt to topic 4 (delivered via this job's `deliver` target): lunch (what + how much) · 🔴 CONFIRM FUROSEMIDE STOCK — has a refill arrived / any last dose available? (restock urgent) · BP before dosing (RIGHT arm) · pain/discomfort (1 Dec back pain settled? leg numbness after 22 Nov 3:38am? itch/skin-marks spread?) · energy/mood · **any perceptual episode / "seeing things" overnight or today?** · incidents since morning. Plus: FLAG missing 25–29 Nov + 2 Dec reports (paste if they exist); confirm 23 Nov diarrhoea fully resolved (Imodium STILL not stocked — 12+ wks; with Na 161 🚩 any recurrence = dehydration risk); fluids through the day (lemon OFF — sobolo/watermelon/water); 💆 masseuse session today + reschedule 17 Nov no-show; kidney-capsule name/photo for Dr Morris; sodium-recheck labs; capture Senya→Winneba seaside memory (owner ask); Kenus-spa recurrence ask; respect autonomy refusals (calm, not episodes).**
+- **ONE-LEVER:** **🔴🔴 FUROSEMIDE OUT — H refill TODAY (Stephanie-confirmed; dose missed since ~3–5 Dec; oedema + BP risk without it) + finish confirming Dr Morris was informed of the two perceptual-episode recurrences (same-day rule, urgent review). While on the call: confirm Imodium stocking (12+ wks) and close the 25–29 Nov + 2 Dec report gaps.**
+
+---
+
+## 📋 STEPHANIE INBOX CAPTURE — 7 Dec afternoon report (8 Dec 19:00 snapshot) ✅ grilled-fish meal · skin Okay
+
+> Source: STEPHANIE_SILENT_INTAKE snapshot (1 entry: 7 Dec afternoon report — received 8 Dec 17:00). Ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER; inbox header marked [PROCESSED]. **7 Dec afternoon gap CLOSED ✅** (only 25–29 Nov + 2 Dec remain historically unlogged).
+
+### 2026-12-07 (Monday) — Afternoon report 🟢 calm · grilled-fish meal
+- **Status:** Laying in bed chatting with carer ~11:46am; came to living room 12:18pm, briefly turned on TV and watched with carer; back to room 12:40pm (sat on bed); **slept soundly 1:04–2:25pm** (snoring at 1:50pm; still asleep at carer's 2:25pm check); awake 3pm, came to living room for a brief chat with carer. No falls, no pain complaints, no perceptual-episode reports.
+- **Vitals:** none captured.
+- **Medication:** Furosemide 20mg — not reported (OUT per 5 Dec confirmation — dose unavailable). 💊 AVS kidney capsule — not reported.
+- **Meal (4pm, meal 2/2):** **Boiled yam with kontomire stew and GRILLED fish — ate all** ✅ (grilled, not fried — fresh-fish swap on plan; appetite good) (→ MUM_FOOD_MASTER 7 Dec).
+- **Log:** Mood Fair · Appetite Fair · Swelling Same · **Skin: Okay** (first clean "Okay" read since the 4 Dec "New marks" episode; pruritus continues to resolve).
+- **Uplift:** TV + carer chats + sound afternoon rest. 🎀 Kenus-spa (21 Oct) recurrence ask STILL OPEN.
+
+### Cross-day notes (7 Dec afternoon)
+- ✅ **7 Dec afternoon gap CLOSED** — chain now: 1 Dec, 3–7 Dec captured. Still historically unlogged: **25–29 Nov + 2 Dec** (confirm with Stephanie).
+- ✅ Grilled-fish meal = on-plan swap (not fried), ate all — appetite holding.
+- ✅ Skin: Okay — pruritus/new-marks episode (4 Dec) continuing to resolve; sivoderm + aloe vera working.
+- 🟡 No vitals captured in this report — latest readings: 6 Dec am BP 113/64 · P 72 · T 36.3 ✅; 3 Dec am 132/67 · P 80 · T 36.5 ✅.
+- 🔴 Furosemide remains OUT — RESTOCK still URGENT (dose missed since ~3–5 Dec).
+- ⚠️ Imodium STILL not stocked (8 Sep — 12+ wks); sodium-recheck labs unconfirmed; Na 161 🚩 fluids priority (lemon OFF — sobolo/watermelon/water).

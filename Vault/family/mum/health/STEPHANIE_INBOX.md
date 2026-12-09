@@ -910,8 +910,8 @@ Appetite: Fair
 Swelling: Same
 Skin: New marks
 
-## 2026-12-07 19:30 (from 233548236698)
-- 6/12/2026 AFTERNOON REPORT
+## 2026-12-07 19:30 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 8 Dec morning (6 Dec afternoon report: family visit son+grandsons; Jollof w/ gizzards 4pm all)]
+- 6/12/2026 AFTERNOON REPORT [PROCESSED]
 @11:30pm: Her son and grandsons came to visit.
 @12pm: She had interactions with her grandsons and son when they came to visit. 
 @1:45pm: She was watching tv with her grandsons and her son.
@@ -926,8 +926,8 @@ Urine: Normal
 Skin: Okay
 Okay please
 
-## 2026-12-07 21:10 (from 233548236698)
-- 5/12/2026 AFTERNOON REPORT
+## 2026-12-07 21:10 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 8 Dec morning (5 Dec afternoon report: 🔴 FUROSEMIDE OUT CONFIRMED "finished long ago"; circulation booster; roasted plantain + kokonte/light soup all)]
+- 5/12/2026 AFTERNOON REPORT [PROCESSED]
 @12pm: She came to the living room and had a chat with her carer.
 @12:30pm: She was still chatting with her carer.
 @1:02pm: She went back to her room and sat on her bed.
@@ -943,8 +943,8 @@ Swelling: Same
 Skin: New marks
 Please mum’s furosemide has finished long ago.
 
-## 2026-12-08 00:24 (from 233548236698)
-- 6/12/2026 EVENING REPORT
+## 2026-12-08 00:24 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 8 Dec morning (6 Dec evening report: tea + bread 5:24pm all; early night)]
+- 6/12/2026 EVENING REPORT [PROCESSED]
 @5pm: Her son and grandsons went and she sat in the living room, watching tv.
 @5:24pm: She requested for tea and bread which was brought to her and she ate all of it.
 @6:16pm: She went to her room and sat on her bed.
@@ -958,8 +958,8 @@ Appetite: Fair
 Swelling: Same
 Skin: New marks
 
-## 2026-12-08 01:14 (from 233548236698)
-- 5/12/2026 EVENING REPORT
+## 2026-12-08 01:14 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER 8 Dec morning (5 Dec evening report: Epsom foot soak + Cetraben foot massage; declined exercise)]
+- 5/12/2026 EVENING REPORT [PROCESSED]
 @4:45pm: She had a chat with her carer.
 @5pm: She was sitting on her bed, scrolling through her phone.
 @5:30pm: Lukewarm water + Epsom salt was poured into her pedicure bowl, plugged and tuned into the bubble effect. She puts her both legs into the bowl for 15mins, while chatting with her carer.
@@ -968,6 +968,52 @@ Skin: New marks
 @6:15pm: Carer asked her to do some exercises but she also refused.
 @7pm: She had a brief chat with her carer.
 @7:08pm: She bid her carer goodnight.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
+
+## 2026-12-08 09:21 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 8 Dec (3 Dec morning report: BP 132/67 P80 T36.5; 💆 masseuse session healed skin; breakfast oat+milk+2 eggs left little)]
+- 3/12/2026 MORNING REPORT [PROCESSED]
+@7am: A quick check was done and she said she is feeling okay.
+@7:30am: She had a chat with her carer. Her skin is better today and is healing well.
+@7:42am: Carer asked to do exercises with her but she said no.
+@8am: She was sitting on her bed, looking through her phone.
+@8:20am: Her masseuse came and had a massage session with her for about an hour.
+@9:36am: Her masseuse was done and her carer went to run errands.
+@10:24am: Breakfast (Oat with milk and 2 boiled eggs) was brought to her and she left little of the oat.
+@11:03am: Vital signs was BP: 132/67, P: 80, T: 36.5
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
+
+## 2026-12-08 17:00 (from 233548236698) [PROCESSED]
+- 7/12/2026 AFTERNOON REPORT [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 8 Dec evening run (7 Dec afternoon: boiled yam + kontomire stew + grilled fish all; Skin Okay; no vitals; no falls/episodes)]
+@11:46pm: She was laying in her bed while having a chat with her carer.
+@12:18pm: She came to the living room and briefly turned in the tv and watched with her carer.
+@12:40pm:She went back to her room and sat on her bed:
+@1:04pm: She was sleeping soundly in her bed.
+@1:50pm: She was still sleeping in her bed, while snoring.
+@2:25pm: Carer went to check up and she was still asleep.
+@3pm: She was awake and she came to the living room and had a brief chat with her carer.
+@4pm: Boiled yam with kotomire stew and grilled fish was brought to her and she ate all of it.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
+
+## 2026-12-08 19:55 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 9 Dec evening run (7 Dec evening report: tea + watermelon juice; sivoderm on legs; Skin Okay; early calm night)]
+@4:40pm: She requested for tea which was done and brought to her.
+@5:13pm: She had a chat with her carer for about 10mins and went back to her room.
+@6:30pm: Carer went to her room and she had a brief chat with her.
+@6:42pm: She applied sivoderm powder on her legs and itchy sites of her skin.
+@6:49pm: She turned off her bedroom lights and laid in her bed.
+@7pm: Watermelon juice was brought to her.
+@7:42pm: They bid each other goodnight.
 LOG KEYS
 Mood: Fair
 Appetite: Fair

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07 06:45",
-  "day": "Monday 07 Dec 2026",
+  "generated": "2026-12-09 19:56",
+  "day": "Wednesday 09 Dec 2026",
   "kanban": {
     "total": 272,
     "unique": 125,
@@ -927,8 +927,8 @@
   ],
   "routine_count": 76,
   "jiji": {
-    "total": 1416,
-    "active": 1413,
+    "total": 1428,
+    "active": 1425,
     "top_categories": [
       [
         "Hand Tools",
@@ -944,11 +944,11 @@
       ],
       [
         "Vehicle Parts & Accessories",
-        56
+        58
       ],
       [
         "Lighting",
-        54
+        55
       ],
       [
         "Home Accessories",
@@ -956,7 +956,7 @@
       ],
       [
         "Toys & Games",
-        48
+        52
       ],
       [
         "Sports Equipment",
@@ -1010,8 +1010,8 @@
     "total_impressions": 1416
   },
   "credits": {
-    "rem": 0.42,
-    "total": 490
+    "rem": 9.51,
+    "total": 500
   },
   "sales": {
     "last": {
@@ -1043,7 +1043,7 @@
     "note": " (stale >26h)"
   },
   "fb": {
-    "published": 22,
+    "published": 38,
     "recent": [
       "attempt 0 -> PUBLISHED",
       "LOGGED 12814086",

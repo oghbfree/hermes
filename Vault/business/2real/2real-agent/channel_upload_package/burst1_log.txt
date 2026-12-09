@@ -1,0 +1,20 @@
+posting 16850245 | Erbauer 32-Piece Master Screwdriver Bit Set With Magnetic Bit Holder | 370 | cat: Tools | cond: New | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16850245_v16850245.jpg
+desc: 'Comprehensive Erbauer 32-piece master driver bit set contained in a durable rubberized protective... Brand new, never op' ...
+attempt 0 -> PUBLISHED
+LOGGED 16850245
+GROUP-SHARE 16850245 -> LOOKUP failed for 'Erbauer 32-Piece Master Screwdriver Bit Set With Magnetic Bit Holder' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 16749453 | Darlac Pocket Chain Saw Set for Low or High Pruning — UK Imported, Quality Checked | 370 | cat: Tools | cond: New | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16749453_v16749453.jpg
+desc: 'Versatile Cutting: Cuts almost any type of wood or timber quickly and efficiently. Dual Operation:... Fresh stock, brand' ...
+attempt 0 -> PUBLISHED
+LOGGED 16749453
+GROUP-SHARE 16749453 -> LOOKUP failed for 'Darlac Pocket Chain Saw Set for Low or High Pruning — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 16699904 | BodyZone Facial Sauna (Home Facial Steamer) — UK Imported, Quality Checked | 370 | cat: Tools | cond: New | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16699904_v16699904.jpg
+desc: 'BodyZone Facial Sauna (Home Facial Steamer) Fresh stock, brand new.\n\nPayment by MoMo or cash on pickup (no credit).\nOyar' ...
+attempt 0 -> PUBLISHED
+LOGGED 16699904
+GROUP-SHARE 16699904 -> LOOKUP failed for 'BodyZone Facial Sauna (Home Facial Steamer) — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+
+BATCH SUMMARY:
+  16850245: published
+  16749453: published
+  16699904: published

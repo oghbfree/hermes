@@ -1,0 +1,9 @@
+posting 16525687 | Halfords Advanced
+7 Piece Stubby Spanner Set — UK Imported, Quality Checked | 350 | cat: Tools | cond: New | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16525687_v16525687.jpg
+desc: 'Includes 7 stubby spanners in sizes: 10, 11, 12, 13, 14, 17, and 19 mm Brand new, unused stock.\n\nStrictly MoMo or cash.\n' ...
+attempt 0 -> PUBLISHED
+LOGGED 16525687
+GROUP-SHARE 16525687 -> LOOKUP failed for 'Halfords Advanced\n7 Piece Stubby Spanner Set — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+
+BATCH SUMMARY:
+  16525687: published

@@ -575,6 +575,7 @@ platforms:
 plugins:
   disabled: []
   enabled:
+    - hermes-mobile-app-connector
     - platforms/telegram
     - whatsapp-customer-gate
   auto_apply: true
@@ -884,3 +885,5 @@ bot_peers:
   home:
     url: http://127.0.0.1:8642
     note: local default gateway (multiplexes content-buddy + taiwah) [re-registered 06/11/26]
+_default_plugins_installed:
+  - hermes-mobile-app-connector

@@ -82,10 +82,11 @@ This is THE SAME WEEK as the "big belly kobena" teasing incident (15/11/26 surfa
 
 ## Week of 23–27 NOVEMBER 2026 (file: `2026-11-23_to_11-27_KOBENA_DAILY_LOG.jpg`)
 
-**Performance: ⚠️ NEEDS SUPPORT** (2nd consecutive week)
+**Performance: 🟡 FAIR** — ⚠️ **CORRECTED 08/12/26** (form ticks Fair, not Needs Support as recorded 29/11/26)
+- **This is a RECOVERY**, not a second regression: 16-20 Nov = Needs Support → 23-27 Nov = Fair
 - Next target: What/Where questions with reduced prompt; functional words "stop"/"help"
 - Comment: good progress answering with pictures, describing objects, requesting with minimal prompt
-- Facilitator: Augy · **Parent sig: not signed → H to sign**
+- Facilitator: **Joycelyn Abekah Asomaniwaa** · **Parent sig: not signed → H to sign**
 - Full detail: `family/kids/SPEECH_UPDATE_20261123-27.md` · Facilitator's home recommendations: `care/FACILITATOR_HOME_RECOMMENDATIONS_2026-11-27.jpg`
 
 ## ⚠️ MISSING WEEK: 09–13 November 2026

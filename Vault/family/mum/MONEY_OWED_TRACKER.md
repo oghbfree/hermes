@@ -42,6 +42,7 @@ rent, and can he give a date.
 ## Run log
 
 - **02/12/26** — Emmanuel: weekly follow-up sent (msg `3EB074E22508630576E96F`). No reply yet.
+- **08/12/26** — Philip: weekly follow-up sent (msg `3EB0BA21B93CC8B433E8FF`). General ask (balance amount not recorded). No reply yet.
 
 ## Rules baked into both jobs
 

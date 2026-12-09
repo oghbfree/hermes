@@ -102,8 +102,10 @@ Append one line per day. The 4:30 AM briefing reads this file.
 || 28/11/26 Sat |  | 280 | 90 | 68% | **Walk-in**: 2× 2-plug extensions @100 = 200 (cost £4 total). **Walk-in**: 12V adapter (80, cost £2). | **COGS £6 @15 = 90** (extensions £4 + adapter £2). **Margin 68%, profit 190.** Small-ticket walk-in day — extensions + adapters = steady accessory line. No Jiji orders |
 || 30/11/26 Mon |  | 600 | 150 | 75% | **Online Jiji**: Amazon Echo 2nd Gen Home Music Smart Assistant Wireless Speaker (600, cost £10). | **COGS £10 @15 = 150. Margin 75%, profit 450.** ⚠️ **Monday sale (day off)** — Jiji order landed on its own, logged normally per standing rule. Smart-speaker/tech line continues (Xbox One S 19/11). (*Reconciled 30 Nov EOD from H's chat log — originally written to .gbrain copy.*) |
 
-| 02/12/26 |  | 1,710 | 471 | 72.5% | 2x Erbauer 10m tape (900 less 50 discount = 850), Yale Essentials door lock 550, pull-up banner 300, spray paint 10 | Walk-in: 1 spray paint 10gh. Online: 2x Erbauer 10m measuring tapes 450 each = 900, gave 50gh discount = 850, cost £8 each (£16 @15 = 240gh). Yale Essentials door lock 550gh, cost £10 (150gh). Pull-up banner 300gh, cost £5 (75gh). Spray cost 40p (6gh, prior logged unit cost). COGS 471. Gross profit 1,239, margin 72.5%. |
-
+| 02/12/26 |  | 1,710 | 471 | 72.5% | 2x Erbauer 10m tape (900 less 50 discount = 850), Yale Essentials door lock 550, pull-up banner 300, spray paint 10 | Walk-in: 1 spray paint 10gh. Online: 2x Erbauer 10m measuring tapes 450 each = 900, gave 50gh discount = 850, cost £8 each (£16 @15 = 240gh). Yale Essentials door lock 550gh, cost £10 (150gh). Pull-up banner 300gh, cost £5 (75gh). Spray cost 40p (6gh, prior logged unit cost). COGS 471. Gross profit 1,239, margin 72.5%. |
+
+
+
 ## ⚠️ STANDING RULE — DAYS OFF (H, 16/11/26)
 
 **Sundays and Mondays are H's days off. NO SALES ARE EXPECTED on those days.
@@ -127,3 +129,6 @@ The briefing will auto-calculate:
 - Variance (actual - target)
 - % variance
 - Pace note for tomorrow
+
+| 06/12/26 Sun |  | 900 | 225 | 75.0% | **Online**: Philips OneBlade 900 (900, cost £15). | **COGS £15 @15 = 225. Margin 75%, profit 675.** Single online ticket on a Sunday. Grooming/personal-care line. |
+| 07/12/26 Mon |  | 2,050 | 360 | 82.4% | **Online**: Cow hide rug (1,800, cost £20); Gorilla Max Strength 20kg double-sided mounting tape (250, cost £4). | **COGS £24 @15 = 360. Margin 82.4%, profit 1,690.** Monday (day off) — orders landed on their own, logged normally per standing rule. Rug is the highest single ticket since the Ske man bulk (27/11) and near-pure margin at £20 cost. Gorilla again: proven repeat seller at 250/£4. |

@@ -1,0 +1,20 @@
+posting 16769507 | WD-40 Specialist Aerosol Spray — UK Imported, Quality Checked | 350 | cat: Tools | cond: New | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16769507_v16769507.jpg
+desc: 'SOLD SEPARATELY WD-40 Specialist Aerosol Spray Trio (Silicone 250ml, Motorbike Wax & Polish 400ml,... New and unused - q' ...
+attempt 0 -> PUBLISHED
+LOGGED 16769507
+GROUP-SHARE 16769507 -> LOOKUP failed for 'WD-40 Specialist Aerosol Spray — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 16613056 | Apple Air Tag — UK Imported, Quality Checked | 350 | cat: Tools | cond: Used | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16613056_v16613056.jpg
+desc: 'Slightly used from the UK Good used condition - quality checked.\n\nPayment by MoMo or cash on pickup (no credit).\nOyarifa' ...
+attempt 0 -> PUBLISHED
+LOGGED 16613056
+GROUP-SHARE 16613056 -> LOOKUP failed for 'Apple Air Tag — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 16659004 | Lowenergie Outdoor Dusk to Dawn Auto-Light Switch Photocell Sensor | 350 | cat: Tools | cond: New | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16659004_v16659004.jpg
+desc: 'It mounts externally to automatically switch security or perimeter lights on when it gets dark and... New and unused - q' ...
+attempt 0 -> PUBLISHED
+LOGGED 16659004
+GROUP-SHARE 16659004 -> LOOKUP failed for 'Lowenergie Outdoor Dusk to Dawn Auto-Light Switch Photocell Sensor' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+
+BATCH SUMMARY:
+  16769507: published
+  16613056: published
+  16659004: published

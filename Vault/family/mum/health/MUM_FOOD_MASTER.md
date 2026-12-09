@@ -143,10 +143,11 @@
 | 30 Nov | **Granola with milk** (~8am, son-served, all) | **Pasta with chicken** (1:20pm, all) | **Boiled rice + boiled beans + tatale** (4pm — ate tatale + beans all, skipped rice "didn't want to chew much") · tea 4:40pm |
 | 1 Dec | **Corn dough porridge + 2 boiled eggs** (10am, all) · lemon water (all 6:46am ✅) | — (none reported) | **Fufu + chicken soup** (3:52pm, all) ⚠️ chicken = meat drift vs vegan+fresh-fish protocol |
 | 2 Dec | — (no report — gap) | — (no report — gap) | — (no report — gap) |
-| 3 Dec | — (no report — gap) | — (no report — gap) | — (no report — gap) |
+| 3 Dec | **Oat with milk + 2 boiled eggs** (10:24am — left little of the oat; massaged ~1h before) · BP 132/67 P80 T36.5 @11:03 | — (no report — gap) | — (no report — gap) |
 | 4 Dec | **Pawpaw + scrambled eggs** (10am, all) ✅ · ⚠️ **lemon water REFUSED — she declared she won't drink it anymore** | **Roasted plantain** (2pm, all) ⚠️ plantain = minimized · **Fufu with light soup** (4pm, all) | — (no solid dinner; aloe vera skin treatment, bed) |
-| 5 Dec | **Corn dough porridge + 2 boiled eggs** (10am, all) · hot tea 5:44am (poor sleep night) | — (not yet reported) | — (not yet reported) |
-| 6 Dec | **Baked beans + boiled eggs** (10am, all) ✅ · tea 10:15am | — (not yet reported) | — (not yet reported) |
+| 5 Dec | **Corn dough porridge + 2 boiled eggs** (10am, all) · hot tea 5:44am (poor sleep night) | **Roasted plantain** (2:32pm, all) ⚠️ plantain=minimized | **Kokonte with light soup** (~4pm, all) ⚠️ grain drift |
+| 6 Dec | **Baked beans + boiled eggs** (10am, all) ✅ · tea 10:15am | — (none reported) | **Jollof with gizzards** (~4pm, all) ⚠️ not on plan (family visit day 🧡) · tea + bread (5:24pm evening, all) ⚠️ wheat drift |
+| 7 Dec | — (no morning report) | — (none reported) | **Boiled yam + kontomire stew + GRILLED fish** (4pm, all) ✅ grilled swap, on-plan |
 
 > **Backfill complete (12 Oct 26):** Meals to 12 Oct. 🥛 **MILK SPOILT — discarded (strained w/ new cheesecloth + heated, still off; heat ≠ safe with spoiled milk). Perishable protocol: check on arrival, refrigerate immediately, date, carer spot-checks before serving.** Cheesecloth delivered 11 Oct ✓ (rider). Gentle swaps: Don Simon → watermelon juice; kelewele occasional.
 
