@@ -147,7 +147,7 @@
 | 4 Dec | **Pawpaw + scrambled eggs** (10am, all) ✅ · ⚠️ **lemon water REFUSED — she declared she won't drink it anymore** | **Roasted plantain** (2pm, all) ⚠️ plantain = minimized · **Fufu with light soup** (4pm, all) | — (no solid dinner; aloe vera skin treatment, bed) |
 | 5 Dec | **Corn dough porridge + 2 boiled eggs** (10am, all) · hot tea 5:44am (poor sleep night) | **Roasted plantain** (2:32pm, all) ⚠️ plantain=minimized | **Kokonte with light soup** (~4pm, all) ⚠️ grain drift |
 | 6 Dec | **Baked beans + boiled eggs** (10am, all) ✅ · tea 10:15am | — (none reported) | **Jollof with gizzards** (~4pm, all) ⚠️ not on plan (family visit day 🧡) · tea + bread (5:24pm evening, all) ⚠️ wheat drift |
-| 7 Dec | — (no morning report) | — (none reported) | **Boiled yam + kontomire stew + GRILLED fish** (4pm, all) ✅ grilled swap, on-plan |
+| 7 Dec | — (no morning report) | — (none reported) | **Boiled yam + kontomire stew + GRILLED fish** (4pm, all) ✅ grilled swap, on-plan · **tea 4:40pm** · **watermelon juice 🍉 7pm** (no solid dinner; early night) |
 
 > **Backfill complete (12 Oct 26):** Meals to 12 Oct. 🥛 **MILK SPOILT — discarded (strained w/ new cheesecloth + heated, still off; heat ≠ safe with spoiled milk). Perishable protocol: check on arrival, refrigerate immediately, date, carer spot-checks before serving.** Cheesecloth delivered 11 Oct ✓ (rider). Gentle swaps: Don Simon → watermelon juice; kelewele occasional.
 

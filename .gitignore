@@ -69,3 +69,6 @@ Vault/family/mum/health/workspace/
 
 nul
 Vault/business/2real/browser-profile/
+
+# Hermes temp files
+.hermes-tmp.*

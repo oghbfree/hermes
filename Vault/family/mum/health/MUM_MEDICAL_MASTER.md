@@ -3449,3 +3449,24 @@ Date-range snapshot:
 - 🟡 No vitals captured in this report — latest readings: 6 Dec am BP 113/64 · P 72 · T 36.3 ✅; 3 Dec am 132/67 · P 80 · T 36.5 ✅.
 - 🔴 Furosemide remains OUT — RESTOCK still URGENT (dose missed since ~3–5 Dec).
 - ⚠️ Imodium STILL not stocked (8 Sep — 12+ wks); sodium-recheck labs unconfirmed; Na 161 🚩 fluids priority (lemon OFF — sobolo/watermelon/water).
+
+---
+
+## 📋 STEPHANIE INBOX CAPTURE — 7 Dec evening report (8 Dec 19:55 snapshot) ✅ tea + watermelon juice · early calm night
+
+> Source: STEPHANIE_SILENT_INTAKE snapshot (1 entry: 7 Dec evening report — received 8 Dec 19:55). Ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER; inbox header marked [PROCESSED]. **7 Dec evening gap now CLOSED ✅** (full 7 Dec = afternoon + evening captured; still historically unlogged: 25–29 Nov + 2 Dec).
+
+### 2026-12-07 (Monday) — Evening report 🟢 calm · early night
+- **Status:** Tea requested & brought 4:40pm; chat w/ carer ~10min 5:13pm; carer brief chat in her room 6:30pm; **applied sivoderm powder on legs + itchy skin sites 6:42pm** (pruritus management continuing); lights off 6:49pm, laid in bed; watermelon juice brought 7pm; bid goodnight 7:42pm. No falls, no pain complaints, no perceptual-episode reports. Early, calm wind-down.
+- **Vitals:** none captured (latest readings: 6 Dec am BP 113/64 · P 72 · T 36.3 ✅; 3 Dec am 132/67 · P 80 · T 36.5 ✅).
+- **Medication:** Furosemide 20mg — not reported (OUT per 5 Dec confirmation — dose unavailable). 💊 AVS kidney capsule — not reported.
+- **Meal/evening:** **Tea 4:40pm** · **Watermelon juice 7pm** (fluid ✅, no solid dinner reported) (→ MUM_FOOD_MASTER 7 Dec).
+- **Log:** Mood Fair · Appetite Fair · Swelling Same · **Skin: Okay** (second clean "Okay" read since the 4 Dec "New marks" episode; sivoderm + aloe continuing to resolve pruritus).
+- **Uplift:** 🍉 watermelon juice, carer chats, calm early night. 🎀 Kenus-spa (21 Oct) recurrence ask STILL OPEN.
+
+### Cross-day notes (7 Dec evening)
+- ✅ **7 Dec fully CLOSED** (afternoon + evening). Chain now: 1 Dec, 3–7 Dec captured. Still historically unlogged: **25–29 Nov + 2 Dec** (confirm with Stephanie).
+- ✅ Skin: Okay ×2 — pruritus/new-marks episode (4 Dec) resolving well on sivoderm + aloe vera.
+- 🟡 No vitals in this report — latest: 6 Dec am BP 113/64 · P 72 · T 36.3 ✅.
+- 🔴 Furosemide remains OUT — RESTOCK still URGENT (dose missed since ~3–5 Dec).
+- ⚠️ Imodium STILL not stocked (8 Sep — 12+ wks); sodium-recheck labs unconfirmed; Na 161 🚩 fluids priority (lemon OFF — sobolo/watermelon/water).
