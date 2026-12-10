@@ -106,3 +106,12 @@ Location: **`Vault/business/Content/content-assets/akoma/`**
 ---
 
 *Maintain this index when adding/modifying Akoma files. Full data lives here; Hermes memory only stores these vault pointers.*
+
+---
+
+## Timeline
+
+- **2026-08-17** | Akoma — Important pricing tension: the 60 GHS pilot math (30 students breakeven) in the pricing file vs. the school-integrated GH¢100/term model in the Royal
+- **2026-08-17** | Akoma — Last consolidated: 2026-08-17
+- **2026-08-17** | Akoma — `productivity/akoma-robotics` — ⭐ UMBRELLA SKILL (created 17/8/26): proposals, pricing rules, content engine rules, canonical paths, PDF workflow. Rea
+- **2026-09-25** | Akoma — Core age range: 7–14 (autism track: 6–16, grouped by ability) — confirmed by owner 25/09/26; site + older note reconciled to 7-14

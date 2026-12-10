@@ -14,3 +14,12 @@
     Peckham + Norwood in one go). He is busy; no negotiation, no chasing.
   - Prefers dry days — check the forecast before proposing a day
     (`scripts/eric_trip_planner.py`).
+
+
+---
+
+## Timeline
+
+- **2026-11-29** | Eric — Property — geography confirmed: lives in New Cross, goods held at the Old Kent Road (SE1) yard.
+- **2026-11-30** | Eric — Property — offered Monday 30 Nov 16:00 himself for the Dulwich viewing; fallback Thu 3 Dec.
+- **2026-12-04** | Eric — Property — on site for the Freegle collection (Dread took the free sofa bed); checked the washing machine and microwave.

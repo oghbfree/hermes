@@ -1019,3 +1019,29 @@ Mood: Fair
 Appetite: Fair
 Swelling: Same
 Skin: Okay
+
+
+---
+
+## Timeline
+
+- **2026-11-24** | Mum care — 2026-11-24 20:09 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER 25 Nov morning (milk made + stored; National Lotteries reminiscence
+- **2026-11-30** | Mum care — 2026-11-30 20:48 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 1 Dec]
+- **2026-11-30** | Mum care — 2026-11-30 20:53 (from 233548236698) [PROCESSED]
+- **2026-12-02** | Mum care — 2026-12-02 10:54 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 2 Dec (1 Dec morning report: BP 118/78 ✅ P80 T36.
+- **2026-12-02** | Mum care — 2026-12-02 15:13 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 2 Dec evening (1 Dec afternoon report: back pain
+- **2026-12-02** | Mum care — 2026-12-02 17:50 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER 2 Dec evening (1 Dec evening report: calm early night; refused Epso
+- **2026-12-05** | Mum care — 2026-12-05 12:15 (from 233548236698) [PROCESSED]
+- **2026-12-05** | Mum care — 2026-12-05 19:00 (from 233548236698) [PROCESSED]
+- **2026-12-05** | Mum care — 2026-12-05 22:21 (from 233548236698) [PROCESSED — non-clinical owner replies (masseuse/doctor-visit cadence confirmation); noted, nothing ingested]
+- **2026-12-05** | Mum care — 2026-12-05 22:21 (from 233548236698) [PROCESSED — non-clinical owner reply]
+- **2026-12-05** | Mum care — 2026-12-05 23:11 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 6 Dec morning run (4 Dec afternoon + evening repo
+- **2026-12-06** | Mum care — 2026-12-06 03:35 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 6 Dec morning run (5 Dec morning report: 🚨 PERCEP
+- **2026-12-07** | Mum care — 2026-12-07 16:09 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 7 Dec evening run (6 Dec morning report: 🚨 percep
+- **2026-12-07** | Mum care — 2026-12-07 19:30 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 8 Dec morning (6 Dec afternoon report: family vis
+- **2026-12-07** | Mum care — 2026-12-07 21:10 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 8 Dec morning (5 Dec afternoon report: 🔴 FUROSEMI
+- **2026-12-08** | Mum care — 2026-12-08 00:24 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 8 Dec morning (6 Dec evening report: tea + bread
+- **2026-12-08** | Mum care — 2026-12-08 01:14 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER 8 Dec morning (5 Dec evening report: Epsom foot soak + Cetraben foo
+- **2026-12-08** | Mum care — 2026-12-08 09:21 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 8 Dec (3 Dec morning report: BP 132/67 P80 T36.5;
+- **2026-12-08** | Mum care — 2026-12-08 17:00 (from 233548236698) [PROCESSED]
+- **2026-12-08** | Mum care — 2026-12-08 19:55 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 9 Dec evening run (7 Dec evening report: tea + wa

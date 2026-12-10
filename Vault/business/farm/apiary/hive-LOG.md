@@ -585,3 +585,28 @@ Problems: [anything odd]"
 ---
 
 *Updated by cron `farm-apiary-check` (Tue 7 AM) and manual entries after inspections.*
+
+
+---
+
+## Timeline
+
+- **2026-07-29** | Apiary — Notes: Kwesi from Greensgold Agri conducted the visit. Invoice was issued 29 Jul 2026 for the inspection/harvest/pressing work.
+- **2026-08-09** | Apiary — 2026-08-09 — Kwesi Apiary Visit (Greensgold Agribusiness)
+- **2026-08-12** | Apiary — Follow-Up Actions (Instructed 12/8/26)
+- **2026-08-14** | Apiary — Timeline: GHS 300 sent 14/8/26 → ✅ samples tested (fit good) → awaiting Freeman's revised quote for 5 bigger frames (quoted 480, workmanship too high)
+- **2026-08-30** | Apiary — 📅 Apiary Check Schedule (from 30/8/26)
+- **2026-09-06** | Apiary — F-04: Bees entered on ~6/9/26 ✅ — first naturally-colonised farm hive beyond F-01.
+- **2026-09-07** | Apiary — 2026-09-07 — Movement Update (via H)
+- **2026-09-08** | Apiary — 2026-09-08 (b) — Fleet Correction & New Instructions
+- **2026-09-08** | Apiary — 2026-09-08 (c) — APIARY STRATEGY DECISION: KWASI IS OFFICIAL HIVEMASTER
+- **2026-09-08** | Apiary — 2026-09-08 — Habib Farm Update: 6 HIVES POPULATED ✅
+- **2026-09-08** | Apiary — 🤝 Kwasi Partnership (decided 8/9/26): Kwasi is now the exclusive hive constructor & maintenance provider for the apiary. 3 colonised hives + hive stan
+- **2026-09-14** | Apiary — 2026-09-14 — Habib Visual Check + 2 New Hives Set + Kanzoni Delivery
+- **2026-09-15** | Apiary — 2026-09-15 — F-08 POPULATED (1 day after baiting!)
+- **2026-09-15** | Apiary — Fleet summary (15/9/26): 11 hives on farm — 7 populated (F-01–F-05, F-08), 3 baited & set awaiting swarms (F-06, F-07, F-09), 1 spare in room (F-10).
+- **2026-09-20** | Apiary — 2026-09-20 (Sunday visit) — GPS MAPPED + SPRAY CODED + DRINKERS FILLED
+- **2026-09-20** | Apiary — GPS captured all hives (F-01–F-11) — saved to `land/gps-survey-2026-09-20.geojson` + written into registry
+- **2026-09-20** | Apiary — this is the first look since 20/09/26 → ~11 weeks undocumented.
+- **2026-12-08** | Apiary — H, 08/12/26: Mustapha (new farm helper) to link up with Kanzoni and check the bees.
+- **2026-12-08** | Apiary — 🔴 PENDING INSPECTION — 08/12/26 (delegated)

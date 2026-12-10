@@ -299,3 +299,26 @@ unanswered (813/832)** · 43 contact views + 24 saved-ads NOT followed up · GH�
 6. GH¢0 balance persists → recharge to run promos; Pro Sales still sliding (6,147).
 7. **35-day daily-history capture gap** — restore Jiji account-overview daily cron so active/followers/clients/declined stay tracked.
 8. **Reverse-flow 177→166** (−6.2%) — improvement but still high; re-attack top-3 dead-ends.
+
+
+---
+
+## Timeline
+
+- **2026-09-01** | Jiji — (stale on disk, scraped 2026-09-01, 1,078 ads) requires live browser primitives
+- **2026-09-01** | Jiji — Harvest status: 🔴 PER-LISTING HARVEST BLOCKED (unchanged since 2026-09-01). `jiji_ads_harvest.py`
+- **2026-09-01** | Jiji — Per-listing snapshot on disk is STALE: scraped 2026-09-01 (1,078 ads) — 32 days old at review.
+- **2026-10-03** | Jiji — (2026-10-03 06:34).
+- **2026-10-03** | Jiji — 2026-10-03 (Sat) — Weekly Harvest + Review
+- **2026-10-09** | Jiji — Current account picture — WoW deltas (source: fresh `jiji_daily_history.json`, latest 2026-10-09):
+- **2026-10-10** | Jiji — 2026-10-10 (Sat) — Weekly Harvest + Review
+- **2026-10-24** | Jiji — 2026-10-24 (Sat) — Weekly Harvest + Review
+- **2026-10-24** | Jiji — Harvest status: ✅ SUCCESS — fresh per-listing harvest via CDP harvester (`jiji_ads_harvest_cdp.py`, connected to persistent Chrome :9222, logged in as
+- **2026-11-07** | Jiji — 2026-11-07 (Sat) — Weekly Harvest + Review
+- **2026-11-07** | Jiji — Harvest status: ✅ SUCCESS — fresh per-listing harvest via CDP harvester (`jiji_ads_harvest_cdp.py`, connected to persistent Chrome :9222, logged in as
+- **2026-11-21** | Jiji — 2026-11-21 (Sat) — Weekly Harvest + Review
+- **2026-11-21** | Jiji — Harvest status: ✅ SUCCESS — fresh per-listing harvest via CDP harvester (`jiji_ads_harvest_cdp.py`, persistent Chrome live on :64365, Jiji logged in a
+- **2026-11-28** | Jiji — 2026-11-28 (Sat) — Weekly Harvest + Review
+- **2026-11-28** | Jiji — Harvest status: ✅ SUCCESS — fresh per-listing harvest via CDP harvester (`jiji_ads_harvest_cdp.py`, persistent Chrome :9222 live, Jiji logged in as Tw
+- **2026-12-05** | Jiji — 2026-12-05 (Sat) — Weekly Harvest + Review
+- **2026-12-05** | Jiji — Harvest status: ✅ SUCCESS — fresh per-listing harvest via CDP harvester (`jiji_ads_harvest_cdp.py`, persistent Chrome :9222 live, Jiji logged in as Tw

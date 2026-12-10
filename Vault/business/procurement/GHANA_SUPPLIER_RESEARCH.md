@@ -114,3 +114,13 @@ Prepared message (casual Ghanaian English):
 4. #2 (steering): Follow up on RHD→LHD conversion + dashboard capability
 5. Dan (#39): Confirm combo price for dashboard + steering conversion
 6. Ebo (#40 steering): Get dashboard info if available
+
+---
+
+## Timeline
+
+- **2026-05-23** | Suppliers — WhatsApp Gateway: DOWN since ~2026-05-23 (73+ days) — all inquiries queued, not delivered
+- **2026-07-11** | Suppliers — Today's Inquiry Log (2026-07-11)
+- **2026-07-14** | Suppliers — Today's Inquiry Log (2026-07-14)
+- **2026-07-15** | Suppliers — Status Summary (as of 2026-07-15)
+- **2026-07-15** | Suppliers — Today's Inquiry Log (2026-07-15)

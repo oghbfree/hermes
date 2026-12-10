@@ -137,3 +137,17 @@
 ---
 
 *Updated: 18/07/26 03:14 AM — Fri 17/07 sales 7,150 GHS logged + briefing template ready*
+
+---
+
+## Timeline
+
+- **2026-07-06** | Dome market — 📊 Weekly Aggregates (Week of 06/07/26 – 12/07/26)
+- **2026-07-13** | Dome market — 📊 Weekly Aggregates (Week of 13/07/26 – 19/07/26)
+- **2026-07-16** | Dome market — Sales logged: 4,200 GHS (16/7/26 sales)
+- **2026-07-17** | Dome market — 17/07/26 — 04:30 AM Briefing
+- **2026-07-17** | Dome market — 17/07/26 — 22:00 EOD Input (Due 22:00)
+- **2026-07-17** | Dome market — Sales logged: 7,150 GHS (17/7/26 sales — Fri)
+- **2026-07-18** | Dome market — 18/07/26 — 04:30 AM Briefing
+- **2026-07-18** | Dome market — 18/07/26 — 22:00 EOD Input (Due 22:00)
+- **2026-07-18** | Dome market — Updated: 18/07/26 03:14 AM — Fri 17/07 sales 7,150 GHS logged + briefing template ready*

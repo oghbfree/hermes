@@ -11,6 +11,7 @@ Single source of truth for recurring hard deadlines and open loops that must not
 | Item | Due | Status | Next action |
 |------|-----|--------|-------------|
 | **Hagija balance (GH₵ 4,000)** | **2 Nov 2026 — OVERDUE** | 🔴 OPEN | Receivable — 7 Amazon toy bags sold 31 Oct (2,000 paid of 6,000); balance due from her brother. Chase |
+| **Laptop balance (GH₵ 300)** | **no date agreed** | 🟡 OPEN | Receivable — 9 Dec walk-in paid a **400 deposit on TWO laptops** (pair sells 700; bought from Rita at 200 each = 400 cost); **300 outstanding = the entire profit on the pair.** **Repeat customer but name NOT recorded** — cannot chase until identified. Get name + number next visit. |
 | **Market rent** | **22nd monthly** | 🟡 CONFIRM | Confirm Nov payment with account |
 | **Fluid credit card** | **22nd monthly** | 🟢 AUTO (15th reminder job fires) | Pay ≥ minimum; aim £20–50+ above |
 | **Joycelyn payment (GH₵ 2,500)** | **31 Oct 2026** | 🟡 OPEN | Confirm status |
@@ -36,11 +37,12 @@ Single source of truth for recurring hard deadlines and open loops that must not
 | **Faulty-grinder repair bench decision** | 18 Nov | daily-sales-log 18/11 | 2nd dead grinder cleared as-is (Bosch 8115C 250, £10 cost; B&D 12/11 270). Working unit would fetch 500-700 — is a repair bench worth it, or keep selling as-is? H decision |
 | **20 Nov sales row — MISSING** | 20 Nov | daily-sales-log | No 20/11 (Fri) entry logged — now ~8 days overdue. Get figures from H / log them |
 | **17 Nov + 26 Nov sales rows — MISSING** | 17/26 Nov | daily-sales-log | 17/11 (Tue) and 26/11 (Thu) are working days with no rows — confirm whether sales happened; log or close |
-| **03 Dec + 04 Dec + 05 Dec sales rows — MISSING** | 03–05 Dec | daily-sales-log | 03/12 (Thu) + 04/12 (Fri) + 05/12 (Sat) are working days with no rows; last logged 02/12. Confirm whether sales happened; log or close |
+| **03 Dec + 04 Dec + 05 Dec sales rows — MISSING** | 03–05 Dec | daily-sales-log | 03/12 (Thu) + 04/12 (Fri) + 05/12 (Sat) are working days with no rows; 06–07 Dec landed as orders (Sun/Mon). Confirm whether 03–05 sales happened; log or close |
 | **Ske-man bulk clearance COGS (3,000)** | 25 Nov | daily-sales-log 27/11-row | 10 Amazon bags + 10 TVs + 4 carpet + table + 4 garden machines = 3,000 — cost NOT stated (clearance stock); confirm for true margin |
 | **Ironing board cost (19 Nov walk-in)** | 19 Nov | daily-sales-log 19/11 | Sold 100, cost not stated — confirm for COGS entry |
 | **B2B repeat-buyer broadcast** | ongoing | b2b-wholesale-leads.md + sales log | WhatsApp **Eric** (Enterprise Ins) when office/IT stock lands; **Dr Lomotey** (Cocoa Clinic) for furniture/office; **tool lover** 0245849519 for mechanic's tools; **Edwin Kwabena Adubofuor** (0550253348, contractor w/ ministries contract); **Theophilus** (0500599813, Airbnb host); **Emmanuel** (tennis Mon) for rackets/sports |
 | **01/12 spray paint COGS** | 01 Dec | daily-sales-log 01/12 | 3× spray cans @10 = 30 — cost not stated; confirm for COGS entry |
+| **08 Dec sales row — MISSING** | 08 Dec | daily-sales-log | 08/12 (Tue) working day with no row; last logged 07/12. Confirm whether sales happened; log or close |
 
 ---
 

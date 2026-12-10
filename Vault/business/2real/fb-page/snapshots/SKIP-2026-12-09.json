@@ -1,0 +1,5 @@
+{
+  "date": "2026-12-09",
+  "skipped_at": "2026-12-09T20:04:47",
+  "reason": "WebSocketTimeoutException: Connection timed out"
+}

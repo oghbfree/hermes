@@ -913,3 +913,28 @@ The following Hermes session IDs contain direct discussions about this portfolio
 | `@session:default/20260812_122803_XXXXX` | Aug 12, 2026 | This session — portfolio consolidation |
 
 > Older sessions (21 Philip Walk repairs, Croydon tenant, Melford Court sale, property deal, Ghana land) have been pruned from the session database. Their content is preserved in the vault files referenced above.
+
+---
+
+## Timeline
+
+- **2026-09-10** | Property — Previous Tenancy Issues (ended 10 Sept 2026):
+- **2026-09-10** | Property — Status: 🔴 VACANT — URGENT (vacant since 10 Sept 2026, ~11 weeks)
+- **2026-10-19** | Property — RENT COLLECTION SCHEDULE (UK — as reported 19/10/26)
+- **2026-10-26** | Property — Check-in sent (26/10/26):
+- **2026-11-05** | Property — Completed 5 November 2026:
+- **2026-11-23** | Property — Furnished 21A on 23 Nov 2026 (sofa bed free, washing machine £70, microwave £15, delivery £75).
+- **2026-11-23** | Property — Furnishing 21A Philip Walk — 23 Nov 2026 (Dread Removals, 07956 990748):
+- **2026-11-25** | Property — ⚠️ Hughie's £120 paid 25 Nov 2026 is for a DIFFERENT garage — do not attach it to
+- **2026-11-27** | Property — Current situation (27/11/26): Actively marketing, Eric handling viewings
+- **2026-11-27** | Property — Last updated: 27/11/26
+- **2026-11-27** | Property — Marketing Efforts (27/11/26):
+- **2026-11-27** | Property — OpenRent: £29/month plan (upgraded from FREE on 27/11/26)
+- **2026-11-29** | Property — Issues & Repairs (Peckham to-do — updated 29/11/26):
+- **2026-11-29** | Property — OUTSTANDING — from Costa (29/11/26):
+- **2026-11-30** | Property — First ask sent 30/11/26 — messageId `3EB077B1E0A428D4CFF72E`.
+- **2026-11-30** | Property — Matthias asked again 30/11/26 — messageId `3EB012189395020A890323`.
+- **2026-11-30** | Property — [x] Message Patrick (07450 783070) ✅ SENT 30/11/26 — messageId 3EB02CC7515A9172C5B3F7.
+- **2026-12-02** | Property — Dread / Tasleem 07956 990748, NOT Costa. H spoke to him 2/12/26; he can attend Thu 3 or
+- **2026-12-02** | Property — ✅ 2 Dec 2026: H spoke to him. Taking C4 washing machine (not spinning/extracting),
+- **2026-12-04** | Property — Decision: Wait 1 week (04/12/26) to assess OpenRent traction first

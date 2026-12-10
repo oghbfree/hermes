@@ -69,3 +69,12 @@ until the scope is confirmed in writing.
 - **4 Dec 2026** — H calls Michael (SPK 2), Southwark. Quote for the replacement window is ready and
   goes for management approval next week, then appointment date/time. Bedroom, kitchen and bathroom
   windows do not open — logged under job **11934956/1**, FDS to call for appointment.
+
+
+---
+
+## Timeline
+
+- **2026-12-04** | 21A Southwark — 4 Dec 2026 — H calls Michael (SPK 2), Southwark. Quote for the replacement window is ready and
+- **2026-12-04** | 21A Southwark — Opened: 4 Dec 2026 · Property: @21 (21A Philip Walk) · Route: council repair, not a paid tradesman
+- **2026-12-04** | 21A Southwark — Source: H, 4 Dec 2026 (call with Michael at Southwark Council)

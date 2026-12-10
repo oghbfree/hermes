@@ -43,6 +43,7 @@ rent, and can he give a date.
 
 - **02/12/26** — Emmanuel: weekly follow-up sent (msg `3EB074E22508630576E96F`). No reply yet.
 - **08/12/26** — Philip: weekly follow-up sent (msg `3EB0BA21B93CC8B433E8FF`). General ask (balance amount not recorded). No reply yet.
+- **09/12/26** — Emmanuel: weekly follow-up **NOT SENT — bridge down**. wa_send exit 1: `bridge health HTTP 401 {"error":"Unauthorized"}`. Root cause: token-rotation race (documented 2026-12-04) — old bridge held port 3000 with stale token, `.bridge-token` rotated 19:55, gateway logged "non-retryable error … removing from retry queue" and dropped whatsapp. Watchdog (manual + cron) killed the stale bridge but respawn did not survive; no bridge on 3000. Message composed and ready. **Recovery needed: bounce Hermes Desktop** (respawn gateway + bridge with matching token), then re-run cron.
 
 ## Rules baked into both jobs
 

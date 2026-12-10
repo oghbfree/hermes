@@ -1231,3 +1231,26 @@ maintaince
 ---
 
 *Priority: Support John's school outreach sprint, ensure Sammy's daily Zobase discipline, recruit nurse for mum*
+
+
+---
+
+## Timeline
+
+- **2020-11-06** | Staff — Taken 6/11/20
+- **2020-11-07** | Staff — Microwave 150 taken 7/11/20
+- **2021-01-04** | Staff — 4/1/21 suitcase 150
+- **2021-01-15** | Staff — 15/1/21 advanc
+- **2021-01-20** | Staff — 20/1/21 hand injury 160
+- **2021-03-22** | Staff — took tosh tv 900 will talk to him on price 22/3/21
+- **2021-04-01** | Staff — 1/4/21 went to do mortar elsewhere
+- **2021-04-05** | Staff — no show 5/4/21
+- **2021-04-13** | Staff — 13/4/21 monney removing wood
+- **2021-05-05** | Staff — 5/5/21 coming from k'dua
+- **2021-05-06** | Staff — 6/5/21 going to view shop
+- **2021-05-21** | Staff — 21/5/21 mavis me and tess went to kanta the whole day, drove back to oyar, ele problem
+- **2021-12-05** | Staff — gave 1000 loan 5/12/21
+- **2026-03-13** | Staff — Processed: 2026-03-13 08:10:19
+- **2026-03-13** | Staff — Processed: 2026-03-13 08:10:20
+- **2026-03-13** | Staff — Processed: 2026-03-13 08:14:24
+- **2026-03-16** | Staff — Last updated: 2026-03-16 12:01*
