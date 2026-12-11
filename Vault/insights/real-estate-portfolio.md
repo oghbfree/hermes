@@ -25,7 +25,8 @@
 
 ### 19 Melford Court — East Dulwich SE22
 
-**Status:** 🔴 VACANT — URGENT (vacant since 10 Sept 2026, ~11 weeks)  
+**Status:** 🟢 **LET AGREED — Mengistu Welde (move-in Sat 12 Dec 2026)** — was VACANT since 10 Sept (~11 weeks); day-loss £43.33 ended. ⚠️ **Pre-move-in checklist NOT complete — 2 days to move-in: no signed AST, £1,800 first month NOT received, deposit decision pending (or RentGuarantor Protection Option), Right-to-Rent check NOT done, no EPC/gas-safety/alarms evidence in vault. Verify what H signed ("I've signed my part").**
+**Tenant:** Mengistu Welde (+44 7944 961 103) — van driver @ Bayley & Sage Ltd, 8 reconciling payslips, RTR valid to 08/09/2028, 2 boys in Southwark schools. **Rent £1,800/month.** Guarantor: **RentGuarantor** (tenant-paid annual fee — the 10 Dec "yearly payment" was the guarantor fee, NOT rent). Landlord duties: sign+return RentGuarantor Agreement + select Protection Option on Schedule BEFORE commencement; 45-day arrears-report rule. Full file: `Vault/business/real-estate/tenancy/MENGISTU_WELDE_VETTING.md`.
 **Current situation (27/11/26):** Actively marketing, Eric handling viewings
 
 **Financial Pressure:**

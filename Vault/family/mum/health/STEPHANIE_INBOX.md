@@ -1045,3 +1045,10 @@ Skin: Okay
 - **2026-12-08** | Mum care — 2026-12-08 09:21 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 8 Dec (3 Dec morning report: BP 132/67 P80 T36.5;
 - **2026-12-08** | Mum care — 2026-12-08 17:00 (from 233548236698) [PROCESSED]
 - **2026-12-08** | Mum care — 2026-12-08 19:55 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 9 Dec evening run (7 Dec evening report: tea + wa
+
+## 2026-12-10 17:16 (from 233548236698) [PROCESSED — non-clinical owner replies: add garlic to shopping list; wash Mum's room walls — no clinical data to ingest]
+- [owner reply] i asked you to make a shopping list, i have the jar and garlic also put garlic on your shopping list
+[owner reply] did you wash the walls in mums room?
+
+## 2026-12-10 17:49 (from 233548236698) [PROCESSED — non-clinical owner reply: report house events/visitors — no clinical data to ingest]
+- [owner reply] if anything happens in the house or anyone visits let me know

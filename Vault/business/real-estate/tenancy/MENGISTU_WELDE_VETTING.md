@@ -503,3 +503,100 @@ What is not:
 4. **Current residential address** confirmed in writing
 5. A **current** child benefit proof (the one supplied is 7 months old) and ideally the UC award once it exists
 6. Bank statements (3 months) — not yet requested, but 1.40× makes them essential
+
+---
+
+## 🔄 UPDATE — 10/12/26 08:04 (WhatsApp, +44 7944 961103)
+
+**H (2 Real Enterprises) sent:** confirmed he has signed his part of the contract, asked whether
+Mengistu's section is still outstanding, and asked whether the payment due is **monthly or yearly**
+so he can track it.
+
+**Mengistu replied:** *"I signed and paid the yearly payment already last night. I'm waiting for them
+to approve. I think they are going to do it once the office is opened."*
+
+### ⚠️ OPEN VERIFICATION — do not treat as settled
+| Question | Why it matters |
+|---|---|
+| **Who received the "yearly payment"?** | H did not receive it. "Them" is unnamed — could be OpenRent, a referencing/guarantor service, or a third party. **Get the recipient's name.** |
+| **How much was paid, and for what?** | The listing rent is **£1,800/month (£21,600/year)**. A full year up front *before approval* is not standard and is either unusually strong security or a red flag. |
+| **Proof of payment** | Ask for the receipt/confirmation. A screenshot of a bank transfer, not a verbal claim. |
+| **Does this change the vetting gate?** | The record's next gate was **OpenRent referencing (£30) + Right-to-Rent before any holding deposit**. If money has already moved ahead of referencing, the order has inverted. |
+| **Contract status** | H says he has signed. Confirm which contract, and whether the agent/OpenRent has countersigned or approved. |
+
+**Cash position: nothing of this £ payment has been confirmed as received by H or recorded in the ledger.**
+
+---
+
+## ✅ RESOLVED — "them" = **RentGuarantor** (confirmed by H, 10/12/26)
+
+Mengistu's payment is the **RentGuarantor annual service fee**, NOT rent. Rent remains
+**£1,800/month** due to H as normal. Mengistu has paid per RentGuarantor's T&Cs and is awaiting
+their approval.
+
+### What RentGuarantor actually provides (verified from their published T&Cs, 10/12/26)
+| Item | Detail |
+|---|---|
+| **Cost to landlord** | **£0** — tenant pays (from £249; typically 3–5 weeks' rent, annually) |
+| **Rent guarantee** | Rent/arrears up to **£120,000 or 12 months' rent**, whichever is reached first |
+| **Damages** | Up to **2 months' rent** — **ONLY if the landlord selects the Protection Option on the Schedule** |
+| **Legal costs** | Up to **£10,000** for eviction arising from arrears |
+| **Term** | **3 years** — year 1 paid upfront, years 2–3 monthly continuation fee (subject to ongoing tenancy) |
+| **When binding** | Only when (i) tenant's payment made, (ii) **agreement signed & returned by LANDLORD and tenant**, and (iii) **RentGuarantor countersigns** |
+
+### 🔴 LANDLORD OBLIGATIONS — the traps
+1. **H must sign and return the RentGuarantor Agreement.** Mengistu paying does NOT create a guarantee on its own. H saying "I've signed my part" must be checked — that may be the *tenancy* agreement, a different document.
+2. **Select the Protection Option (damages, 2 months' rent) on the Schedule BEFORE commencement.** It **cannot be changed once the guarantee starts**.
+3. **45-DAY ARREARS TRAP:** any missed payment must be reported via the **"Report Arrears" link on rentguarantor.com within 45 days**. Post/email/fax are **not accepted**, and late notification **can void the claim entirely**.
+4. **7-day tenant contact rule:** on non-payment H must contact the tenant within 7 days and keep written evidence.
+5. **Claim threshold:** arrears must reach **92 days**; notify within **14 days** of hitting 92 days (i.e. within **106 days** of the original default).
+6. **5-working-day response rule** to their information requests — delays cause deductions (e.g. 7 days' rent).
+7. **Keep reporting:** monthly arrears updates and confirmation of ongoing tenancies.
+8. **No-show cap:** liability capped at **3 months' rent**.
+9. **Right to Rent is still required** — the guarantee does not replace it.
+10. **Deposit:** if the damages option replaces a cash deposit, confirm this in writing; any cash deposit actually taken must still be protected in a government scheme.
+
+### Actions
+| # | Action | Owner |
+|---|---|---|
+| 1 | Get the RentGuarantor Agreement, sign and return it | **H** |
+| 2 | Select the **Protection Option** on the Schedule | **H** |
+| 3 | Check the Schedule names H/the property and states £1,800/month | **H** |
+| 4 | Diarise the 45-day arrears notification rule | sat-nav |
+| 5 | Right-to-Rent check before move-in | H |
+| 6 | Confirm office approval / final signature received | H |
+
+---
+
+## 🚨 MOVE-IN SET: **SATURDAY 12 DEC 2026** — and nothing is signed
+
+**WhatsApp thread 9–10 Dec (full):**
+- 9/12 17:32 — Mengistu: asks whether H received the RentGuarantor contract; **H needs to confirm on the property details**. Asked again at 17:54.
+- 9/12 17:54 — H: asks when he wants to move in.
+- 9/12 17:54–17:59 — Mengistu: "Saturday or Sunday" → "Sunday is good".
+- 9/12 18:15 — **H: "I've put Saturday"** → move-in **Sat 12 Dec 2026**.
+- 10/12 08:01 — H: says he has signed his part; asks monthly or yearly.
+- 10/12 08:04 — Mengistu: signed and paid the yearly RentGuarantor fee; awaiting their approval.
+- **10/12 13:36 — Mengistu: "Hope you got the signed contract of Guarantor. What will be next? Do we sign rent contract and make payments?"**
+- 10/12 14:27 — H: "Okay we'll chat later." ← still unanswered.
+
+### 🔴 GAP ANALYSIS — 2 days to move-in
+| Item | Status |
+|---|---|
+| **Tenancy Agreement (AST)** | ❌ **None in the vault, not signed.** Tenant is explicitly asking to sign it. |
+| **RentGuarantor property-details confirmation** | ⚠️ Requested twice by the tenant; H has not confirmed. Guarantee not binding without landlord signature + their countersignature. |
+| **First month's rent £1,800** | ❌ Not received. No payment method agreed. |
+| **Deposit** | ❓ Undecided. If cash is taken it must be protected in a government scheme within 30 days + prescribed information served. RentGuarantor's damages option may replace a cash deposit — needs choosing explicitly. |
+| **Right to Rent check** | ❌ Not done. Legal requirement **before** the tenancy starts; keep copies for duration + 2 years. |
+| **EPC / Gas Safety / alarms / How to Rent** | ❌ No evidence in the vault. All required to let legally in England. |
+
+### Risk if Saturday proceeds as-is
+Tenant in occupation with **no signed tenancy, no rent paid, no deposit secured and no right-to-rent check** —
+possession would be difficult to enforce and the guarantor policy may not be binding.
+
+### Decisions H must make before Saturday
+1. Deposit: **taking one or relying on RentGuarantor's damages cover?**
+2. Rent: amount due on/before move-in and bank details.
+3. Who sends the AST — H or a letting agent?
+4. Move-in time on Saturday.
+
