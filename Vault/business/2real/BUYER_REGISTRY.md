@@ -11,12 +11,14 @@
 | **Theophilus** (Airbnb) | 050 059 9813 | Master Lock 5400D lock box | Airbnb host 27/10 — wants Airbnb-related items; cross-sell target |
 | **Muller** | 024 284 1701 | bulk spray paint cans (4 + 7 at once) | bulk spray buyer; was owed 110 on 19/09 resin — confirm settled |
 | **Mr Swindoll** | 024 144 1544 | Bosch jigsaw, JBL Eon engine; promotes Commando Balm | repeat + barter partner; balm promo channel |
+| **Ignatius Moses Mensah** | 024 290 3917 / 059 556 4862 | Stanley knives (Folding Fixed Blade 10424, Fatmax 010825) | **Jiji buyer 10/12/26 — Obuasi.** First order **GH₵1,230** (4 knives + 1). Trade/bulk signal — ordered FOUR of one knife. ⚠️ **NOT in WhatsApp contacts** (Jiji chat only); save the number to reach him directly. |
 
 ## 🟡 Named, need number → high-value targets (fill in from WhatsApp threads)
 | Buyer | What they buy | Why they matter | Phone? |
 |---|---|---|---|
 | **Offah** | walk-in (stereo decks, speakers, poles) | your steadiest repeat walk-in — multiple recent sales | ❓ |
 | **Kwadwo** | 18× spray paint + misc | big spray-paint buyer | ❓ |
+| **Noah Baah** | 3 cans spray paint (11/12/26) | **Confirmed repeat customer** — also enquired about Original Hippo Expanding Glue 275ml. Already in WhatsApp contacts under this name; number not yet captured here | ❓ |
 | **Faustie's customer** | 37 spray cans | biggest single spray order | ❓ |
 | **Blessed** | kids' VTech/LeapFrog (3 purchases) | family-electronics repeat | ❓ |
 | **Mr Berry** | power tools (circular saw) | first-customer-deal walk-in | ❓ |

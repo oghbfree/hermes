@@ -57,3 +57,42 @@ no stake in how he behaves now and every reason to be generous.
 | Guarantor binding | 🔴 Not countersigned |
 | Tenancy agreement | 🔴 Not signed |
 | Move-in | ⏳ **Sat 12 Dec — 2 days** |
+
+---
+
+## ✅ PREVIOUS LANDLORD REFERENCE RETURNED — Mr Eddie Kujore (11/12/26)
+
+**Property:** 229 Holburne Road (he wrote "Holbburne"), Kidbrooke, London **SE3 8HF**
+**Tenancy period confirmed:** **Jan 2024 – August 2025**
+
+| # | Question | His answer |
+|---|---|---|
+| Full name / property | Mr Eddie Kujore — 229 Holburne Road, Kidbrooke SE3 8HF | ✅ address now confirmed |
+| Dates | Jan 2024 – Aug 2025 | ✅ matches what Mengistu stated |
+| Still a tenant? | **"He is not my tenant now"** | ✅ |
+| **Why did it end** | **"He wanted to move to a bigger house when his children joined him from abroad"** | ✅ **NOT an eviction — a family-driven upsize** |
+| Payment | **"Monthly on time … no issues at all"** | ✅ no arrears reported |
+| Arrears | (covered by "no issues at all") | ✅ |
+| Notice | **"He gave me 2 months notice"** | ✅ proper notice, tenant-initiated |
+| Disputes | **"No issues at all"** | ✅ |
+| Deposit | **"Yes in full"** — returned in full | ✅ no deductions |
+| Condition | **"In good condition"** | ✅ |
+| Neighbours | "As I said no issues" | ✅ |
+| Would re-let? | **"Yes of course he is always welcome"** | ✅ strongest answer available |
+
+### 🟡 THE ONE QUESTION HE DIDN'T ANSWER
+**Q3 — the monthly rent he was paying.** Never stated. **This matters:** it is the only way to judge whether
+£1,800/month is a normal step up or a large jump on a stretched income. **Send the follow-up.**
+
+### Verification note
+Reply appears to come from his supplied number (+44 7428 134710). A landlord reference is inherently
+self-reported — ownership of 229 Holburne Road has **not** been independently proven. Risk is moderate-low
+given: address confirmed, dates match the tenant's own account, and an explicit "always welcome" re-let offer.
+
+### Reference status now
+| Referee | Status |
+|---|---|
+| Employer — Daniel Thomsen | ✅ **Returned, genuine (arithmetically corroborated)** |
+| Previous landlord — Eddie Kujore (2024–25) | ✅ **Returned, clean** |
+| **Current landlord — 91–95 Newington Butts SE1 6SF (Aug 2025 → now)** | 🔴 **STILL MISSING — ~16 months unreferenced** |
+

@@ -4,7 +4,7 @@
 
 ### Totals
 
-- **81 total applicants** (updated 2026-12-10)
+- **81 total applicants** (updated 2026-12-11)
 - **Nurses: 59** (NMC + 3-5yrs experience: 8/59, top pick: Charlotte Nortey - NMC + car + licence)
 - **Facilitators: 6** (Eyiah #1, Patrick Bediako #2, Courage Agbalekpor, Exk, Elorm Benedict Lokpo - priority match = 4)
 - **Construction: 14** (Awal #1, Kwame #2, Derrick #3, Amane John #4, Amuzu #5, Woedzagbagba #6, Eric #7, Arthur Kofi Shadrack #8, Benjamin Kotey #9 - laborer, below threshold)
@@ -40,16 +40,17 @@
 - BSc CS | mBot exp | Coding 5/5 | Mon-Fri | Oyarifa
 - Phone: 0552724710
 
-### New This Pull (2026-12-10)
+### New This Pull (2026-12-11)
 
 **0 new applications.** Pipeline total stays **81**.
 
-### Latest Pull (2026-12-10)
+### Latest Pull (2026-12-11)
 
-**0 new applications** (~13h window since 2026-12-09 19:57). Token refreshed 2026-12-10 08:31. Pipeline totals **81** (59 nurses, 14 construction, 6 facilitators, 2 financial literacy; priority counts recomputed from live data: nurses 8, construction foreman+6yrs 7, facilitators 4, fin-lit 2). No recruiter action required this pull.
+**0 new applications** (~23.5h window since 2026-12-10 08:31). Token refreshed 2026-12-11 08:01. Pipeline totals **81** (59 nurses, 14 construction, 6 facilitators, 2 financial literacy; priority counts recomputed from live data: nurses 8, construction foreman+6yrs 7, facilitators 4, fin-lit 2). No recruiter action required this pull.
 
 ### Detailed Reports
 
+- [[jobs/APPLICATIONS-REPORT-2026-12-11.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/4/2)
 - [[jobs/APPLICATIONS-REPORT-2026-12-10.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/4/2)
 - [[jobs/APPLICATIONS-REPORT-2026-12-08.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/4/2)
 - [[jobs/APPLICATIONS-REPORT-2026-12-06.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/4/2)
@@ -131,10 +132,10 @@
 
 ### Status
 
-- **Google Sheets Auth: ACTIVE** - Token refreshed 2026-12-10 08:31
-- Last successful pull: 2026-12-10 08:31
+- **Google Sheets Auth: ACTIVE** - Token refreshed 2026-12-11 08:01
+- Last successful pull: 2026-12-11 08:01
 - All 4 pipelines accessible
-- 0 new applications since 2026-12-09; pipeline total 81
+- 0 new applications since 2026-12-11; pipeline total 81
 
 ## Related
 
@@ -145,6 +146,7 @@
 
 ## Timeline
 
+- **2026-12-11** | Recruitment — 0 new applications (~23.5h window since 2026-12-10 08:31). Token refreshed 2026-12-11 08:01. Pipeline totals 81 (59 nurses, 14 construction, 6 facilitators, 2 financial literacy; priority counts 8/7/4/2). No recruiter action required.
 - **2026-11-15** | Recruitment — [[jobs/APPLICATIONS-REPORT-2026-11-15.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/3/2)
 - **2026-11-21** | Recruitment — [[jobs/APPLICATIONS-REPORT-2026-11-21.md]] (+1 nurse below threshold: Felicia Nana Konadu Kedjah; token refreshed; 08:00 re-check 0 additional new; pr
 - **2026-11-22** | Recruitment — [[jobs/APPLICATIONS-REPORT-2026-11-22.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/3/2)

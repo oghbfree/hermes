@@ -57,6 +57,28 @@
 | Affordability vs the 2.5× rule (needs £4,500/mo) | ✅ **passes, £314/mo headroom** |
 | Annual income vs annual rent | **2.67×** (£57,768 vs £21,600) |
 
+> ### ⚠️ CORRECTION 11/12/26 — wages now VERIFIED by employer
+> Employer reference (Daniel Thomsen, Supply Chain Manager, Bayley & Sage) confirms: **£14.90/hour**,
+> **40 minimum hours/week, averaging 50**; fortnightly PAYE; permanent; exceptional performance; passed probation.
+>
+> | Measure | Verified figure |
+> |---|---|
+> | Wages @ 50h | **£3,228/month** (£38,740/yr) |
+> | Wages @ 40h (contract minimum) | **£2,583/month** (£30,992/yr) |
+> | **Rent as % of wages @50h** | **55.8%** |
+> | **Rent as % of wages @40h** | **69.7%** |
+> | Annual multiples, wages only | **1.79×** (£38,740 vs £21,600) — **FAILS the 2.5× rule** |
+> | With the £1,814/mo benefits assumption | 2.80×, rent 35.7% — passes **only if the benefits are real** |
+>
+> **The £1,814/month benefits figure is NOT verified.** The evidence on file is an
+> `entitledto` **calculator estimate** (`BENEFIT_CALCULATOR_ESTIMATE_entitledto.jpeg`) plus a child benefit
+> proof — **not a UC award letter.** The 2.67× / 37.4% headline above therefore **overstates affordability**.
+>
+> **Honest position:** the tenancy is affordable **only with the benefits**, and the wages alone do not support
+> £1,800/month. This is exactly the profile RentGuarantor exists for — and it is why the 45-day arrears
+> reporting discipline matters more on this tenancy than on a normal one. Get the **UC award letter** before
+> or shortly after move-in.
+
 **Verdict: AFFORDABLE — but only just, and it leans on the benefits.**
 
 - On income alone he clears the standard 2.5× test with £314/month to spare. That is a **pass**, not a comfortable one.
@@ -600,3 +622,112 @@ possession would be difficult to enforce and the guarantor policy may not be bin
 3. Who sends the AST — H or a letting agent?
 4. Move-in time on Saturday.
 
+---
+
+## ✅ GUARANTOR CONFIRMED IN PLACE — RentGuarantor email, 10/12/26 11:11
+
+**From:** RentGuarantor (info@rentguarantor.com) **To:** h_blankson@yahoo.co.uk
+**Subject:** RentGuarantor for Flat 19, Melford Court, Melford Road — Important information about arrears
+
+> "We're pleased to confirm that the **guarantor is now in place for Flat 19, Melford Court, Melford Road
+> SE22 0AE** and you should have received our **countersigned guarantor agreement** via a separate email from
+> **Xodo Sign** (formerly Eversign) for your files."
+
+- **Arrears rule restated:** all missed or part-paid rent must be reported **within 45 days** via their portal.
+- **Tenancy agreement:** if H wants them to sign it, send to **info@rentguarantor.com**.
+- **Contact:** **0207 193 4418**. RentGuarantor Ltd, 27–28 Eastcastle Street, London W1W 8DH.
+
+### Property identity
+Unit confirmed as **Flat 19, Melford Court, Melford Road, East Dulwich SE22 0AE** (OpenRent ref# 3127002).
+
+### Still to verify ON THE COUNTERSIGNED DOCUMENT (do not assume)
+1. Property = **Flat 19, Melford Court, Melford Road SE22 0AE**.
+2. Guaranteed rent = **£1,800/month** (not a different figure).
+3. Tenancy dates match the AST / move-in date.
+4. **Protection Option (damages, up to 2 months' rent) — SELECTED OR NOT?** Cannot be added later.
+5. Landlord named correctly as Herbert Blankson / 2 Real Enterprises.
+
+### Scoreboard 10/12/26
+| Item | Status |
+|---|---|
+| RentGuarantor guarantee | ✅ **IN PLACE** (countersigned, Xodo Sign) |
+| Countersigned agreement saved to vault | ⬜ pending — H to forward the Xodo Sign document |
+| Tenancy agreement (AST) | ❌ **none exists, unsigned** |
+| Damage Protection Option | ❓ unconfirmed |
+| First month's rent £1,800 | ❌ not received |
+| Deposit decision + protection | ❓ undecided |
+| Right to Rent | ❌ not done |
+| EPC / gas safety / alarms / How to Rent | ❌ no evidence |
+| Employer reference (Daniel Thomson) | ⬜ requested, not returned |
+| Previous landlord (Eddie Kujore 2024–25) | ⬜ requested, not returned |
+| Current landlord (SE1 6SF, 16 months) | 🔴 **not supplied** |
+| Move-in | ⏳ **Sat 12 Dec 2026** |
+
+---
+
+## ✅✅ CONTRACT VERIFIED — RentGuarantor **RG-181410** (read 10/12/26)
+
+Copy stored: `docs/RENTGUARANTOR_RG-181410_SIGNED_20261210.pdf`
+
+### Schedule — verified against the signed document
+| Field | Value | Check |
+|---|---|---|
+| Application no. | **RG-181410** | ✅ |
+| Property | **Flat 19, Melford Court, Melford Road, London, SE22 0AE** | ✅ correct unit |
+| Landlord | **herbert blankson**, 21a philip walk, London SE15 3NH | ✅ |
+| Tenant | **Mengistu Welde**, 91-95 Newington Butts, London SE1 6SF | ✅ — **Newington Butts IS his HOME address**, resolving the earlier home-vs-work question |
+| Rent covered | **£1,800.00 per month** | ✅ correct figure |
+| **Protection Option** | **IN** — includes 2 months' rent value (£3,600) for (i) damages/loss and (ii) cleaning | ✅ **selected** |
+| Commencement date | **12 Dec 2026** — "tolerance of 10-days permitted for move-in" | ✅ matches Saturday |
+| Term | **3 years** — year 1 paid upfront by tenant; years 2–3 monthly continuation fee | — |
+
+### Signatures — document COMPLETED 10/12/26 11:11 UTC
+| Party | Signed |
+|---|---|
+| Herbert Blankson | **09 Dec 2026 20:53 UTC** |
+| Mengistu Welde (Yeabnatmeng@gmail.com) | **09 Dec 2026 22:36 UTC** |
+| RentGuarantor Limited | **10 Dec 2026 11:10 UTC** |
+
+> **All three parties have signed. The guarantee is fully binding.**
+
+### Cover in force
+- Rent/arrears up to **£120,000 or 12 months' rent**, whichever first
+- **Damages + cleaning up to 2 months' rent (£3,600)** — Protection Option selected
+- Legal expenses up to **£10,000** for eviction arising from arrears
+
+### 🔴 CONTRACT OBLIGATIONS THAT NOW BIND H
+1. **45-DAY RULE:** report any missed/part-paid rent via the portal within **45 days**, and **again within 14 days of the tenant reaching 92 days' arrears**. Late or wrong-channel notification can **void the claim**.
+2. **Landlord Default is defined to include failing to register a Deposit, failing to perform Right to Rent checks, and HMO licensing.** Breaking any of these can compromise a claim — **Right to Rent is now contractually material, not just a legal duty.**
+3. **Address must match exactly.** "Property" must be the address in the Schedule **and must match the Tenancy Agreement**. The AST must read **Flat 19, Melford Court, Melford Road, London SE22 0AE** — "2 Bed Flat, Melford Court" alone is a mismatch risk.
+4. **Commencement Date** = RentGuarantor's signature **or** the date the tenant takes responsibility under a **signed Tenancy Agreement**, whichever is later. **Without an AST, commencement is undefined.**
+5. **No-show clause:** tenant signed and paid pre-tenancy monies but does not take up residency within **90 days** of the tenancy commencing → RG liability capped at **3 months' rent**.
+6. Notify RG of arrears **and** keep them updated monthly (cl. 5.2); respond to their information requests within **5 working days** or face deductions.
+
+
+
+---
+
+## ✅ EMPLOYER REFERENCE RECEIVED — 11/12/26 07:07
+
+**Daniel Thomsen — Supply Chain Manager, Bayley & Sage** (daniel@bayley-sage.co.uk — genuine company domain)
+
+| Question | Answer |
+|---|---|
+| Position / able to reference | Supply Chain Manager — **Yes** |
+| Job title / start date | **Logistics Hub Operative / Driver — 30/03/2026** |
+| Contract type | **Permanent** |
+| Standing | **"Exceptional performance"** — no notice, **passed probation**, no disciplinary |
+| Pay | **£14.90/hour**, 40 min hours p/w, **averaging 50 p/w** |
+| Pay frequency | **Fortnightly PAYE — confirmed** ✅ |
+| Next 12 months | **Very likely** to continue |
+
+### 🔎 Independent corroboration — the reference is genuine
+The reference is arithmetically consistent with the payslips already held:
+
+- Payslip fortnightly hours **98.72** × **£14.90** = **£1,470.93** → **exactly** the gross on `PAYSLIP_2026-10-30.pdf`
+- 98.72 ÷ 2 = **49.36 hours/week** → matches "averaging 50 p/w" stated by the employer
+- YTD gross **£20,574.74** to 30/10/26 over ~30.4 weeks = £676.80/wk → annualises to **~£35,194**
+
+**Three independent documents agree to the penny.** The employment reference is genuine — not a fabricated one.
+
+⚠️ Spelling: the referee signs **"Daniel Thomsen"** (H had written "Thomson").

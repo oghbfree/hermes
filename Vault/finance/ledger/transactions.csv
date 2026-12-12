@@ -104,3 +104,5 @@ date,stream,account,type,category,description,amount,currency,cogs,source,source
 2026-12-06,2real,cash-dome,income,stock-sales,"**COGS £15 @15 = 225. Margin 75%, profit 675.** Single online ticket on a Sunday. Grooming/personal-care line.",900.0,GHS,225.0,daily-sales-log.md,133
 2026-12-07,2real,cash-dome,income,stock-sales,"**COGS £24 @15 = 360. Margin 82.4%, profit 1,690.** Monday (day off) — orders landed on their own, logged normally per s",2050.0,GHS,360.0,daily-sales-log.md,134
 2026-12-09,2real,cash-dome,income,stock-sales,**COGS known 415**: 2 laptops bought from **Rita at 200 each = 400**; pan cost **£1 @15 = 15**; spray COGS unknown (not ,455.0,GHS,415.0,daily-sales-log.md,135
+2026-12-10,2real,cash-dome,income,stock-sales,"**Invoice value 1,230. COGS unknown — Zobaze records cost 0 on both knives, not estimated.** ⚠️ **PAYMENT NOT CONFIRMED*",1230.0,GHS,,daily-sales-log.md,137
+2026-12-11,2real,cash-dome,income,stock-sales,"⚠️ **FIGURE TO CONFIRM:** recorded as **30 total** as H reported it; Zobaze retail is **30 per can**, so 3 cans = **90**",30.0,GHS,,daily-sales-log.md,138
