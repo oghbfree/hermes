@@ -809,6 +809,50 @@
       "listing_title": "Laser Ball Joint Separator - Scissor Type",
       "last_dir": "out",
       "last_msg": "Hi Shane, yes it's available - GHS 700 ... WhatsApp 0204252252"
+    },
+    {
+      "id": "barbara-stainless-steel-table-top",
+      "nudges_sent": 0,
+      "status": "open",
+      "created": "2026-12-12T15:20:56.743028",
+      "buyer": "Barbara",
+      "listing_title": "Stainless Steel Table Top",
+      "last_out": "2026-12-12T15:20:56.743009",
+      "last_dir": "out",
+      "last_msg": "Hi Barbara, yes the stainless steel table top is available - GHS 1,000..."
+    },
+    {
+      "id": "nana-asus-x200ma",
+      "nudges_sent": 0,
+      "status": "open",
+      "created": "2026-12-12T15:20:56.744338",
+      "buyer": "Nana",
+      "listing_title": "Laptop Asus X200MA 2GB Intel Celeron HDD 256GB",
+      "last_out": "2026-12-12T15:20:56.744325",
+      "last_dir": "out",
+      "last_msg": "Hi Nana, the Asus X200MA laptop (2GB Intel Celeron, 256GB HDD) is GHS 800..."
+    },
+    {
+      "id": "med-titan-mitre-saw-1400",
+      "nudges_sent": 0,
+      "status": "replied-await",
+      "created": "2026-12-13T04:41:26.708559",
+      "buyer": "Med",
+      "listing_title": "Titan 210mm Electric Sliding Mitre Saw",
+      "price": 1400,
+      "last_dir": "out",
+      "last_out": "2026-12-13T04:00:00"
+    },
+    {
+      "id": "augustine-yamaha-dx21",
+      "nudges_sent": 0,
+      "status": "replied-await",
+      "created": "2026-12-13T04:42:42.801895",
+      "buyer": "Augustine Armoh",
+      "listing_title": "Vintage Yamaha DX21 Synthesizer",
+      "price": 1950,
+      "last_dir": "out",
+      "last_out": "2026-12-13T04:10:00"
     }
   ],
   "nudge_policy": {

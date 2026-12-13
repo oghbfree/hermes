@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11 06:45",
-  "day": "Friday 11 Dec 2026",
+  "generated": "2026-12-12 06:45",
+  "day": "Saturday 12 Dec 2026",
   "kanban": {
     "total": 272,
     "unique": 125,
@@ -649,12 +649,6 @@
       "owner": "default"
     },
     {
-      "id": "cfaf31ec",
-      "name": "2Real — Monday Rider Availability Check",
-      "schedule": "0 19 * * 0",
-      "owner": "default"
-    },
-    {
       "id": "a48d35a5",
       "name": "2Real — Daily Jiji→Ledger Report",
       "schedule": "30 4 * * *",
@@ -895,6 +889,30 @@
       "owner": "sat-nav"
     },
     {
+      "id": "2ee3b834",
+      "name": "Flat 19 — Deposit protection deadline (T-9)",
+      "schedule": "0 9 2 1 *",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "edc94a15",
+      "name": "Flat 19 — Deposit protection FINAL (T-3)",
+      "schedule": "0 9 8 1 *",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "c3ad2bc6",
+      "name": "Flat 19 — Monthly rent check + 45-day arrears rule",
+      "schedule": "0 9 13 * *",
+      "owner": "sat-nav"
+    },
+    {
+      "id": "21bb4113",
+      "name": "Flat 19 — Break clause decision (notice due ~12 Apr)",
+      "schedule": "0 9 1 4 *",
+      "owner": "sat-nav"
+    },
+    {
       "id": "3d775f42",
       "name": "jiji-weekly-performance-harvest",
       "schedule": "every saturday 7am",
@@ -925,7 +943,7 @@
       "owner": "content-buddy"
     }
   ],
-  "routine_count": 76,
+  "routine_count": 79,
   "jiji": {
     "total": 1428,
     "active": 1425,
@@ -1010,7 +1028,7 @@
     "total_impressions": 1416
   },
   "credits": {
-    "rem": 7.51,
+    "rem": 6.17,
     "total": 500
   },
   "sales": {

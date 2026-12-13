@@ -250,3 +250,49 @@
 | 222 | Cockpit Silicone Spray Rose | 45 | 1 | 45 | Online |
 | 223 | Cockpit Silicone Spray Luxury | 45 | 1 | 45 | Online |
 | 224 | Artex Cove Mitre 04289 | 40 | 1 | 40 | Online |
+
+---
+
+## REFRESH — 13/12/26 05:36 (supersedes the headline above)
+
+Re-harvested **1,460 live Jiji ads** and re-ran the matcher. The earlier figures were built on a
+1442-ad scrape from 12/12; H has posted more since.
+
+| Measure | 11/12 | **13/12 (current)** |
+|---|---|---|
+| Live Jiji ads scanned | 1,442 | **1,460** |
+| Confirmed already live | 441 | **54 matched of the gap set** |
+| Ambiguous, needs a human eye | — | **3** |
+| **Still unlisted** | 224 | **217** (214 clear + 3 review) |
+
+**Verifiable profit still sitting unlisted: GH₵ 24,654** (94 items with known COGS; 123 items have no cost recorded, so their margin is unknown, not zero).
+
+Source of truth for what to post: **`CHRISTMAS_PRIORITY_LIST.md`** (regenerated 13/12, Tier A ranked by profit × stock).
+Ambiguous pairs: `2real-agent/christmas_rescan_review.json`.
+
+
+## ⚠️ SEPARATE PROBLEM FOUND 13/12 — 14 JIJI ADS DECLINED (GH₵ 6,650 not visible)
+
+These are **posted but rejected**, so they earn nothing and do not count as "listed". Fix or re-word
+before treating them as done:
+
+| Ad | Price |
+|---|---|
+| IKEA ATTEST 2-Pack Brushed Stainless Cabinet Knobs | 160 |
+| Master Lock Excell M40EURT Twin Pack Discus Padlocks 70mm | 760 |
+| Master Lock Excell M40EURD Discus Padlock 70mm | 400 |
+| Stanley MaxSteel Multi-Angle Swivel Bench Vice 75mm | 480 |
+| Square Wall Mirror, slim dark frame | 700 |
+| Round Frameless Bevelled Edge Wall Mirror | 550 |
+| Handcrafted Black Leather/Embossed Metal Square Mirror | 800 |
+| "THIS WAY" Arrow Distressed Wooden Wall Sign | 300 |
+| Novelty Metal Wall Sign – "I'm Not Bossy…" | 600 |
+| Retro Pin-Up Metal Wall Sign | 750 |
+| CT1 Unique Sealant & Adhesive White 290ml | 200 |
+| Norton Clipper Blade Classic Universal 230mm Turbo | 270 |
+| Daewoo CNX+ Wireless Smartwatch | 550 |
+| Gorilla Crystal Clear Mounting Tape 25mm x 1.5m | 130 |
+
+Pattern: **home decor (mirrors, novelty signs)** cluster the rejections — likely a category/policy
+or duplicate-listing flag rather than price. Re-check each in Jiji → My adverts → Declined for the
+stated reason before re-posting.

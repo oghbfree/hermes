@@ -1,6 +1,6 @@
 # Content Calendar — 2 Real Enterprises & Akoma Robotics
 
-_Last updated: 2026-12-06_
+_Last updated: 2026-12-13_
 
 > Pipeline tracker for the multi-brand content engine. Moves each piece Idea → Draft → Review → Scheduled → Published.
 > This is the **effectiveness layer**: it tracks cadence adherence, what actually went live, and what to repurpose — closing the "we post every day but don't see results" gap.
@@ -39,6 +39,7 @@ _Last updated: 2026-12-06_
 | C-1120 | Sunday 1/11 WA+FB group posts | Group adverts | 11 WA + 4 FB groups | Published | Sun 1/11 | content-output/sunday-groups/2026-11-01/SUNDAY-GROUPS-PASTE-READY.md · 5 stills QC-PASS + 13 SlopMonster CLEAN · merged + delivered for approval |
 | C-1121 | Sunday 29/11 WA+FB group posts | Group adverts | 11 WA + 4 FB groups | Scheduled | Sun 29/11 | content-output/sunday-groups/2026-11-29/SUNDAY-GROUPS-PASTE-READY.md · 5 stills QC-PASS + 13 SlopMonster CLEAN · prices live Jiji ACTIVE 29/11 02:33 · ROTATED vs 22/11 · AWAITING H approval |
 | C-1122 | Sunday 06/12 WA+FB group posts | Group adverts | 11 WA + 4 FB groups | Scheduled | Sun 06/12 | content-output/sunday-groups/2026-12-06/SUNDAY-GROUPS-PASTE-READY.md · 5 stills QC-PASS + 14 SlopMonster CLEAN · prices live Jiji ACTIVE 06/12 02:33 (1,416 live) · ROTATED vs 29/11 · AWAITING H approval |
+| C-1123 | Sunday 13/12 WA+FB group posts | Group adverts | 11 WA + 4 FB groups | Scheduled | Sun 13/12 | content-output/sunday-groups/2026-12-13/SUNDAY-GROUPS-PASTE-READY.md · 5 stills QC-PASS + 5 bodies/9 openers 13 SlopMonster CLEAN · prices live Jiji ACTIVE 13/12 02:33 (1,445 live) · ROTATED vs 06/12 (Bosch GBH 24V/Hitachi 24V SDS/DeWalt XR Combi/Titan Mitre + Stanley blades/level + Gorilla contact/grab/epoxy) · AWAITING H approval |
 | — | (Sunday broadcast/distribution RETIRED 04/10 — replaced by group adverts) | | | | | |
 
 ### Staged (generated, AWAITING H approval to post — nothing posts without H)

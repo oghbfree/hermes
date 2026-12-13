@@ -1,14 +1,14 @@
-# 2Real — Christmas Priority List (re-scan 2026-12-06)
+# 2Real — Christmas Priority List (re-scan 2026-12-13)
 
-_Source: 1416 live Jiji ads scraped 2026-12-05 07:07. Matched by model code + brand/spec + fuzzy + alias map._
+_Source: 1460 live Jiji ads scraped 2026-12-13 05:36. Matched by model code + brand/spec + fuzzy + alias map._
 
 | Verdict | Count |
 |---|---|
-| Confirmed LIVE on Jiji (already posted) | 46 |
-| Ambiguous — needs your eye | 2 |
-| **Genuinely unlisted** | **231** |
+| Confirmed LIVE on Jiji (already posted) | 54 |
+| Ambiguous — needs your eye | 3 |
+| **Genuinely unlisted** | **214** |
 
-**Verifiable profit still unlisted: GH₵ 26,744** (plus 130 items with no COGS recorded)
+**Verifiable profit still unlisted: GH₵ 24,654** (plus 123 items with no COGS recorded)
 
 ## Tier A — unlisted, known COGS, ranked by profit potential (margin × stock)
 
@@ -30,15 +30,15 @@ _Source: 1416 live Jiji ads scraped 2026-12-05 07:07. Matched by model code + br
 | 14 | **CTEC CT1 Sealant Clear** | 200 | 100 | 100 | 5 | 500 |
 | 15 | **Master Plug Outdoor 15m Plug spike** | 700 | 220 | 480 | 1 | 480 |
 | 16 | **JCB PPA Planer** | 650 | 200 | 450 | 1 | 450 |
-| 17 | **Stanley Fatmax V20 18 Volt 4 Amp Fast Charger** | 650 | 200 | 450 | 1 | 450 |
-| 18 | **Frog Tape Delicate Surface 24 Mm X 41 M** | 200 | 60 | 140 | 3 | 420 |
-| 19 | **Gardena 18321 Comfort Shower Hose** | 480 | 70 | 410 | 1 | 410 |
-| 20 | **Gardena Two Channel Water Distributor 8193** | 480 | 80 | 400 | 1 | 400 |
-| 21 | **Hitachi FJ 50VA Jigsaw** | 500 | 100 | 400 | 1 | 400 |
-| 22 | **Master Plug 4 Plug 8m Cable Reel** | 400 | 200 | 200 | 2 | 400 |
-| 23 | **Parkside Rechargeable Battery 20 Volt 2Ah PAP20B1** | 600 | 212 | 388 | 1 | 388 |
-| 24 | **BG Storm weatherproof outdoor socket with Wi-Fi extender** | 500 | 140 | 360 | 1 | 360 |
-| 25 | **Energizer Foldable Hard Case 1100 Lumens Light** | 600 | 240 | 360 | 1 | 360 |
+| 17 | **Frog Tape Delicate Surface 24 Mm X 41 M** | 200 | 60 | 140 | 3 | 420 |
+| 18 | **Gardena 18321 Comfort Shower Hose** | 480 | 70 | 410 | 1 | 410 |
+| 19 | **Gardena Two Channel Water Distributor 8193** | 480 | 80 | 400 | 1 | 400 |
+| 20 | **Hitachi FJ 50VA Jigsaw** | 500 | 100 | 400 | 1 | 400 |
+| 21 | **Master Plug 4 Plug 8m Cable Reel** | 400 | 200 | 200 | 2 | 400 |
+| 22 | **Parkside Rechargeable Battery 20 Volt 2Ah PAP20B1** | 600 | 212 | 388 | 1 | 388 |
+| 23 | **BG Storm weatherproof outdoor socket with Wi-Fi extender** | 500 | 140 | 360 | 1 | 360 |
+| 24 | **Energizer Foldable Hard Case 1100 Lumens Light** | 600 | 240 | 360 | 1 | 360 |
+| 25 | **Empire 20cm Try Square** | 250 | 70 | 180 | 2 | 360 |
 
 ## Tier B — COGS missing, margin NOT verifiable
 
@@ -65,7 +65,7 @@ Price-only ranking. Backfill cost before treating these as priority.
 | Knobs Crystal Clear Silver Detail | 125 | 4 |
 | Spray Paint 500ml Dark Green | 75 | 4 |
 | Textured Flexible Sand | 75 | 4 |
-| Parkside Electric Tacker And Nailer | 450 | 3 |
+| Ingco Bolt Cutter 30" | 420 | 3 |
 
 ## Needs your eye (ambiguous match)
 
@@ -73,6 +73,7 @@ Price-only ranking. Backfill cost before treating these as priority.
 |---|---|---|---|
 | Stanley FatMax Drill Bit Set X14 STA88561 | Stanley Fatmax Drill Bits 31 Pieces [Model STA88540] | 0.747 | difflib(0.75) |
 | Stanley FatMax Drill Bit Set X13 STA88553 | Stanley Fatmax Drill Bits 31 Pieces [Model STA88540] | 0.747 | difflib(0.75) |
+| Yale Euro Profile Cylinder | Yale Platinum 3 Star Euro Double Cylinder Platinum 50-80mm | 0.825 | brand+nouns(0.75) |
 
 ---
 

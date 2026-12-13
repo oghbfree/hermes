@@ -207,3 +207,47 @@ RentGuarantor's "Landlord Default" definition.
 ## VERDICT v4
 **Add 5.10, fix 4.3.1, verify 5.4 → signable.**
 
+---
+
+# RE-REVIEW — DRAFT v5 (12/12/26, tenancy start date)
+
+## ✅ FIXED SINCE v4
+| Item | Status |
+|---|---|
+| **4.3.1** notice route | ✅ now "notify the **Landlord**" — no phantom agent |
+| 4.3.1.3 insurance claim notice | ✅ consistent |
+| 1.8.3 RentGuarantor reference | ✅ names Contract RG-181410 |
+| 5.3 / 5.5 / 5.7 insurance | ✅ building's insurer, no contents policy, unfurnished |
+| 2.3.1.5 Post Tenancy email | ✅ defined |
+| Children / break clause / deposit / signature | ✅ all still correct |
+
+## 🔴 STILL MISSING — CLAUSE 5.10 (third draft running)
+Document runs 5.9(a)-(c) straight into section 6. **No statutory-pack clause.**
+Consequence, restated because it matters today: without EPC + gas safety record + How to Rent
+served, **no valid s.21 can be served**, and RentGuarantor's "Landlord Default" definition
+covers exactly these failures — so the guarantee claim is exposed too.
+
+## 🔴 NEW — WORD "TRACK CHANGES" ARTEFACTS LEFT IN THE TEXT
+Stray `~` characters sit in the body at: **2.3.2.5, 2.3.5, 4.3.15, 4.4.16, 4.4.17**.
+These are Word revision marks that never got accepted. A document handed to a tenant with
+`~supplied via electronic means` reads as a draft. **Accept all changes and re-export.**
+
+## 🟡 UNFURNISHED vs FURNISHED CLAUSES COLLIDE
+The flat is let **unfurnished** (now stated in 5.5), but:
+- **4.6.3** requires the Tenant to return "**linen and blankets, bedding, carpets and curtains**" — there are none.
+- **4.6.4** requires the oven left as per the **inventory**; **4.6.7 / 5.8** assume an **inventory check appointment** exists.
+- **1.5.1** refers to an Inventory "**signed by the Tenant**".
+
+**Does an inventory / schedule of condition actually exist?** If not, delete 4.6.3 and either produce a
+one-page schedule of condition with photos, or strip the inventory references. As drafted, H is
+signing a contract that refers to documents that may not exist — and the deposit deductions in
+1.8.2(c) lean on being able to prove condition at the start.
+
+## 🔴 5.4 — STILL A REPRESENTATION H IS MAKING
+"sole owner ... all necessary consents ... obtained in writing". **Verify the headlease/mortgage
+position allows letting before signing.**
+
+## VERDICT v5
+**Add 5.10 · accept all track changes · resolve the inventory question · verify 5.4.**
+Everything else is sound.
+

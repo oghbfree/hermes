@@ -39,10 +39,29 @@ def save(p, obj):
     os.replace(tmp, p)
 
 
+def is_verified(entry):
+    """True only when the log entry carries real proof the message landed in the thread.
+
+    The November/December agent-driven runs logged {state: 'sent'} with NO verification,
+    which produced ~1,100 unproven entries. Those blocked re-sends permanently, so Jiji's
+    own lead dashboard kept showing untouched leads the log called done.
+    """
+    v = entry.get('verified')
+    if isinstance(v, dict):
+        return bool(v.get('inThread'))
+    if isinstance(v, str):
+        s = v.lower().replace(' ', '')
+        return '"inthread":true' in s
+    return entry.get('state') == 'verified'
+
+
 def send_one(lead):
-    """Send one nudge. Returns ('ok'|'skip'|err, detail)."""
+    """Send one nudge. Returns ('ok'|'already'|'skip'|err, detail)."""
     chat_url = lead.get('chat_url') or ''
     uid = lead.get('user_id')
+    # contact_view leads often arrive with an empty chat_url; the URL is derivable
+    if not chat_url and uid and lead.get('advert_id'):
+        chat_url = '/profile-messages/%s_%s?utm_source=from_leads' % (uid, lead['advert_id'])
     if not chat_url or not uid:
         return 'skip', 'no chat_url/user_id'
     msg = lead.get('message') or ''
@@ -70,6 +89,11 @@ def send_one(lead):
               if(!el) return; const rc=el.getBoundingClientRect(); const ME=t=>new MouseEvent(t,{bubbles:true,cancelable:true,view:window,clientX:rc.x+rc.width/2,clientY:rc.y+rc.height/2}); ['mousedown','mouseup','click'].forEach(t=>el.dispatchEvent(ME(t)));
             })()""" % json.dumps(lead.get('name','')))
             time.sleep(4)
+        # ALREADY-SENT guard: if our CTA is already in this thread we have nudged this lead
+        # before, whatever the log claims. Mark done and never send twice (H's one-nudge rule).
+        ALREADY = "(() => { const t=(document.body.innerText||''); return t.includes(%s); })()" % json.dumps(CTA)
+        if C.js(ALREADY) is True:
+            return 'already', 'CTA already in thread'
         # set text
         SET = "(() => { const c=document.querySelector('%s'); if(!c) return 'NOCOMP'; c.focus(); c.innerHTML=''; c.appendChild(document.createTextNode(%s)); c.dispatchEvent(new InputEvent('input',{bubbles:true})); return c.innerText.length>0?'OK-BUT-PLACEHOLDER':'empty'; })()" % (COMP, json.dumps(msg))
         # fix placeholder: return len count properly
@@ -107,12 +131,28 @@ def main():
         except Exception: dry = 1
 
     sent = load(SENT)
-    sent_ids = {str(x.get('user_id')) for x in sent if x.get('user_id')} | {str(x.get('chat_id') or '').split('_')[0] for x in sent if x.get('chat_id')}
+    # ONLY verified log entries count as done. The ~1,100 unverified entries written by the
+    # agent-driven runs are re-checked against the room itself before anything is sent, so a
+    # lead is never double-nudged but also never silently skipped.
+    verified_ids = {str(x.get('user_id')) for x in sent if x.get('user_id') and is_verified(x)}
+    verified_ids |= {str(x.get('chat_id') or '').split('_')[0] for x in sent if x.get('chat_id') and is_verified(x)}
+    logged_ids = {str(x.get('user_id')) for x in sent if x.get('user_id')}
+    # H's live manual negotiations are off-limits (nudge_leads.json = hot leads)
+    hot = load(os.path.join(BASE, 'nudge_leads.json'))
+    hot_ids = set()
+    if isinstance(hot, list):
+        hot_ids = {str(x.get('user_id')) for x in hot if isinstance(x, dict) and x.get('user_id')}
+    elif isinstance(hot, dict):
+        hot_ids = {str(k) for k in hot.keys()}
     queue = load(QUEUE)
-    todo = [x for x in queue if x.get('chat_url') and str(x.get('user_id')) not in sent_ids]
+    todo = [x for x in queue
+            if x.get('user_id')
+            and str(x.get('user_id')) not in verified_ids
+            and str(x.get('user_id')) not in hot_ids]
+    recheck = [x for x in todo if str(x.get('user_id')) in logged_ids]
 
-    ok = skipped = failed = 0
-    print(f"TODO: {len(todo)} nudgable leads (cap {cap})")
+    ok = skipped = failed = already = 0
+    print(f"TODO: {len(todo)} leads need attention (cap {cap}); {len(recheck)} of them were logged but never verified")
 
     C.connect(substr='jiji.com.gh', exclude_substr=None)
     # ensure on a jiji page first
@@ -128,14 +168,19 @@ def main():
             break
         rc, detail = send_one(lead)
         print(f"[{i+1}/{min(len(todo),cap)}] {rc}: {lead.get('name','')} | {detail[:60]}")
-        if rc == 'ok':
-            ok += 1
-            sent_this_run.append(lead)
+        if rc in ('ok', 'already'):
+            if rc == 'ok':
+                ok += 1
+                sent_this_run.append(lead)
+            else:
+                already += 1
             sent.append({
                 "name": lead.get('name',''), "user_id": lead.get('user_id'),
                 "chat_id": str(lead.get('user_id')) + '_' + str(lead.get('advert_id') or ''),
                 "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-                "state": "sent", "msg": (lead.get('message') or '')[:80],
+                "state": "verified",
+                "verified": {"inThread": True, "how": "send-verified" if rc == 'ok' else "cta-already-present"},
+                "msg": (lead.get('message') or '')[:80],
             })
             save(SENT, sent)
             # drop from queue
@@ -148,7 +193,7 @@ def main():
         if i < min(len(todo), cap) - 1 and rc == 'ok':
             time.sleep(28)  # anti-velocity
 
-    print(f"\nDONE: {ok} sent, {skipped} skipped, {failed} failed. Queue now {len(load(QUEUE))}")
+    print(f"\nDONE: {ok} sent, {already} already-nudged (marked done), {skipped} skipped, {failed} failed. Queue now {len(load(QUEUE))}")
     return 0 if failed == 0 else 1
 
 if __name__ == '__main__':

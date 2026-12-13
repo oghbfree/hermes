@@ -22,15 +22,15 @@
       "schedule_display": "0 19 * * *",
       "repeat": {
         "times": null,
-        "completed": 176
+        "completed": 177
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T00:35:40.116212+01:00",
-      "next_run_at": "2026-12-12T19:00:00+00:00",
-      "last_run_at": "2026-12-12T02:53:10.003681+00:00",
+      "next_run_at": "2026-12-13T19:00:00+00:00",
+      "last_run_at": "2026-12-12T19:47:33.922397+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -44,13 +44,13 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T19:00:00+00:00",
-        "dispatched_at": "2026-12-12T02:49:26.366037+00:00",
-        "lateness_seconds": 28166.4,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-12T19:00:00+00:00",
+        "dispatched_at": "2026-12-12T19:46:24.645378+00:00",
+        "lateness_seconds": 2784.6,
+        "kind": "late"
       },
       "canonical_completions": [
-        "7a82883e376740e48f142cb8f7be6f56"
+        "394af1eb944c40b5804b303e1876f047"
       ],
       "last_failure": {
         "at": "2026-12-02T20:31:48.907669+00:00",
@@ -77,15 +77,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 180
+        "completed": 181
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:37.149115+01:00",
-      "next_run_at": "2026-12-12T09:00:00+00:00",
-      "last_run_at": "2026-12-11T09:01:29.951414+00:00",
+      "next_run_at": "2026-12-13T09:00:00+00:00",
+      "last_run_at": "2026-12-12T09:02:08.884990+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -99,9 +99,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T09:00:00+00:00",
-        "dispatched_at": "2026-12-11T09:00:14.120318+00:00",
-        "lateness_seconds": 14.1,
+        "scheduled_at": "2026-12-12T09:00:00+00:00",
+        "dispatched_at": "2026-12-12T09:00:11.450122+00:00",
+        "lateness_seconds": 11.5,
         "kind": "on_time"
       },
       "last_failure": {
@@ -109,7 +109,7 @@
         "detail": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
       },
       "canonical_completions": [
-        "916c5c073d4d4a038cea753496e3e12f"
+        "1afa74e3996d4b3ab5fe3ae6f7191bb0"
       ],
       "last_delivery_reached_none": null
     },
@@ -187,15 +187,15 @@
       "schedule_display": "4 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 180
+        "completed": 181
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:47.582718+01:00",
-      "next_run_at": "2026-12-12T08:04:00+00:00",
-      "last_run_at": "2026-12-11T08:05:08.438268+00:00",
+      "next_run_at": "2026-12-13T08:04:00+00:00",
+      "last_run_at": "2026-12-12T08:05:31.576940+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -213,9 +213,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T08:04:00+00:00",
-        "dispatched_at": "2026-12-11T08:04:14.050224+00:00",
-        "lateness_seconds": 14.1,
+        "scheduled_at": "2026-12-12T08:04:00+00:00",
+        "dispatched_at": "2026-12-12T08:04:07.710651+00:00",
+        "lateness_seconds": 7.7,
         "kind": "on_time"
       },
       "last_failure": {
@@ -223,7 +223,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "a92ba575076d4c479fca77c07404bc4f"
+        "f8e35ee342324b35996fb6314a5895db"
       ],
       "last_delivery_reached_none": null
     },
@@ -249,15 +249,15 @@
       "schedule_display": "0 13 * * *",
       "repeat": {
         "times": null,
-        "completed": 181
+        "completed": 182
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:49.643232+01:00",
-      "next_run_at": "2026-12-12T13:00:00+00:00",
-      "last_run_at": "2026-12-11T13:21:46.023567+00:00",
+      "next_run_at": "2026-12-13T13:00:00+00:00",
+      "last_run_at": "2026-12-12T13:17:22.428276+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -275,9 +275,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T13:00:00+00:00",
-        "dispatched_at": "2026-12-11T13:19:55.777611+00:00",
-        "lateness_seconds": 1195.8,
+        "scheduled_at": "2026-12-12T13:00:00+00:00",
+        "dispatched_at": "2026-12-12T13:14:22.898444+00:00",
+        "lateness_seconds": 862.9,
         "kind": "late"
       },
       "last_failure": {
@@ -285,7 +285,7 @@
         "detail": "RuntimeError: Operation interrupted: handling API error (APIConnectionError: Connection error.)."
       },
       "canonical_completions": [
-        "ae7a9d572fcb4b21a8bb98d59eae92c8"
+        "ba67dd783e394a9d8d98930343e3832d"
       ],
       "last_delivery_reached_none": null
     },
@@ -311,15 +311,15 @@
       "schedule_display": "0 19 * * *",
       "repeat": {
         "times": null,
-        "completed": 176
+        "completed": 177
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:51.780984+01:00",
-      "next_run_at": "2026-12-12T19:00:00+00:00",
-      "last_run_at": "2026-12-12T02:56:34.230145+00:00",
+      "next_run_at": "2026-12-13T19:00:00+00:00",
+      "last_run_at": "2026-12-12T19:48:21.988809+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -337,17 +337,17 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T19:00:00+00:00",
-        "dispatched_at": "2026-12-12T02:49:26.366037+00:00",
-        "lateness_seconds": 28166.4,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-12T19:00:00+00:00",
+        "dispatched_at": "2026-12-12T19:46:24.645378+00:00",
+        "lateness_seconds": 2784.6,
+        "kind": "late"
       },
       "last_failure": {
         "at": "2026-11-14T19:13:21.299018+00:00",
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "e7868090e8994c21b2f42c8e141fa819"
+        "261fce5d918444cdab3283bea4a5ff96"
       ]
     },
     {
@@ -372,15 +372,15 @@
       "schedule_display": "4 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 179
+        "completed": 180
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:53.848956+01:00",
-      "next_run_at": "2026-12-12T08:04:00+00:00",
-      "last_run_at": "2026-12-11T08:05:04.295112+00:00",
+      "next_run_at": "2026-12-13T08:04:00+00:00",
+      "last_run_at": "2026-12-12T08:05:16.346568+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -398,9 +398,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T08:04:00+00:00",
-        "dispatched_at": "2026-12-11T08:04:14.050224+00:00",
-        "lateness_seconds": 14.1,
+        "scheduled_at": "2026-12-12T08:04:00+00:00",
+        "dispatched_at": "2026-12-12T08:04:07.710651+00:00",
+        "lateness_seconds": 7.7,
         "kind": "on_time"
       },
       "last_failure": {
@@ -408,7 +408,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "4b04b04302f34226bcc289a5b59c2624"
+        "2924bba2ed8f49bcb315d46afa8b5f55"
       ]
     },
     {
@@ -433,15 +433,15 @@
       "schedule_display": "0 13 * * *",
       "repeat": {
         "times": null,
-        "completed": 180
+        "completed": 181
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:55.920483+01:00",
-      "next_run_at": "2026-12-12T13:00:00+00:00",
-      "last_run_at": "2026-12-11T13:22:46.909451+00:00",
+      "next_run_at": "2026-12-13T13:00:00+00:00",
+      "last_run_at": "2026-12-12T13:16:44.051449+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -459,9 +459,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T13:00:00+00:00",
-        "dispatched_at": "2026-12-11T13:19:55.777611+00:00",
-        "lateness_seconds": 1195.8,
+        "scheduled_at": "2026-12-12T13:00:00+00:00",
+        "dispatched_at": "2026-12-12T13:14:22.898444+00:00",
+        "lateness_seconds": 862.9,
         "kind": "late"
       },
       "last_failure": {
@@ -469,7 +469,7 @@
         "detail": "RuntimeError: Operation interrupted: waiting for model response (1784.5s elapsed)."
       },
       "canonical_completions": [
-        "9be83527877340809398dba79305b72d"
+        "bfa39c499192402fb5901c313a09374d"
       ]
     },
     {
@@ -494,15 +494,15 @@
       "schedule_display": "0 19 * * *",
       "repeat": {
         "times": null,
-        "completed": 176
+        "completed": 177
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:58.059275+01:00",
-      "next_run_at": "2026-12-12T19:00:00+00:00",
-      "last_run_at": "2026-12-12T02:54:27.536374+00:00",
+      "next_run_at": "2026-12-13T19:00:00+00:00",
+      "last_run_at": "2026-12-12T19:47:38.144490+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -520,13 +520,13 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T19:00:00+00:00",
-        "dispatched_at": "2026-12-12T02:49:26.366037+00:00",
-        "lateness_seconds": 28166.4,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-12T19:00:00+00:00",
+        "dispatched_at": "2026-12-12T19:46:24.645378+00:00",
+        "lateness_seconds": 2784.6,
+        "kind": "late"
       },
       "canonical_completions": [
-        "92a89d2547a14384ab1a484aa0a6cff1"
+        "967755c3cd3d43b684bec28368ee67f0"
       ],
       "last_failure": {
         "at": "2026-11-14T19:12:57.057153+00:00",
@@ -661,15 +661,15 @@
       "schedule_display": "0 7 * * *",
       "repeat": {
         "times": null,
-        "completed": 320
+        "completed": 321
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:14.542277+01:00",
-      "next_run_at": "2026-12-12T07:00:00+00:00",
-      "last_run_at": "2026-12-11T07:02:36.523234+00:00",
+      "next_run_at": "2026-12-13T07:00:00+00:00",
+      "last_run_at": "2026-12-12T07:03:49.479166+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -683,9 +683,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T07:00:00+00:00",
-        "dispatched_at": "2026-12-11T07:00:13.983299+00:00",
-        "lateness_seconds": 14.0,
+        "scheduled_at": "2026-12-12T07:00:00+00:00",
+        "dispatched_at": "2026-12-12T07:00:40.916906+00:00",
+        "lateness_seconds": 40.9,
         "kind": "on_time"
       },
       "last_failure": {
@@ -693,7 +693,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "856bcdb70fa24c0e8a7f1b6d7f67e42e"
+        "dfcf1ae96b8e4525ae906424bf9222e4"
       ]
     },
     {
@@ -826,15 +826,15 @@
       "schedule_display": "0 6 * * *",
       "repeat": {
         "times": null,
-        "completed": 125
+        "completed": 126
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:22.604845+01:00",
-      "next_run_at": "2026-12-13T06:00:00+00:00",
-      "last_run_at": "2026-12-11T06:07:09.144252+00:00",
+      "next_run_at": "2026-12-14T06:00:00+00:00",
+      "last_run_at": "2026-12-12T06:01:32.785957+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -844,16 +844,16 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-12T06:00:41.119788+00:00",
-        "by": "DESKTOP-25Q3AQC:7824:0950560836cb4f339582e21efe2bc45f"
+        "at": "2026-12-13T06:01:34.213988+00:00",
+        "by": "DESKTOP-25Q3AQC:7824:955e9f07986741e591db8803b7046ede"
       },
       "failure_streak": 0,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-12T06:00:00+00:00",
-        "dispatched_at": "2026-12-12T06:00:40.818360+00:00",
-        "lateness_seconds": 40.8,
+        "scheduled_at": "2026-12-13T06:00:00+00:00",
+        "dispatched_at": "2026-12-13T06:01:26.540175+00:00",
+        "lateness_seconds": 86.5,
         "kind": "on_time"
       },
       "last_failure": {
@@ -861,7 +861,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "79f8a4783a4644d8b12a637dc07c46ab"
+        "dac45fb558b643d9aaf928ce86151890"
       ]
     },
     {
@@ -884,15 +884,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 179
+        "completed": 180
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:26.671069+01:00",
-      "next_run_at": "2026-12-12T08:00:00+00:00",
-      "last_run_at": "2026-12-11T08:03:37.177941+00:00",
+      "next_run_at": "2026-12-13T08:00:00+00:00",
+      "last_run_at": "2026-12-12T08:06:50.609173+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -906,9 +906,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T08:00:00+00:00",
-        "dispatched_at": "2026-12-11T08:00:14.025583+00:00",
-        "lateness_seconds": 14.0,
+        "scheduled_at": "2026-12-12T08:00:00+00:00",
+        "dispatched_at": "2026-12-12T08:04:07.710651+00:00",
+        "lateness_seconds": 247.7,
         "kind": "on_time"
       },
       "last_failure": {
@@ -916,7 +916,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "85d90648e026459f86b19d6c424896a2"
+        "3a7e2175ba094d4692b26cb37bb7fe36"
       ],
       "last_delivery_reached_none": null
     },
@@ -940,41 +940,41 @@
       "schedule_display": "18 10 * * 0,1,2,3,4,5,6",
       "repeat": {
         "times": null,
-        "completed": 152
+        "completed": 153
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:30.748528+01:00",
-      "next_run_at": "2026-12-12T10:18:00+00:00",
-      "last_run_at": "2026-12-11T13:24:33.660955+00:00",
-      "last_status": "ok",
-      "last_error": null,
-      "last_delivery_error": null,
+      "next_run_at": "2026-12-13T10:18:00+00:00",
+      "last_run_at": "2026-12-12T15:05:29.623297+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Operation interrupted: retrying API call after error (retry 1/3).",
+      "last_delivery_error": "live adapter send failed: send_path_degraded; live adapter delivery to telegram:-1003784520976:1 failed: send_path_degraded; delivery error: Telegram send failed: httpx.ConnectError: [Errno 11004] getaddrinfo failed (target telegram:-1003784520976:1); queued text for telegram:-1003784520976:1 for redelivery once the live adapter reconnects",
       "deliver": "origin",
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
       "profile": null,
       "fire_claim": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T10:18:00+00:00",
-        "dispatched_at": "2026-12-11T13:19:55.777611+00:00",
-        "lateness_seconds": 10915.8,
+        "scheduled_at": "2026-12-12T10:18:00+00:00",
+        "dispatched_at": "2026-12-12T13:14:22.898444+00:00",
+        "lateness_seconds": 10582.9,
         "kind": "catch_up"
       },
       "last_failure": {
-        "at": "2026-12-10T16:08:02.100939+00:00",
+        "at": "2026-12-12T15:05:29.623297+00:00",
         "detail": "RuntimeError: Operation interrupted: retrying API call after error (retry 1/3)."
       },
       "canonical_completions": [
-        "e3c9d1595aa94245a34b57ff48c589c4"
+        "5b3df81c5a574c65bef735bdc4383fb9"
       ],
-      "last_delivery_reached_none": null
+      "last_delivery_reached_none": true
     },
     {
       "id": "f21f8326c44b",
@@ -1253,15 +1253,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 178
+        "completed": 179
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T23:07:14.607446+01:00",
-      "next_run_at": "2026-12-12T09:00:00+00:00",
-      "last_run_at": "2026-12-11T09:01:22.152758+00:00",
+      "next_run_at": "2026-12-13T09:00:00+00:00",
+      "last_run_at": "2026-12-12T09:02:00.681476+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1275,9 +1275,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T09:00:00+00:00",
-        "dispatched_at": "2026-12-11T09:00:14.120318+00:00",
-        "lateness_seconds": 14.1,
+        "scheduled_at": "2026-12-12T09:00:00+00:00",
+        "dispatched_at": "2026-12-12T09:00:11.450122+00:00",
+        "lateness_seconds": 11.5,
         "kind": "on_time"
       },
       "last_failure": {
@@ -1285,7 +1285,7 @@
         "detail": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
       },
       "canonical_completions": [
-        "7ab628b1834b4a66bb4daa42c97f5724"
+        "bdbc2c6bce9349ff9d07c21ab4256586"
       ],
       "last_delivery_reached_none": null
     },
@@ -1813,15 +1813,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 141
+        "completed": 142
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-18T04:12:38.493477+01:00",
-      "next_run_at": "2026-12-12T08:00:00+00:00",
-      "last_run_at": "2026-12-11T08:07:47.401207+00:00",
+      "next_run_at": "2026-12-13T08:00:00+00:00",
+      "last_run_at": "2026-12-12T08:04:26.252939+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1838,9 +1838,9 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T08:00:00+00:00",
-        "dispatched_at": "2026-12-11T08:00:14.025583+00:00",
-        "lateness_seconds": 14.0,
+        "scheduled_at": "2026-12-12T08:00:00+00:00",
+        "dispatched_at": "2026-12-12T08:04:07.710651+00:00",
+        "lateness_seconds": 247.7,
         "kind": "on_time"
       },
       "last_failure": {
@@ -1848,7 +1848,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "6572a67a7b38476b941a7f5d767d601c"
+        "23ffb526389c413b8adbb46f826a2a93"
       ],
       "last_delivery_reached_none": null
     },
@@ -2142,15 +2142,15 @@
       "schedule_display": "30 2 * * 1",
       "repeat": {
         "times": null,
-        "completed": 24
+        "completed": 25
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-14T05:00:44.453903+00:00",
-      "next_run_at": "2026-12-13T02:30:00+00:00",
-      "last_run_at": "2026-12-09T02:33:02.426333+00:00",
+      "next_run_at": "2026-12-16T02:30:00+00:00",
+      "last_run_at": "2026-12-13T02:33:23.565640+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2163,9 +2163,9 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-09T02:30:00+00:00",
-        "dispatched_at": "2026-12-09T02:30:23.137994+00:00",
-        "lateness_seconds": 23.1,
+        "scheduled_at": "2026-12-13T02:30:00+00:00",
+        "dispatched_at": "2026-12-13T02:30:47.639656+00:00",
+        "lateness_seconds": 47.6,
         "kind": "on_time"
       }
     },
@@ -2194,15 +2194,15 @@
       "schedule_display": "5 22 * * *",
       "repeat": {
         "times": null,
-        "completed": 116
+        "completed": 117
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-17T20:00:34.809937+00:00",
-      "next_run_at": "2026-12-12T22:05:00+00:00",
-      "last_run_at": "2026-12-12T02:57:21.830517+00:00",
+      "next_run_at": "2026-12-13T22:05:00+00:00",
+      "last_run_at": "2026-12-12T22:12:36.895014+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2213,13 +2213,13 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T22:05:00+00:00",
-        "dispatched_at": "2026-12-12T02:49:26.366037+00:00",
-        "lateness_seconds": 17066.4,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-12T22:05:00+00:00",
+        "dispatched_at": "2026-12-12T22:05:48.659148+00:00",
+        "lateness_seconds": 48.7,
+        "kind": "on_time"
       },
       "canonical_completions": [
-        "141c94de21db4ad2a005e7df9c690030"
+        "2f7ddb4dd94b46f6ba2cad1cbaf11a65"
       ]
     },
     {
@@ -2417,15 +2417,15 @@
       "schedule_display": "0 3 * * 1",
       "repeat": {
         "times": null,
-        "completed": 12
+        "completed": 13
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T17:31:51.704778+00:00",
-      "next_run_at": "2026-12-13T03:00:00+00:00",
-      "last_run_at": "2026-12-06T03:01:54.532911+00:00",
+      "next_run_at": "2026-12-20T03:00:00+00:00",
+      "last_run_at": "2026-12-13T03:02:06.288433+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2436,20 +2436,20 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T03:00:00+00:00",
-        "dispatched_at": "2026-12-06T03:00:53.478668+00:00",
-        "lateness_seconds": 53.5,
+        "scheduled_at": "2026-12-13T03:00:00+00:00",
+        "dispatched_at": "2026-12-13T03:00:47.700165+00:00",
+        "lateness_seconds": 47.7,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "d428e13bb38041f5b153a5b99f309edf"
+        "0a95ef6d1a734653baf24b3d5ab3419a"
       ]
     },
     {
       "id": "5128ceaa2c09",
       "name": "2Real - FB Marketplace Batch Poster",
-      "prompt": "2Real FB Marketplace poster. POST UP TO 8 NEW LISTINGS PER RUN (max, RAMPED re-entry after FB review lifted 01/11/26 — do NOT exceed 8)\n\n## HARD DAILY CEILING — 8 listings/day, posted in BURSTS OF 3 MAX (ramped; preservation doctrine — do NOT exceed)\n- **8 listings/day TOTAL, and never more than 3 in one burst.** This is a ceiling, not a target. After a Marketplace review for 'deception', FB watches the account closely — a rapid burst is exactly what reads as a bot. Correct shape: 3, pause 4-8 min, 3, pause 4-8 min, then a final 2. Do not exceed 8 no matter how many runs fire.\n- **Enforce with a daily counter:** `C:\\Users\\User\\.hermes\\workspace\\Vault\\business\\2real\\fb-marketplace\\fb_daily_count_<YYYYMMDD>.json` — contains `{\"posted\": N}` for today.\n  - **At run start:** read the counter. If today total >= 8 → **post 0, stop, report \"daily ceiling hit\".**\n  - **Each run posts at most (8 − already-posted-today) items, in bursts of 3 with a 4-8 minute pause between bursts.** Never more.\n  - **After each successful post:** increment the counter and save (same file). Verify on disk.\n- **Ban safety over speed. 8/day is the max you may ever post on FB Marketplace, in bursts of 3.**\n — History: 15/day (17 Oct 26) → 5/day after the 'deception' review (H directive 27/11/26) → **8/day (H directive 05/12/26)**.\n  RAMP HOLD: stay at 8/day for 14 days (until 19/12/26) before any further raise. Abort the raise immediately and drop back to 5\n  if ANY of these appear: a Marketplace warning or policy notice, a removed/rejected listing, a 'restricted' banner, a post that\n  silently fails to publish, or fewer than 2 buyer messages across the ramp window. Report any of these at the top of the run summary.\n\n## Context\n- Playbook (read first): C:\\Users\\User\\.hermes\\workspace\\Vault\\business\\2real\\2real-agent\\FB_MARKETPLACE_PLAYBOOK.md — especially the ANTI-BAN HARDENING section (12 Oct 26).\n- Package dir: C:\\Users\\User\\.hermes\\workspace\\Vault\\business\\2real\\2real-agent\\channel_upload_package\n  - next50.json = queue (jiji_id, title, price) | fb_posted.json = posted IDs | photos\\{jiji_id}.jpg\n  - fb_post_lib.py = tested posting library (exec it in browser session 'jiji-shop'). It now includes: make_desc(title) for anti-ban text variation, vary_photo(src,dst) for photo hash variation, open_category() for the new FB combobox flow, and post_one().\n  - fb_desc_fixed.json = first10 IDs whose \\n descriptions were handled\n\n## FB PROFILE\nPosts MUST appear on the **Oman Ghan Herbert-blankson** profile. The 'jiji-shop' browser session is logged into it — do NOT switch portfolios or business accounts.\n\n## DEDUP SOURCE OF TRUTH (single registry — NEVER re-scan, NEVER re-verify)\n- The canonical dedup memory is `Vault/business/2real/2real-agent/channel_posted_master.json`\n  (= CHANNEL_POSTED_REGISTRY.md in Obsidian) + the `channel_dedup.py` helper.\n- Before posting any item, check `Registry().is_fb_posted(jid)` / `posted_anywhere(jid)`.\n  SKIP any ID present on EITHER channel. Do NOT re-scan the live FB page for this.\n- After EVERY successful PUBLISH, call `Registry().mark_fb_posted(jid)` so the memory\n  updates immediately. The registry IS the record — no separate audit needed.\n\n## DUPLICATE-PREVENTION (H: \"avoid at all costs\" — highest priority)\n- NEVER post an item whose jiji_id is already in fb_posted.json. The queue is now\n  pre-filtered at promote time, but re-check at post time: skip any posted ID and\n  move to the next unposted item. Item 1 of a batch must NEVER be a repeat.\n- One listing per product — a product already on FB (even under a different jiji_id)\n  must not be re-posted. If unsure, check fb_posted.json first.\n\n## TITLE KEYWORDS (FB search visibility)\n- Enrich the listing TITLE with high-search keywords so FB Marketplace search finds it.\n  FB rewards detail + relevant keywords. Format: `[Brand] [Product] [Key spec] — [UK Imported, Quality Checked]`\n  (per the FB playbook). Add the most-searched terms buyers use (brand, product type,\n  key spec, use-case) — but keep the title natural and under FB's length limit.\n- Do NOT change the price. Do NOT invent specs that aren't real. Only add keywords that\n  genuinely describe the item (from the researched specs / Jiji details).\n- Example: `Bosch PST 650 Jigsaw 500W — UK Imported, Quality Checked` (not just `Bosch Jigsaw`).\n\n## ACCURATE CONDITION + DETAILED DESCRIPTION (H's requirements)\n- CONDITION: Before posting, look up the item in `jiji_listings_full.json` (source of\n  truth). If the title/details signal USED (used, second hand, pre-owned, refurbished,\n  brand user, tested working, read description), set FB Condition = **Used**. Otherwise\n  New. Do NOT default everything to New — some items are used.\n- DESCRIPTION: build from RESEARCH + Jiji details. For each item, do a quick\n  web_search (e.g. \"<product name> specifications\") to pull the KEY specs/features\n  (power, capacity, size, material, key selling points). Combine the researched specs\n  with the Jiji listing `details` first-sentence. Keep the spec portion concise\n  (under ~120 characters). Then the payment/pickup closer.\n  fb_post_lib.make_desc(title, details, condition) accepts the researched spec text\n  as `details` — pass the researched specs + the Jiji details + detected condition.\n  If web research is unavailable, fall back to the Jiji details alone.\n\n## STEP 1 — Post up to five listings (BATCH MODE — one session)\nPick up to 8 items in next50.json that are NOT in fb_posted.json. Post them in bursts of 3 (pauses between), reusing ONE CDP browser session (far faster than reconnect-per-item):\n\ncd /c/Users/User/.hermes/workspace/Vault/business/2real/2real-agent/channel_upload_package && /c/Users/User/AppData/Local/Programs/Python/Python314/python.exe fb_post_run.py <jid1> <jid2> <jid3> <jid4> <jid5>\n\n- Sleep 45-60s BETWEEN listings (reduced from 120-180s; still safely anti-velocity).\n- The runner already: builds desc from researched/Jiji specs + accurate condition, micro-varies the photo (_v), sets category, checks the unified dedup registry, marks fb_posted + the master registry after each PUBLISHED.\n- If one item fails twice, the runner skips it; if two in a row fail, END THE RUN (possible FB flow change or flag — do not force).\n- Use CDP DOM.setFileInputFiles for the photo if base64 JS injection errors ('chunk is longer than limit').\n\n## STEP 1.5 — RENEW / REFRESH CHECK (added 22/10/26 — verified against live FB)\nRun the renewal audit as part of the same run (one CDP session, AFTER posting):\n`cd /c/Users/User/.hermes/workspace/Vault/business/2real/2real-agent/channel_upload_package && /c/Users/User/AppData/Local/Programs/Python/Python314/python.exe fb_check_renewals.py`\n- **FB Marketplace reality (verified 22/10/26):** there is NO manual \"Renew\" button for ACTIVE listings — FB keeps them live and auto-refreshes. \"More options\" on a card = Mark as sold/pending, Share, Delete only.\n- The script: walks the selling page, counts Active/Expired/Inactive/Paused, and clicks **Renew/Sell-again ONLY on genuinely EXPIRED listings** (capped at 5/run, 8s between clicks, anti-ban).\n- Report in the run summary: `<N> active, <M> expired renewed (or 0 — nothing to renew)`. If the script reports 0 renew-able, that is the correct, healthy result.\n- **Do NOT auto-edit active listings to fake a refresh** — editing at volume risks the 15/day ceiling + ban. If H wants a recency boost on specific stale items, propose them (STEP 3 style), never auto-edit.\n- If the browser/session isn't available, note it and continue (posting is the priority; renewal is best-effort).\n\n\n## STEP 2.5 — SHARE NEW LISTINGS TO BUY/SELL GROUPS (added 22/10/26)\nAfter ANY listing publishes successfully (STEP 1 rc=PUBLISHED), fb_post_run.py\nautomatically shares that exact listing into H's buy/sell groups:\n**GHANA MARKET PLACE** and **ACCRA BUY AND SELL** (public groups H joined; names\nverified in the live FB group picker 22/10/26).\nMechanism: fb_share_groups.py opens the fresh listing -> Share -> Group ->\nsearch exact group name -> click row -> Share now. Failure-tolerant: if a group\nshare fails, the Marketplace listing itself is already live and STAYS live; log\nthe skip and continue (NEVER fail the run, NEVER undo the publish).\nSafety gate: group sharing only fires when the runner env has FB_SHARE_GROUPS=1\n(the flag is set in the runner env; do NOT flip it unless H confirms).\nAnti-ban: one share at a time, 8s between groups, sequential not parallel.\n\n\n## STEP 2 — Handle buyer messages + nudge quiet buyers\nRead the FB Marketplace inbox (in the `jiji-shop` session).\n- For each NEW buyer message: reply with the item's Jiji-truth price/stock + payment terms (no credit),\n  end with CTA 0204252252. Record the thread via `fb_sales_ops.BuyerThreads().upsert(...)`.\n- Revive quiet threads: `BuyerThreads().due_for_nudge()` returns threads where WE spoke last and the\n  buyer went silent past the window (24h first / 72h second, max 2). Send `nudge_text(t, n)` and call\n  `mark_nudged(id)`. NEVER offer a discount in a nudge (H approves discounts).\n- If the inbox can't be read this run, note it and continue (don't block posting).\n\n## STEP 3 — Slow-item price drops (PROPOSE only — H approves)\nRead `FB_LISTING_PERFORMANCE.json`; register each posted listing (register(jiji_id,title,price)).\n`PriceDrops().slow_candidates()` lists unsold listings >14 days with low engagement and proposes -10%.\nDELIVER these as PROPOSALS to H — do NOT change any price. Only after H replies \"approved\" does the\nprice change (update Jiji FIRST, then FB — one price everywhere). Business rule: no discounts without H.\n\n## STEP 4 — Bundle line + cross-sell\n- Append a \"Pairs well with…\" bundle line to new listings using\n  `fb_sales_ops.recommend_bundles(title)` (or offer it as a follow-up in buyer chat).\n- Cross-sell: `cross_sell_targets(category)` returns best-fit FB groups (cap 2/run). Post to APPROVED\n  groups only — a NEW group needs H approval first.\n\n## STEP 5 — Report (short)\n- X posted, Y remaining, Z buyer msgs answered, N nudges sent, price-drop proposals (list), bundles/cross-sells.\n- When remaining = 0: say QUEUE COMPLETE.\n\n## Rules\n- Never change prices — they come from next50.json exactly (price DROPS are proposals H approves).\n- One listing per product — never re-post an ID already in fb_posted.json (exception: only when H orders a re-list).\n- New FB group posting + any discount = H approval required.\n- Read `FB_SALES_OPS_PLAYBOOK.md` alongside `FB_MARKETPLACE_PLAYBOOK.md`.\n- If Meta flags/locks the account, STOP immediately and report to H.\n\n## CONDITION RULE (mandatory since 17/10/26 — misrepresentation risk)\nEvery queue item now carries a 'condition' field ('NEW' or 'USED'). When posting:\n- FB Marketplace: set the Condition dropdown to EXACTLY the item's 'condition' value ('Used' or 'New'). Never default to New.\n- Description line: USED items get 'UK Pre-Owned, Tested Working' (or 'For parts/repair' where title says so); NEW items get 'Brand New, Sealed'.\n- WhatsApp catalog: NEW items titled normally; USED items include 'UK Used' or 'Pre-owned' in title/description honestly.\n- If a queue item lacks the 'condition' field, classify by title: explicit 'brand new/sealed' = NEW; explicit 'pre-owned/used/for parts/bare unit/vintage/untested' = USED; sealed consumables (sprays, tapes, blades, batteries, LEGO) = NEW; EVERYTHING ELSE = USED (H buys at auction ~1/3 UK retail — default used, never guess new). Never post an unclassified item.\n\n## AI-TELL LINTER (mandatory since 19/10/26 — every description)\nBefore posting ANY listing/catalogue text, run it through SlopMonster's AI-tell linter:\n`python content_tool.py slopcheck '<description text>'` (sat-nav profile launcher → SlopMonster).\n- If it returns 5/5 CLEAN (exit 0): post as-is.\n- If it returns <5/5 (exit 1, AI-tells flagged): REWRITE to remove the tells\n  (kill 'delve/seamless/revolutionary', 'not just X but Y', rule-of-three rhythms,\n  stacked em-dashes, invented stats), make it concrete and human (e.g. \"UK Imported,\n  tested working\" + a specific spec), then re-check until 5/5.\nNEVER ship AI-sounding copy — it kills trust and conversions on Jiji/FB/WhatsApp.",
+      "prompt": "2Real FB Marketplace poster. POST UP TO 8 NEW LISTINGS PER RUN, TWO RUNS PER DAY (10:00 and 16:00) = 16/day max (RAMPED; do NOT exceed 8 in any single run)\n\n## HARD DAILY CEILING — 16 listings/day across TWO runs (max 8 per run), posted in BURSTS OF 3 MAX (ramped; preservation doctrine — do NOT exceed)\n- **16 listings/day TOTAL, split as two runs of at most 8 each, and never more than 3 in one burst.** This is a ceiling, not a target. After a Marketplace review for 'deception', FB watches the account closely — a rapid burst is exactly what reads as a bot. Correct shape in EACH run: 3, pause 4-8 min, 3, pause 4-8 min, then a final 2. Keep the two runs separated by the scheduled hours — never drag the second run forward to catch up on a missed one. Do not exceed 16/day no matter how many runs fire.\n- **Enforce with a daily counter:** `C:\\Users\\User\\.hermes\\workspace\\Vault\\business\\2real\\fb-marketplace\\fb_daily_count_<YYYYMMDD>.json` — contains `{\"posted\": N}` for today.\n  - **At run start:** read the counter. If today total >= 16 → **post 0, stop, report \"daily ceiling hit\".**\n  - **Each run posts at most min(8, 16 − already-posted-today) items, in bursts of 3 with a 4-8 minute pause between bursts.** Never more. A run starting with 8 already posted today posts 8 more; one starting with 12 posts 4.\n  - **After each successful post:** increment the counter and save (same file). Verify on disk.\n- **Ban safety over speed. 16/day maximum across two runs, 8 per run maximum, in bursts of 3.**\n — History: 15/day (17 Oct 26) → 5/day after the 'deception' review (H directive 27/11/26) → 8/day (H directive 05/12/26) → **16/day via two runs of 8 (H directive 13/12/26)**.\n  RAMP HOLD: stay at 16/day for 14 days (until 27/12/26) before any further raise. 8 → 16 is a clean DOUBLING of the daily ceiling, so treat it as spike risk, not a new baseline. Abort the raise immediately and drop back to 8\n  if ANY of these appear: a Marketplace warning or policy notice, a removed/rejected listing, a 'restricted' banner, a post that\n  silently fails to publish, or fewer than 2 buyer messages across the ramp window. Report any of these at the top of the run summary.\n\n## Context\n- Playbook (read first): C:\\Users\\User\\.hermes\\workspace\\Vault\\business\\2real\\2real-agent\\FB_MARKETPLACE_PLAYBOOK.md — especially the ANTI-BAN HARDENING section (12 Oct 26).\n- Package dir: C:\\Users\\User\\.hermes\\workspace\\Vault\\business\\2real\\2real-agent\\channel_upload_package\n  - next50.json = queue (jiji_id, title, price) | fb_posted.json = posted IDs | photos\\{jiji_id}.jpg\n  - fb_post_lib.py = tested posting library (exec it in browser session 'jiji-shop'). It now includes: make_desc(title) for anti-ban text variation, vary_photo(src,dst) for photo hash variation, open_category() for the new FB combobox flow, and post_one().\n  - fb_desc_fixed.json = first10 IDs whose \\n descriptions were handled\n\n## FB PROFILE\nPosts MUST appear on the **Oman Ghan Herbert-blankson** profile. The 'jiji-shop' browser session is logged into it — do NOT switch portfolios or business accounts.\n\n## DEDUP SOURCE OF TRUTH (single registry — NEVER re-scan, NEVER re-verify)\n- The canonical dedup memory is `Vault/business/2real/2real-agent/channel_posted_master.json`\n  (= CHANNEL_POSTED_REGISTRY.md in Obsidian) + the `channel_dedup.py` helper.\n- Before posting any item, check `Registry().is_fb_posted(jid)` / `posted_anywhere(jid)`.\n  SKIP any ID present on EITHER channel. Do NOT re-scan the live FB page for this.\n- After EVERY successful PUBLISH, call `Registry().mark_fb_posted(jid)` so the memory\n  updates immediately. The registry IS the record — no separate audit needed.\n\n## DUPLICATE-PREVENTION (H: \"avoid at all costs\" — highest priority)\n- NEVER post an item whose jiji_id is already in fb_posted.json. The queue is now\n  pre-filtered at promote time, but re-check at post time: skip any posted ID and\n  move to the next unposted item. Item 1 of a batch must NEVER be a repeat.\n- One listing per product — a product already on FB (even under a different jiji_id)\n  must not be re-posted. If unsure, check fb_posted.json first.\n\n## TITLE KEYWORDS (FB search visibility)\n- Enrich the listing TITLE with high-search keywords so FB Marketplace search finds it.\n  FB rewards detail + relevant keywords. Format: `[Brand] [Product] [Key spec] — [UK Imported, Quality Checked]`\n  (per the FB playbook). Add the most-searched terms buyers use (brand, product type,\n  key spec, use-case) — but keep the title natural and under FB's length limit.\n- Do NOT change the price. Do NOT invent specs that aren't real. Only add keywords that\n  genuinely describe the item (from the researched specs / Jiji details).\n- Example: `Bosch PST 650 Jigsaw 500W — UK Imported, Quality Checked` (not just `Bosch Jigsaw`).\n\n## ACCURATE CONDITION + DETAILED DESCRIPTION (H's requirements)\n- CONDITION: Before posting, look up the item in `jiji_listings_full.json` (source of\n  truth). If the title/details signal USED (used, second hand, pre-owned, refurbished,\n  brand user, tested working, read description), set FB Condition = **Used**. Otherwise\n  New. Do NOT default everything to New — some items are used.\n- DESCRIPTION: build from RESEARCH + Jiji details. For each item, do a quick\n  web_search (e.g. \"<product name> specifications\") to pull the KEY specs/features\n  (power, capacity, size, material, key selling points). Combine the researched specs\n  with the Jiji listing `details` first-sentence. Keep the spec portion concise\n  (under ~120 characters). Then the payment/pickup closer.\n  fb_post_lib.make_desc(title, details, condition) accepts the researched spec text\n  as `details` — pass the researched specs + the Jiji details + detected condition.\n  If web research is unavailable, fall back to the Jiji details alone.\n\n## STEP 1 — Post up to eight listings (BATCH MODE — one session)\nPick up to 8 items in next50.json that are NOT in fb_posted.json. Post them in bursts of 3 (pauses between), reusing ONE CDP browser session (far faster than reconnect-per-item):\n\ncd /c/Users/User/.hermes/workspace/Vault/business/2real/2real-agent/channel_upload_package && /c/Users/User/AppData/Local/Programs/Python/Python314/python.exe fb_post_run.py <jid1> <jid2> <jid3> <jid4> <jid5>\n\n- Sleep 45-60s BETWEEN listings (reduced from 120-180s; still safely anti-velocity).\n- The runner already: builds desc from researched/Jiji specs + accurate condition, micro-varies the photo (_v), sets category, checks the unified dedup registry, marks fb_posted + the master registry after each PUBLISHED.\n- If one item fails twice, the runner skips it; if two in a row fail, END THE RUN (possible FB flow change or flag — do not force).\n- Use CDP DOM.setFileInputFiles for the photo if base64 JS injection errors ('chunk is longer than limit').\n\n## STEP 1.5 — RENEW / REFRESH CHECK (added 22/10/26 — verified against live FB)\nRun the renewal audit as part of the same run (one CDP session, AFTER posting):\n`cd /c/Users/User/.hermes/workspace/Vault/business/2real/2real-agent/channel_upload_package && /c/Users/User/AppData/Local/Programs/Python/Python314/python.exe fb_check_renewals.py`\n- **FB Marketplace reality (verified 22/10/26):** there is NO manual \"Renew\" button for ACTIVE listings — FB keeps them live and auto-refreshes. \"More options\" on a card = Mark as sold/pending, Share, Delete only.\n- The script: walks the selling page, counts Active/Expired/Inactive/Paused, and clicks **Renew/Sell-again ONLY on genuinely EXPIRED listings** (capped at 5/run, 8s between clicks, anti-ban).\n- Report in the run summary: `<N> active, <M> expired renewed (or 0 — nothing to renew)`. If the script reports 0 renew-able, that is the correct, healthy result.\n- **Do NOT auto-edit active listings to fake a refresh** — editing at volume risks the 15/day ceiling + ban. If H wants a recency boost on specific stale items, propose them (STEP 3 style), never auto-edit.\n- If the browser/session isn't available, note it and continue (posting is the priority; renewal is best-effort).\n\n\n## STEP 2.5 — SHARE NEW LISTINGS TO BUY/SELL GROUPS (added 22/10/26)\nAfter ANY listing publishes successfully (STEP 1 rc=PUBLISHED), fb_post_run.py\nautomatically shares that exact listing into H's buy/sell groups:\n**GHANA MARKET PLACE** and **ACCRA BUY AND SELL** (public groups H joined; names\nverified in the live FB group picker 22/10/26).\nMechanism: fb_share_groups.py opens the fresh listing -> Share -> Group ->\nsearch exact group name -> click row -> Share now. Failure-tolerant: if a group\nshare fails, the Marketplace listing itself is already live and STAYS live; log\nthe skip and continue (NEVER fail the run, NEVER undo the publish).\nSafety gate: group sharing only fires when the runner env has FB_SHARE_GROUPS=1\n(the flag is set in the runner env; do NOT flip it unless H confirms).\nAnti-ban: one share at a time, 8s between groups, sequential not parallel.\n\n\n## STEP 2 — Handle buyer messages + nudge quiet buyers\nRead the FB Marketplace inbox (in the `jiji-shop` session).\n- For each NEW buyer message: reply with the item's Jiji-truth price/stock + payment terms (no credit),\n  end with CTA 0204252252. Record the thread via `fb_sales_ops.BuyerThreads().upsert(...)`.\n- Revive quiet threads: `BuyerThreads().due_for_nudge()` returns threads where WE spoke last and the\n  buyer went silent past the window (24h first / 72h second, max 2). Send `nudge_text(t, n)` and call\n  `mark_nudged(id)`. NEVER offer a discount in a nudge (H approves discounts).\n- If the inbox can't be read this run, note it and continue (don't block posting).\n\n## STEP 3 — Slow-item price drops (PROPOSE only — H approves)\nRead `FB_LISTING_PERFORMANCE.json`; register each posted listing (register(jiji_id,title,price)).\n`PriceDrops().slow_candidates()` lists unsold listings >14 days with low engagement and proposes -10%.\nDELIVER these as PROPOSALS to H — do NOT change any price. Only after H replies \"approved\" does the\nprice change (update Jiji FIRST, then FB — one price everywhere). Business rule: no discounts without H.\n\n## STEP 4 — Bundle line + cross-sell\n- Append a \"Pairs well with…\" bundle line to new listings using\n  `fb_sales_ops.recommend_bundles(title)` (or offer it as a follow-up in buyer chat).\n- Cross-sell: `cross_sell_targets(category)` returns best-fit FB groups (cap 2/run). Post to APPROVED\n  groups only — a NEW group needs H approval first.\n\n## STEP 5 — Report (short)\n- X posted, Y remaining, Z buyer msgs answered, N nudges sent, price-drop proposals (list), bundles/cross-sells.\n- When remaining = 0: say QUEUE COMPLETE.\n\n## Rules\n- Never change prices — they come from next50.json exactly (price DROPS are proposals H approves).\n- One listing per product — never re-post an ID already in fb_posted.json (exception: only when H orders a re-list).\n- New FB group posting + any discount = H approval required.\n- Read `FB_SALES_OPS_PLAYBOOK.md` alongside `FB_MARKETPLACE_PLAYBOOK.md`.\n- If Meta flags/locks the account, STOP immediately and report to H.\n\n## CONDITION RULE (mandatory since 17/10/26 — misrepresentation risk)\nEvery queue item now carries a 'condition' field ('NEW' or 'USED'). When posting:\n- FB Marketplace: set the Condition dropdown to EXACTLY the item's 'condition' value ('Used' or 'New'). Never default to New.\n- Description line: USED items get 'UK Pre-Owned, Tested Working' (or 'For parts/repair' where title says so); NEW items get 'Brand New, Sealed'.\n- WhatsApp catalog: NEW items titled normally; USED items include 'UK Used' or 'Pre-owned' in title/description honestly.\n- If a queue item lacks the 'condition' field, classify by title: explicit 'brand new/sealed' = NEW; explicit 'pre-owned/used/for parts/bare unit/vintage/untested' = USED; sealed consumables (sprays, tapes, blades, batteries, LEGO) = NEW; EVERYTHING ELSE = USED (H buys at auction ~1/3 UK retail — default used, never guess new). Never post an unclassified item.\n\n## AI-TELL LINTER (mandatory since 19/10/26 — every description)\nBefore posting ANY listing/catalogue text, run it through SlopMonster's AI-tell linter:\n`python content_tool.py slopcheck '<description text>'` (sat-nav profile launcher → SlopMonster).\n- If it returns 5/5 CLEAN (exit 0): post as-is.\n- If it returns <5/5 (exit 1, AI-tells flagged): REWRITE to remove the tells\n  (kill 'delve/seamless/revolutionary', 'not just X but Y', rule-of-three rhythms,\n  stacked em-dashes, invented stats), make it concrete and human (e.g. \"UK Imported,\n  tested working\" + a specific spec), then re-check until 5/5.\nNEVER ship AI-sounding copy — it kills trust and conversions on Jiji/FB/WhatsApp.",
       "skills": [],
       "skill": null,
       "model": "deepseek/deepseek-v4-flash-0731",
@@ -2463,21 +2463,21 @@
       "context_from": null,
       "schedule": {
         "kind": "cron",
-        "expr": "0 10 * * *",
-        "display": "0 10 * * *"
+        "expr": "0 10,16 * * *",
+        "display": "0 10,16 * * *"
       },
-      "schedule_display": "0 10 * * *",
+      "schedule_display": "0 10,16 * * *",
       "repeat": {
         "times": null,
-        "completed": 233
+        "completed": 234
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-29T20:22:28.049585+00:00",
-      "next_run_at": "2026-12-12T10:00:00+00:00",
-      "last_run_at": "2026-12-12T03:38:33.163299+00:00",
+      "next_run_at": "2026-12-13T10:00:00+00:00",
+      "last_run_at": "2026-12-13T04:42:55.416952+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2488,18 +2488,18 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T10:00:00+00:00",
-        "dispatched_at": "2026-12-11T10:00:32.105902+00:00",
-        "lateness_seconds": 32.1,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-12T10:00:00+00:00",
+        "dispatched_at": "2026-12-12T13:14:22.898444+00:00",
+        "lateness_seconds": 11662.9,
+        "kind": "catch_up"
       },
       "fire_claim": null,
       "last_failure": {
-        "at": "2026-12-12T02:48:57.299324+00:00",
-        "detail": "RuntimeError: Operation interrupted: retrying API call after error (retry 2/3)."
+        "at": "2026-12-12T15:05:31.750334+00:00",
+        "detail": "RuntimeError: Operation interrupted: handling API error (APIConnectionError: Connection error.)."
       },
       "canonical_completions": [
-        "1ea529051931443d913a478bd1c96aee"
+        "7b07e6cdc7124e6cbf419bff77ce94b1"
       ],
       "provider_snapshot": "openrouter",
       "model_snapshot": "deepseek/deepseek-v4-flash",
@@ -2530,15 +2530,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 101
+        "completed": 102
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-12T03:45:58.527173+00:00",
-      "next_run_at": "2026-12-12T09:00:00+00:00",
-      "last_run_at": "2026-12-12T04:25:53.997491+00:00",
+      "next_run_at": "2026-12-13T09:00:00+00:00",
+      "last_run_at": "2026-12-13T05:36:36.496402+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2548,27 +2548,31 @@
       "origin": null,
       "enabled_toolsets": null,
       "workdir": null,
-      "fire_claim": null,
+      "fire_claim": {
+        "at": "2026-12-13T06:02:01.917388+00:00",
+        "by": "DESKTOP-25Q3AQC:7824:ac4663c638fa445ea4ed42072f59c18a",
+        "extra_slot": "2026-12-13T09:00:00+00:00"
+      },
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T09:00:00+00:00",
-        "dispatched_at": "2026-12-11T09:00:14.120318+00:00",
-        "lateness_seconds": 14.1,
+        "scheduled_at": "2026-12-12T09:00:00+00:00",
+        "dispatched_at": "2026-12-12T09:00:11.450122+00:00",
+        "lateness_seconds": 11.5,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-11T18:30:40.195481+00:00",
-        "detail": "TimeoutError: Cron job '2Real - WhatsApp Catalogue Poster' idle for 3402s (limit 600s) — last activity: waiting for provider response (streaming)"
+        "at": "2026-12-12T13:14:16.430673+00:00",
+        "detail": "TimeoutError: Cron job '2Real - WhatsApp Catalogue Poster' idle for 13921s (limit 600s) — last activity: turn end logged"
       },
       "canonical_completions": [
-        "80eada507be94465b2f1fbe2a2950b86"
+        "160f8c6d53c14b298fec36c9af09e18e"
       ],
       "provider_snapshot": "openrouter",
       "model_snapshot": "deepseek/deepseek-v4-flash"
     },
     {
       "id": "0c0f87b59450",
-      "name": "2Real - Jiji Lead Nudger (20/run)",
-      "prompt": "2Real Jiji Lead Nudge - daily batch (harvest + send up to 50). You are H's Jiji lead-nudging agent for the 2 Real Enterprises seller account. Runs ONCE a day, 50 nudges max.\n\nTASK each run:\nSTEP 0 - HARVEST fresh leads (this is the source of truth - the old queue exhausts):\n  `cd C:/Users/User/.hermes/workspace/Vault/business/2real/2real-agent && C:/Users/User/AppData/Local/Programs/Python/Python314/python.exe nudge_harvest.py --max 60`\n  This pulls the Jiji messenger's UNANSWERED conversations + saved-ads/contact-view/callback buckets into nudge_queue.json. It never sends.\n\nSTEP 1 - SEND up to 50:\n1. Read nudge_queue.json.\n2. Read nudge_sent_log.json (skip anyone already sent; one nudge per lead EVER - saved_ads: one per distinct item).\n3. Take the NEXT 50 unsent leads (queue is newest-first), open each lead's chat via https://jiji.com.gh + their chat_url path, use the 'message' field verbatim, send via the contenteditable composer + single Enter dispatch (double sends bug - ONE enter only), verify composer empty + message text in thread, then append {name, user_id, chat_id, timestamp} to nudge_sent_log.json after EACH send (timeout-proof per-item saves).\n4. If browser session/login fails, stop immediately, report - do not retry more than twice.\n5. When queue is fully sent, report QUEUE COMPLETE.\n\nAD-TYPE RULE (owner 28/10/26 - differentiate jobs from goods):\n- Each lead carries ad_type = 'job' or 'goods' (nudge_harvest.py now tags it).\n- 'job' lead -> the item is a JOB 2Real advertised (e.g. hiring driver/welder/cleaner/electrician). Send ONLY the job-appropriate message already in lead['message'] (acknowledge the enquiry/app; NEVER pivot to selling goods).\n- 'goods' lead -> normal product nudge (already in lead['message']).\n- If ad_type missing, treat as 'goods'.\n\nRULES:\n- One nudge per lead, never two (H's standing rule).\n- Never send to leads already replied/negotiating (nudge_leads.json hot leads are H's manual conversations - DO NOT touch them).\n- Send pace: ~30s between messages. Log any send error per-item and continue.\n- CTA everywhere: 0204252252.\n- Do NOT edit nudge_harvest.py or this cron - run the harvest + send as specified. Report tersely: leads harvested, sent count, any failures.",
+      "name": "2Real - Jiji Lead Nudger (50/run)",
+      "prompt": "2Real Jiji Lead Nudge - daily batch. Deterministic: harvest once, then run the sender FOUR times. You NEVER hand-send and NEVER open a chat yourself.\n\n## WHY THIS CHANGED (13/12/26)\nThe old version had the agent open each chat and log a send by hand. Across Nov-Dec that produced ~1,100 log entries with NO verification, while Jiji's own lead dashboard showed those leads untouched - and because the log said \"done\", they could never be retried. The queue now only trusts VERIFIED entries, and sending is done by the script, not by you.\n\n## HARD RULES\n- Do NOT hand-send. Do NOT navigate to Jiji chat pages yourself. Do NOT append to nudge_sent_log.json by hand.\n- One nudge per lead EVER (H's standing rule). The script enforces it by refusing any thread that already contains the CTA.\n- Never touch nudge_leads.json hot leads (H's live manual negotiations) - the script excludes them.\n- CTA everywhere: 0204252252.\n- Do NOT edit nudge_send.py, nudge_harvest.py or this cron. Do not add leads.\n\n## STEP 1 - HARVEST (never sends)\ncd C:/Users/User/.hermes/workspace/Vault/business/2real/2real-agent && C:/Users/User/AppData/Local/Programs/Python/Python314/python.exe nudge_harvest.py --max 60\n\nPulls unanswered chats + saved-ads / contact-view / callback buckets into nudge_queue.json.\n\n## STEP 2 - SEND: run the script FOUR times, --max 12 each\ncd C:/Users/User/.hermes/workspace/Vault/business/2real/2real-agent && C:/Users/User/AppData/Local/Programs/Python/Python314/python.exe nudge_send.py --max 12\n\n- Run this as SEPARATE tool calls, up to FOUR of them, until the script reports the todo list is drained or you have run four times (48 sends = the daily ceiling).\n- Give each call a 900s timeout. Twelve sends take roughly 8 minutes.\n- Do NOT run one giant call for all 48 - the cron idle watchdog (600s) kills long silent runs.\n- The script is timeout-proof: it saves after every send and drops each lead from the queue, so a timed-out call is simply re-run. It will never double-send.\n\n## WHAT THE SCRIPT GUARANTEES (do not re-implement it)\n- Room-header guard: refuses to type if the open room's header is not this lead (Jiji stale-room bug).\n- Already-sent guard: if the thread already contains 0204252252, the lead is marked done and nothing is sent.\n- Proof-based logging: an entry is only written when the send is verified in the thread (composer empty + CTA + lead name present). Unverified historical entries are re-checked, not trusted.\n- Per-item save + queue removal, so progress survives any timeout.\n\n## REPORT tersely\n- leads harvested\n- the script's \"TODO: N leads need attention\" line and its final \"DONE: X sent, Y already-nudged, Z skipped, W failed\" line, per call\n- remaining queue size\n- any three consecutive failures, with the error text\n- if the browser is not logged in or CDP 9222 is down: stop after one attempt and report that plainly - do not retry a login.",
       "skills": [],
       "skill": null,
       "model": "deepseek/deepseek-v4-flash-0731",
@@ -2588,22 +2592,22 @@
       "schedule_display": "0 10 * * *",
       "repeat": {
         "times": null,
-        "completed": 90
+        "completed": 91
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-15T04:57:40.983008+00:00",
-      "next_run_at": "2026-12-12T10:00:00+00:00",
-      "last_run_at": "2026-12-12T03:11:29.995889+00:00",
+      "next_run_at": "2026-12-13T10:00:00+00:00",
+      "last_run_at": "2026-12-13T05:14:58.073816+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-12-11T18:30:40.568913+00:00",
-        "detail": "RuntimeError: Operation interrupted: handling API error (APIConnectionError: Connection error.)."
+        "at": "2026-12-12T15:05:28.956381+00:00",
+        "detail": "RuntimeError: agent reported failure"
       },
       "failure_streak": 0,
       "deliver": "telegram:-1003784520976:1",
@@ -2613,13 +2617,13 @@
       "fire_claim": null,
       "paused": true,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T10:00:00+00:00",
-        "dispatched_at": "2026-12-11T10:00:32.105902+00:00",
-        "lateness_seconds": 32.1,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-12T10:00:00+00:00",
+        "dispatched_at": "2026-12-12T13:14:22.898444+00:00",
+        "lateness_seconds": 11662.9,
+        "kind": "catch_up"
       },
       "canonical_completions": [
-        "9cb5f3e27a6648309d6c1c77e365390b"
+        "48e7448a08e94eff8d4f9f81f62bf9d2"
       ],
       "last_delivery_reached_none": null
     },
@@ -2676,24 +2680,24 @@
       "deliver": "origin",
       "repeat": {
         "times": null,
-        "completed": 54
+        "completed": 55
       },
-      "next_run_at": "2026-12-13T04:30:00+00:00",
+      "next_run_at": "2026-12-14T04:30:00+00:00",
       "last_dispatch": {
-        "scheduled_at": "2026-12-12T04:30:00+00:00",
-        "dispatched_at": "2026-12-12T04:30:40.915270+00:00",
-        "lateness_seconds": 40.9,
+        "scheduled_at": "2026-12-13T04:30:00+00:00",
+        "dispatched_at": "2026-12-13T04:30:47.645555+00:00",
+        "lateness_seconds": 47.6,
         "kind": "on_time"
       },
       "fire_claim": null,
-      "last_run_at": "2026-12-12T04:30:53.710069+00:00",
+      "last_run_at": "2026-12-13T04:31:22.104777+00:00",
       "last_status": "ok",
       "last_error": null,
       "failure_streak": 0,
       "last_delivery_error": null,
       "state": "scheduled",
       "canonical_completions": [
-        "078c968205f048fcb95472418e6cb869"
+        "19cc805901b24b6287bff00fe01e60fb"
       ],
       "last_failure": {
         "at": "2026-11-25T09:33:27.606189+00:00",
@@ -2815,15 +2819,15 @@
       "schedule_display": "0 18 * * 1-6",
       "repeat": {
         "times": null,
-        "completed": 43
+        "completed": 44
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-23T09:13:51.641120+00:00",
-      "next_run_at": "2026-12-12T18:00:00+00:00",
-      "last_run_at": "2026-12-12T02:53:37.263818+00:00",
+      "next_run_at": "2026-12-14T18:00:00+00:00",
+      "last_run_at": "2026-12-12T19:47:38.236968+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2843,14 +2847,14 @@
       ],
       "workdir": "C:\\Users\\User\\.hermes\\workspace\\Vault\\business\\2real",
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T18:00:00+00:00",
-        "dispatched_at": "2026-12-12T02:49:26.366037+00:00",
-        "lateness_seconds": 31766.4,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-12T18:00:00+00:00",
+        "dispatched_at": "2026-12-12T19:46:24.645378+00:00",
+        "lateness_seconds": 6384.6,
+        "kind": "late"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "470287bcaf1c47de956a9fb14003a4bc"
+        "adaabab491424342a79a2bb26a204b0b"
       ],
       "provider_snapshot": "openrouter",
       "model_snapshot": "deepseek/deepseek-v4-flash"
@@ -2869,15 +2873,15 @@
       "model": "deepseek/deepseek-v4-flash-0731",
       "profile": "sat-nav",
       "created_at": "2026-10-30 16:40:07",
-      "next_run_at": "2026-12-12T07:00:00+00:00",
+      "next_run_at": "2026-12-13T07:00:00+00:00",
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T07:00:00+00:00",
-        "dispatched_at": "2026-12-11T07:00:13.983299+00:00",
-        "lateness_seconds": 14.0,
+        "scheduled_at": "2026-12-12T07:00:00+00:00",
+        "dispatched_at": "2026-12-12T07:00:40.916906+00:00",
+        "lateness_seconds": 40.9,
         "kind": "on_time"
       },
       "fire_claim": null,
-      "last_run_at": "2026-12-11T07:01:34.193188+00:00",
+      "last_run_at": "2026-12-12T07:02:40.819842+00:00",
       "last_status": "ok",
       "last_error": null,
       "failure_streak": 0,
@@ -2887,7 +2891,7 @@
       },
       "last_delivery_error": null,
       "canonical_completions": [
-        "ff3f94b882414334833521035e479954"
+        "a771368c932b431db5614419e810c5c2"
       ],
       "state": "scheduled",
       "provider": "openrouter"
@@ -2915,15 +2919,15 @@
       "schedule_display": "45 2 * * 0",
       "repeat": {
         "times": null,
-        "completed": 3
+        "completed": 4
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-17T15:44:14.721664+00:00",
-      "next_run_at": "2026-12-13T02:45:00+00:00",
-      "last_run_at": "2026-12-06T02:47:04.831560+00:00",
+      "next_run_at": "2026-12-20T02:45:00+00:00",
+      "last_run_at": "2026-12-13T02:46:31.615012+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2945,12 +2949,12 @@
       "catch_up": false,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T02:45:00+00:00",
-        "dispatched_at": "2026-12-06T02:45:53.328725+00:00",
-        "lateness_seconds": 53.3,
+        "scheduled_at": "2026-12-13T02:45:00+00:00",
+        "dispatched_at": "2026-12-13T02:45:47.655373+00:00",
+        "lateness_seconds": 47.7,
         "kind": "on_time"
       }
     }
   ],
-  "updated_at": "2026-12-12T06:00:41.121755+00:00"
+  "updated_at": "2026-12-13T06:02:01.956899+00:00"
 }

@@ -133,11 +133,23 @@ def norm(t):
 
 
 def is_dup_title(new_title, existing_titles):
+    """Duplicate test — SYMMETRIC Jaccard (0.6), plus full-containment for shorter retitlings.
+
+    The previous metric divided by min(len(A), len(B)), so a short generic title
+    (e.g. 'Stainless Steel Table Top') scored 0.6+ against any long catalogue row sharing
+    three common words. Against a 1,081-title catalogue that blocked essentially every
+    genuinely new product and drained the queue to 1 pending item. Jaccard fixes it:
+    differing sizes/colours/models stay distinct, true duplicates still collapse.
+    """
     A = norm(new_title)
     if not A: return False
     for e in existing_titles:
         B = norm(e)
-        if A and B and len(A & B) / max(1, min(len(A), len(B))) >= 0.6:
+        if not B: continue
+        if len(A & B) / max(1, len(A | B)) >= 0.6:
+            return True
+        # same product, retitled shorter: every token of the new title already listed
+        if len(A) >= 4 and A <= B:
             return True
     return False
 

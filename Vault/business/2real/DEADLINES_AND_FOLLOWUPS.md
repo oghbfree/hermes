@@ -43,6 +43,8 @@ Single source of truth for recurring hard deadlines and open loops that must not
 | **B2B repeat-buyer broadcast** | ongoing | b2b-wholesale-leads.md + sales log | WhatsApp **Eric** (Enterprise Ins) when office/IT stock lands; **Dr Lomotey** (Cocoa Clinic) for furniture/office; **tool lover** 0245849519 for mechanic's tools; **Edwin Kwabena Adubofuor** (0550253348, contractor w/ ministries contract); **Theophilus** (0500599813, Airbnb host); **Emmanuel** (tennis Mon) for rackets/sports |
 | **01/12 spray paint COGS** | 01 Dec | daily-sales-log 01/12 | 3× spray cans @10 = 30 — cost not stated; confirm for COGS entry |
 | **08 Dec sales row — MISSING** | 08 Dec | daily-sales-log | 08/12 (Tue) working day with no row; last logged 07/12. Confirm whether sales happened; log or close |
+| **Ignatius Mensah invoice 2R-IMM-20261210 (1,230)** | 10 Dec | daily-sales-log 10/12 | Jiji order Obuasi (024 290 3917 / 059 556 4862): 4× Stanley 10424 + 1× 010825. **PAYMENT NOT CONFIRMED — no receipt yet**; ⚠️ stock mismatch (Zobaze shows 1× 10424, 4 invoiced) — check physical shelf before dispatch. Chase payment | 
+| **11/12 spray paint figure — Noah** | 11 Dec | daily-sales-log 11/12 | Recorded as **30 total** for 3 cans; Zobaze retails 30 each = 90, so 3 cans should = 90. If 30 EACH, day understated by 60. Confirm + correct log |
 
 ---
 

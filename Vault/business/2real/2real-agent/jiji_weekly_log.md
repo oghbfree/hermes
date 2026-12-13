@@ -300,6 +300,48 @@ unanswered (813/832)** · 43 contact views + 24 saved-ads NOT followed up · GH�
 7. **35-day daily-history capture gap** — restore Jiji account-overview daily cron so active/followers/clients/declined stay tracked.
 8. **Reverse-flow 177→166** (−6.2%) — improvement but still high; re-attack top-3 dead-ends.
 
+---
+
+## 2026-12-12 (Sat) — Weekly Harvest + Review
+
+**Harvest status:** ✅ **SUCCESS — fresh per-listing harvest via CDP harvester** (`jiji_ads_harvest_cdp.py`, persistent Chrome :9222 live, Jiji logged in as Two Real Enterprises). Saved **1,442 active ads** to `jiji_ads_performance.json` (scraped 2026-12-12 07:04, 58 pages). All ads populated with real nested totals — no fabricated numbers.
+
+**Account totals (THIS week, live harvest):**
+| Metric | Total | vs 05/12 (live, 7d) |
+|--------|-------|----------------------|
+| Ads | 1,442 | +26 (+1.8%) |
+| Impressions | 354,714 | +19,067 (+5.7%) |
+| Visitors | 45,290 | +7,714 (**+20.5%** ✅) |
+| Chats | 1,563 | +146 (**+10.3%** ✅) |
+| Chats/visitors (conversion) | **3.45%** | −0.32pp ⚠ |
+| Count-contacts | 1,341 | +160 (+13.5%) |
+| Ads with ≥1 chat | 631 | +36 (+6.1%) |
+| Ads with 0 chats | 811 | −10 (−1.2%) |
+| Zero-impression ads | **8** | 0→8 ⚠ (new/dead) |
+| Reverse-flow flags (vis≥20, 0 chats) | **209** | +43 (**+25.9%** ⚠) |
+
+*Strong WoW RECOVERY: visitors +20.5% and chats +10.3% after last week's −27% contraction. Reach velocity restored. BUT conversion slipped to 3.45% (−0.32pp) and reverse-flow dead-ends surged +25.9% (166→209). 8 zero-impression ads appeared (Parkside x3, Saber One bat pack, Gardena sprinkler, Hippo glue, Lutec light, Dunlop racket) — flag dead listings for review.*
+
+**TOP-10 by chats (live 12/12):** Panasonic Lumix Digital Camera (31c) · Live-in Private Nurse (29c) · Elite Construction Team Wanted (24c) · Female Private Driver (21c) · Live-in Graduate Nurse (18c) · Xyzprinting Da Vinci Jr 3D Printer (18c) · Yamaha PSR-150 Keyboard (16c) · Building an Elite Construction Team (15c) · Laptop ASUS X200MA (15c) · Farm Workers / Farming Family (14c). *Service ads (nurse/driver/construction) + Lumix camera still the biggest chat pullers.*
+
+**Reverse-flow fixes (strong flags, vis≥20 & 0 chats — TOP 3):**
+1. **Marvin's Magic Executive Magic Collection Set** — **852 visitors / 1,535 imp / 0 chats** → still CRITICAL, biggest dead-end, now 852 (worsening: 840→852). Rework title/photo/price; phone-chase.
+2. **Learning Resources 5-in-1 Outdoor Measure-Mate** — **233 visitors / 781 imp / 0 chats** (worsening: 205→233). Rework.
+3. **Belkin BoostUp Bold Wireless Charging Pad 10W** — **128 visitors / 692 imp / 0 chats** (persistent). Rework.
+*(Also high: DeWALT Table/Mitre Saw Blade DT4323 114 vis/0 ch · Stanley Fatmax Blades 100pcs 98 vis/0 ch · Vintage Portsmouth alarm clock 90 vis/0 ch · Akai 3-Way Loudspeaker 90 vis/0 ch.)*
+
+**Account picture (daily-history STALE — latest **30 Oct**, 43-day gap persists 🔴):** Active 1,351 · Followers 342 · Clients 1 · Declined 5 (older; no fresh decline data in this live harvest — all 1,442 ads active) · Closed 133 · Balance **GHS 0** 🔴 · Pro Sales bonus 6,147 (flat) · WhatsApp ads **still dark since 17 Oct** 🔴 (now **56 days**).
+
+**URGENT action items for H/John:**
+1. **Recovery confirmed**: visitors +20.5%, chats +10.3% WoW — keep the momentum; service ads + Lumix camera (top chat pullers) stay warm.
+2. **Marvin's Magic (852 visitors, 0 chats)** — highest-reach dead-end in the whole shop (worsening); rework + phone NOW.
+3. **Renew WhatsApp ads** — expired since **17 Oct** (now **56 days dark**, longest yet); GH¢180 add-on (20 ads/14 days) available. Critical before Christmas push.
+4. **Panasonic Lumix camera = 31 chats** — hottest item in shop; follow up now.
+5. **631 live ads with ≥1 chat** — first reply wins.
+6. **Conversion dip to 3.45%** (−0.32pp) while reach grew — dead-ends up +25.9%; re-attack top-3.
+7. **8 zero-impression ads appeared** — confirm dead, delist or refresh (Parkside x3, Saber One, Gardena, Hippo, Lutec, Dunlop racket).
+8. **43-day daily-history capture gap** — restore Jiji account-overview daily cron so active/followers/clients/declined stay tracked.
+
 
 ---
 
