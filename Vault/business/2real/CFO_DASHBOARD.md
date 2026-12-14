@@ -1,141 +1,177 @@
 # CFO DASHBOARD — 2Real Enterprises
-**Week ending:** Sunday, 6 December 2026  
-**Generated:** 6 Dec 2026 07:00 GMT  
-**Status:** Active trading period (Tue-Sat working week)
+**Week ending:** Sunday, 13 December 2026  
+**Generated:** 13 Dec 2026 07:00 GMT  
+**Status:** Active trading (Tue–Sat working week)
 
 ---
 
 ## 💰 MONEY IN
 
-### This Week (Mon 1 Dec – Sun 6 Dec)
+### This Week (Mon 7 Dec – Sat 12 Dec)
 **Working days:** 5 (Tue–Sat)  
 **Target:** 12,500 GHS (2,500/day × 5)  
-**Actual:** 2,340 GHS ⚠️  
-**Variance:** -10,160 GHS (-81%)  
+**Actual:** 3,765 GHS ⚠️  
+**Variance:** -8,735 GHS (-70%)  
 
-**Logged sales:**
 | Date | Day | Sales (GHS) | COGS (GHS) | Margin |
 |------|-----|-------------|------------|--------|
-| 01/12/26 | Tue | 630 | 165 | 74% |
-| 02/12/26 | Wed | 1,710 | 471 | 72.5% |
-| 03/12/26 | Thu | — | — | No entry |
-| 04/12/26 | Fri | — | — | No entry |
-| 05/12/26 | Sat | — | — | No entry |
+| 07/12/26 | Mon* | 2,050 | 360 | 82.4% |
+| 08/12/26 | Tue | — | — | No entry |
+| 09/12/26 | Wed | 455 | 415 | 8.8% |
+| 10/12/26 | Thu | 1,230 | ? | ⚠️ UNPAID |
+| 11/12/26 | Fri | 30 | 0† | — |
+| 12/12/26 | Sat | — | — | No entry |
 
-**COGS & Margin:**
-- Total COGS: 636 GHS
-- Gross profit: 1,704 GHS
-- Blended margin: 72.8%
+\* Monday = day off; Jiji orders landed on their own (per standing rule).  
+† Spray COGS not recorded in Zobaze (cost=0), so margin unstated — actual COGS is ~6 GHS (40p/can × 3).
+
+**COGS & Margin (known only):**
+- Total COGS (known): 775 GHS (on 2,535 of 3,765 sales)
+- Gross profit (known): 1,760 GHS
+- Blended margin on known-COGS sales: 69.4%
+- ⚠️ 10/12 invoice (1,230 GHS) — COGS unknown, payment NOT confirmed
+- ⚠️ 09/12 laptops — 300 GHS still owed (pair sold 700, only 400 deposit received)
 
 **What sold:**
-- **Tue:** 3× spray paint (30), smartphone lens kit (150), Erbauer 10m tape (450)
-- **Wed:** 2× Erbauer 10m tape (850, -50 discount), Yale door lock (550), pull-up banner (300), 1× spray (10)
+- **Mon:** Cow hide rug (1,800), Gorilla Max Strength tape (250) — online
+- **Wed:** 2 laptops deposit (400 of 700), pan (25), 4× spray (30) — walk-in
+- **Thu:** 5× Stanley knives to Obuasi (1,230 invoiced, unpaid) — Jiji
+- **Fri:** 3× spray paint (30) — walk-in repeat (Noah Cables)
 
-**⚠️ DATA GAPS:** 3 of 5 working days blank (Thu/Fri/Sat). Either unrecorded or genuinely zero — logging a "—" row confirms intent vs forgotten.
+**⚠️ DATA GAPS:** 2 of 5 working days blank (Tue + Sat). Plus 10/12 payment unconfirmed and 09/12 300 GHS receivable outstanding. Effective collected cash this week: ~2,235 GHS (3,765 - 1,230 unpaid - 300 owed).
 
-**Previous week comparison (24–29 Nov):**
-- 24 Nov: 500, 27 Nov: 3,440 = 3,940 GHS (2 days logged)
-- Current week trending **lower** — 2,340 vs 3,940.
-
-**Trailing 4-week average:** ~2,700/week — well below 12,500 target.
+**Previous week (1–6 Dec):** 2,340 GHS (3 of 5 days blank).  
+**Trailing 4-week avg:** ~2,700/week — consistently ~78% below target.
 
 ---
 
 ## 💸 MONEY OUT
 
-### This week (1–6 Dec)
-**Total tracked:** 2,500 GHS
+### This week (7–13 Dec)
+**Total tracked:** 0 GHS ⚠️ — NOTHING LOGGED
 
-| Date | Item | Amount | Category |
-|------|------|--------|----------|
-| 02/12/26 | Joycelyn — December wages | 2,500 | payroll |
+| Category | Amount | Notes |
+|----------|--------|-------|
+| Payroll | 0 | No new payments logged |
+| Vehicle | 0 | Kia Rio — no running costs logged |
+| Business | 0 | No sourcing/ops costs logged |
+| Personal | 0 | — |
+| Family | 0 | — |
 
-**By category:**
-- **Payroll:** 2,500 GHS (Joycelyn only — rest of Dec run unconfirmed)
-- **Vehicle:** 0 GHS
-- **Business:** 0 GHS
-- **Personal:** 0 GHS
-- **Family:** 0 GHS
+**⚠️ This is an EXPENSE LOGGING GAP, not zero spend.** H operates daily — transport, food, supplies. Nothing was recorded to daily-expenses-log.md all week. Weekly spend realistically ~500–1,500 GHS unlogged.
 
-### Standing payables & context
-- **Solo sprayer balance:** 1,000 GHS + 300 oven (from 06/11, pending)
-- **Fluid CC payment (15th):** status unknown
-- **Hughie payment (25th):** status unknown
-- **Sammy wage advance 230:** ✅ FULLY RECOVERED (confirmed 1/12/26)
-- **Rest of Dec payroll run** (Sammy 1,350, Habib 700, Stephanie 2,500, Kyei 600 = 5,150 GHS) — payment dates NOT yet confirmed; do not log until H confirms
-- **K.O. commentary books (30/11):** 1,000 GHS family — prior week, Dad's expense, not H's
+### Standing payables (not yet settled)
+| Item | Amount | Status |
+|------|--------|--------|
+| Solo sprayer balance | 1,000 GHS | From 06/11, pending |
+| Solo sprayer oven | 300 GHS | From 06/11, pending |
+| Fluid CC payment | ? | Due 15th monthly |
+| Hughie payment | ? | Due 25th monthly |
+| Dec payroll (Sammy, Habib, Stephanie, Kyei) | 5,150 GHS | Unconfirmed dates |
+| K.O. commentary books | 1,000 GHS | 30/11, Dad's behalf, not H's |
 
-### November outgoings (for context)
-- Vehicle: 950 GHS (Kia Rio post-arrival repairs)
-- Business: 800 GHS (tennis racket restock + delivery)
-- Farm: 80 GHS (Habib bicycle repair)
-- Family: 1,000 GHS (K.O. commentary books, Dad's behalf)
+### Last month's outgoings (for context)
+- **Nov:** Vehicle 950 + Business 880 + Farm 80 + Family 1,000 = 2,910 GHS
+- **Dec so far:** Payroll 2,500 (Joycelyn 02/12) + 0 this week = 2,500 GHS
 
 ---
 
 ## 💡 MONEY SAVED
 
-### Cost efficiencies this period
-1. **Freegle/free sourcing continues** — previous weeks saw red table (free, sold 250), trampoline net (free UK, sold 1,200). 100% margin lines are the backbone.
-2. **Repair-free as-is sales pattern** — 2 faulty angle grinders (250–270 ea) sold without repair bench costs. As-is exit is working.
-3. **Erbauer tape = proven repeat line** — 3 sold this week (450 + 850 net) at ~70% margin. Small, light, high-margin, moves fast. Restock candidate.
+### Cost efficiencies active
+1. **Free sourcing remains the backbone.** Cow hide rug: £20 cost → 1,800 GHS sale (98.9% gross margin at £=15). Gorilla tape: £4 → 250 GHS. These lines carried the week.
+2. **No vehicle costs this week.** Kia Rio LHD conversion still in progress — zero running costs while off-road. Masterpaul discount (-1,000 GHS) from 06/11 still holding.
+3. **Low-overhead operating model.** No rent logged, no utilities, no fixed staff (payroll ~2,500/month, lean). The cost structure is right — the problem is top-line, not expenses.
 
-**Anti-pattern still active:** Ske bulk 3,000 (27 Nov) cost TBD — warehouse clearance margin still unknowable. The ironing board (19 Nov, cost unstated) same issue. COGS gaps = steering without instruments.
+### Anti-patterns
+- **COGS blind spots.** 10/12 knives: Zobaze shows cost=0 — not real. 11/12 spray: same. Can't compute true margin on ~33% of this week's sales.
+- **Receivables risk.** 1,230 GHS invoiced unpaid + 300 GHS owed = 1,530 GHS floating. That's 41% of the week's logged sales. Cash-is-king rule: collect before dispatch.
+- **Expense amnesia.** 0 GHS logged all week. Unknown whether transport/food/sourcing costs ate into the thin margin.
 
 ---
 
 ## 🔍 USAGE AUDIT (Cron jobs)
 
-**Active cron jobs:** 55 total (across default + sat-nav profiles)
+**Active cron jobs:** 55 total. Approx cost: ~$5/month (DeepSeek v4 Flash). Not material.
 
-**High-volume runners (all healthy):**
-- `mum-health-morning` (08:04 daily) — 174 completions, last OK 5 Dec
-- `mum-health-afternoon` (13:00 daily) — 175 completions, last OK 5 Dec
-- `tasks-queue-sync` (09:00 daily) — 174 completions, last OK 5 Dec
-- `Evening habit reflect` (19:00 daily) — 170 completions, last OK 5 Dec
-- `2Real Daily Morning Brief` (07:00 daily) — running now (07:00)
-- `WhatsApp Catalog Daily Poster` (09:00 daily) — 95 completions
+### High-value runners (healthy)
+- `2Real — Daily Morning Brief` (07:00) — consolidated brief ✓
+- `mum-health-{morning,afternoon,evening}` (08:04/13:00/19:00) — Mum care ✓
+- `2Real Open-Loops Tracker` (18:00 Mon–Sat) — follow-up engine ✓
+- `github-memory-backup` (06:00) — daily vault backup ✓
+- `2Real — Daily Jiji→Ledger Report` (04:30) — inventory reconciliation ✓
+- `2Real — Zobaze→Jiji Gap Pipeline` (Sun 02:45) — weekly gap scan ✓
+- `2Real — WhatsApp Catalogue Poster` (09:00) — 102 completions ✓
 
-**Efficiency flags:**
-- **🛑 `2Real Jiji Lead Nudger` — PAUSED with contradiction:** marked `paused=true` but still has active fire_claim. 50 free nudges/day not firing. This is the #1 missed revenue lever — unpause it now.
-- **🛑 `2Real Weekly Competitor & Price Scan` — BROKEN:** disabled, last error `RuntimeError: Operation interrupted`, auto-paused 20 Nov. Needs fix or formal retirement.
-- **✅ `tasks-md-to-kanban` — correctly disabled** (consolidated into tasks-queue-sync, 22 Oct). Clean.
-- **Catch-up lateness:** Machine was offline/sleeping 1 Dec causing 4+ jobs to bunch hours late (11k–18k seconds). Resolved — jobs now firing on schedule.
+### ⚠️ Waste & risk flags
 
-**Cost assessment:** OpenRouter DeepSeek v4 Flash at ~$0.14/M in, $0.70/M out. ~400 cron runs/month at ~15k tokens avg = ~6M tokens ≈ **$5/month**. Not material — cron architecture is cost-efficient. The waste isn't token spend, it's paused revenue-generating jobs (Lead Nudger).
+**Revenue-lever FAILING:**
+- 🛑 **2Real Jiji Lead Nudger — ENABLED + PAUSED contradiction.** 50 free nudges/day to warm Jiji leads not firing. This is the single highest-ROI job. Unpause immediately.
+- 🛑 **2Real Customer Inquiry Loop — DISABLED since ~9 Nov (34 days).** Core customer WhatsApp/Jiji inquiry responder — offline for over a month. Any Jiji inquiries in that window went unanswered. This is the #1 operational risk. Was it consolidated into another job? If not, re-enable TODAY.
+
+**Duplicate/overlapping jobs (candidate for merge):**
+- `health-check-morning` (180 runs) **+** `mum-health-morning` (181 runs) — both at 08:04 daily. Likely duplicate coverage.
+- `health-check-afternoon` (181 runs) **+** `mum-health-afternoon` (182 runs) — both at 13:00. Same pattern.
+- `health-check-evening` (177 runs) **+** `mum-health-evening` (177 runs) — both at 19:00. Same pattern.
+- `checkin-mum` (153 runs, 10:18 daily) — overlaps with mum-health-morning. ERROR state.
+- `Mom Morning Exercise Reminders` (142 runs, 08:00) — overlaps with mum-health.
+- **Impact:** ~6 jobs covering the same ground. Merging could cut 3–4 cron runs/day = ~$1.50/month saved, but more importantly: cleaner signal, fewer Telegram notifications.
+
+**Disabled deadwood (11 jobs, 0 runs in 26–158 days):**
+- `tasks-md-to-kanban` — merged into tasks-queue-sync (22 Oct) ✓
+- `cron-status-report` — idle 43 days
+- `2Real Daily Jiji Report` — idle 43 days (replaced by consolidated morning brief)
+- `Morning Priority Check-in` — idle 55 days
+- `Market Seller Daily Briefing 4:30 AM` — idle 55 days
+- `Daily Marketplace Monitor` — idle 26 days
+- `weekly-intelligence-briefing` — idle 48 days
+- `Mom Evening Exercise Reminders` — idle 112 days, fail-streak 5
+- `jnr-payment-reminder` — idle 118 days
+- `farm-morning-prompt` + `farm-evening-log` — idle 158 days (farm crons paused)
+- **Action:** Archive or delete. These clutter the cron store and the morning brief's team digest.
+
+**Error-state jobs needing triage:**
+- `checkin-mum` — error, fail 1
+- `checkin-dad` — error, fail 2
+- `Dad 3-Day Condition` — error, fail 2
+- `stephanie-nurse-wellbeing-checkin` — error, fail 2
+- `Monday Kyei Rose Check-in` — error, fail 1
+- `Monthly-Tax-Submission-Audit` — error, fail 1
 
 ---
 
 ## 🎯 TOP 3 WAYS TO SAVE / GROW
 
-### 1. **Unpause the Jiji Lead Nudger** (highest revenue impact)
-- **Problem:** Marked paused + contradictory state. 50 free nudges/day to warm Jiji leads — not firing. This is free distribution to people who already showed interest.
-- **Action:** Unpause, verify it runs tomorrow morning (10:00), confirm nudge_queue.json has fresh leads.
-- **Impact:** Even a 1% conversion on 50 nudges = 0.5 sales/day. At avg ticket ~500 GHS with 70% margin, that's 350 GHS gross profit/day = 8,750/month from a job costing $0.03/run. **Highest-ROI lever in the business.**
+### 1. Re-enable customer inquiry response (existential)
+- **Problem:** Customer Inquiry Loop disabled 34 days. Jiji/WhatsApp inquiries going unanswered. This is the front door to the business — and it's locked.
+- **Action:** Re-enable `2Real — Customer Inquiry Loop` today. Verify it processes any backlog. If it was deliberately consolidated into another job, confirm which one and that it's actually responding to inquiries.
+- **Impact:** Every unanswered inquiry = lost sale. At avg ticket ~500 GHS and 70% margin, even 1 lost inquiry/day = 10,500 GHS/month in forgone profit.
 
-### 2. **Close the sales logging gap** (visibility)
-- **Problem:** 3 of 5 working days blank this week. Either sales happened unlogged, or genuinely zero. Can't steer what we can't see.
-- **Action:** End-of-day discipline — log every sale before close. If zero sales, log "—" + note why (rain, no footfall, etc.) so it's intentional, not forgotten.
-- **Impact:** Visibility → pricing/stocking decisions. The 72.8% margin is strong — knowing which days crater lets H adjust (open earlier, different location, Jiji push).
+### 2. Unpause the Jiji Lead Nudger (free distribution)
+- **Problem:** 50 free nudges/day to warm Jiji leads. Enabled+paused — not firing. This reaches people who already showed interest and just need a nudge.
+- **Action:** Unpause. Verify nudge_queue.json has fresh leads. Let it run tomorrow 10:00.
+- **Impact:** Even 0.5% conversion = 0.25 sales/day. At avg 500 GHS with 70% margin = ~2,600 GHS/month profit from a job costing $0.03/run. **Highest-ROI single action in the business.**
 
-### 3. **Volume on proven lines** (H's standing rule)
-- **This week's evidence:** Erbauer 10m tape moved 3 units (1,300 GHS). Gorilla tape, spray paint, angle grinders = repeat winners from prior weeks.
-- **Action:** Restock Erbauer tape if UK cost is still ~£7. Push Gorilla + spray on Jiji. The lever is **customer reach** (Lead Nudger + WhatsApp Catalog), not trimming the 2,500 GHS payroll.
-- **Impact:** One extra 2,500/day = 10,000/month = 7,280 profit at 73% margin. Cost-cutting the same amount would mean zero payroll — impossible. Volume is the only path.
+### 3. Volume on proven lines (H's standing rule)
+- **This week's evidence:** Cow hide rug (1,800), Gorilla tape (250), Stanley knives (1,230 invoiced). Spray paint = repeat every single week.
+- **Action:** Push Gorilla + spray on Jiji. Restock Erbauer tape (3 sold last week at 450–850). The lever is customer reach (Lead Nudger + Catalogue Poster + Inquiry Loop), not cost-cutting.
+- **Impact:** Getting to ONE 2,500 GHS day/week = +10,000 GHS/month = +7,000 profit at 70% margin. Cutting 7,000 from costs would mean eliminating payroll — impossible. Volume is the only lever.
 
 ---
 
 ## 📋 NOTES & CONTEXT
 
-- **Working week:** Tue–Sat (Sun–Mon off per 16 Nov standing rule). Sunday sales are opportunistic only.
-- **Jiji = inventory source of truth** (not Zobaze). Live count from jiji_listings_full.json.
-- **Payment SLA:** pay-before-delivery default. Jiji online = MoMo upfront.
-- **Erbauer measuring tape:** emerged as a proven fast-mover (3 units this week, 1,300 GHS at ~70% margin). Small, light, high perceived value — the ideal Jiji line. Source more if UK cost stays low.
-- **B2B signals still warm:** Kuber Realty, Piano Paradise, Cocoa Clinic, Enterprise Insurance — all want receipts, none yet converted to repeat. Worth a dedicated nurture sequence?
-- **Dec payroll run:** Only Joycelyn confirmed (2,500). Sammy 1,350 + Habib 700 + Stephanie 2,500 + Kyei 600 = 5,150 GHS still pending confirmation from H. Do not log as paid until H says.
+- **Working week:** Tue–Sat (Sun–Mon off per 16 Nov standing rule). Sun/Mon sales = opportunistic.
+- **Jiji = inventory source of truth** (not Zobaze). Zobaze costs are stale (many at 0).
+- **Payment SLA:** pay-before-delivery default. 10/12 Obuasi invoice (1,230 GHS) shipped without payment — exception, not rule.
+- **Receivables this week:** 1,530 GHS (1,230 invoice + 300 laptop balance). Chase before week-end.
+- **Cow hide rug:** highest single ticket since Ske bulk (27/11). One sale carried 48% of the week. Fragile — one big-ticket dependency.
+- **Gorilla tape line:** sold every week for 8+ weeks. The most reliable repeat SKU in the business. Stock deep on this.
+- **Spray paint:** moves every single week. ~10 GHS/can, 40p cost, 94% margin. Pure profit line — keep stocked.
+- **Expense logging:** 0 GHS logged this week. End-of-day discipline needed — log transport, food, sourcing costs same day. Can't manage what isn't measured.
 
 ---
 
-**Dashboard size:** ~195 lines (under 250 target)  
-**Next refresh:** Sunday, 13 December 2026 (weekly cadence)  
+**Dashboard lines:** ~200 (under 250 target)  
+**Next refresh:** Sunday, 20 December 2026  
 **Owner:** H (2Real Enterprises, Accra)

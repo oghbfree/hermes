@@ -26,6 +26,13 @@ WA_OPEN_CATALOGUE = """(() => {
 })()"""
 
 WA_ADD_ITEM_CARD = """(() => {
+  // The catalogue pane opens SCROLLED DOWN (virtualized list, scrollTop ~6600 of ~14400).
+  // 'Add new item' lives at the TOP, so scroll the catalogue scroll-container to 0 first,
+  // then re-locate the card (13 Dec 26: without this the card is off-screen -> FAIL add card).
+  (() => {
+    const sc=[...document.querySelectorAll('div')].filter(e=>e.scrollHeight>e.clientHeight+50&&e.scrollHeight>300&&e.clientWidth>300&&(e.getBoundingClientRect().x||0)>=0&&(e.getBoundingClientRect().x||0)<200);
+    if(sc.length){ const top=sc.reduce((a,b)=>a.getBoundingClientRect().y<b.getBoundingClientRect().y?a:b,sc[0]); top.scrollTop=0; }
+  })();
   // Prefer a REAL clickable add-item control whose center is inside the viewport.
   // Layout varies: the control may sit near the top of the pane (y~17), so do NOT
   // require y>40 — only that the center has positive x and is not below the fold.

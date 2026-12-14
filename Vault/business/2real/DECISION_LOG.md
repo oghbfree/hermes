@@ -40,3 +40,11 @@ STANDING RULES FOR ANY TAIWAH CHRISTMAS/BUSINESS REEL:
 4) HOLD: no brief is to be written, no script sent to Kofi, no render queued, until H supplies further context.
 CONFIRMED REEL CANDIDATES (content only, NOT approved to produce): origin/trust; "For her" (foot spa/NutriBullet/
 microwave); "Christmas morning" (LEGO); "When the lights go out" (solar/inverter).
+
+## 13/12/26 — VEHICLE PRIORITY: RANGER BEFORE RIO (recommendation issued)
+Full analysis: `DECISION_RANGER_VS_RIO_20261213.md`. Verdict: **Ranger first, diagnostic step only.**
+- Ranger (2010 2.3 2WD auto, 5R44E): cost to learn the answer = 0–300 (dipstick + codes). If valve body/solenoid pack → 2,000–5,000 and the box stays in. If box → ~22,000 funded from stock sales. It is the revenue-supporting vehicle (stock haulage, replaces 30–60 Ghc ride-hailing runs).
+- Rio (2017 YB, botched LHD conversion by Dan 024 989 2219): problem is GEOMETRIC not diagnostic — fabricated cross-car beam, wrong-handed HVAC case, low-spec dash, unconnected loom, dead head unit, multiple warning lights. Do not drive. Needs a complete LHD front cut (dash+beam+HVAC+pedals+column bracket+loom+cluster+head unit+door cards) or disposal.
+- KILL RULE: if front cut + labour > ~½ the price of a comparable local LHD car → sell the Rio.
+- CAP: nothing bought for the Rio until the Ranger is mobile; the next Rio money buys quotes, not parts.
+- Sunk (approx): Ranger £600 ≈ Ghc 9,000 · Rio Ghc 7,000 parts + £150 dig test (≈ Ghc 9,250), plus £850 JEMS shipping if paid.

@@ -373,3 +373,12 @@ Carer Candidates (Final Stage)
 * Full record: `insights/real-estate/21A_SOUTHWARK_COUNCIL_11614061.md`
 * Chase cron: `d999b67463f2` (Fri 4 Dec 10:00)
 
+
+
+## Faustina Adekpui — "Faustie" (Dome shop co-tenant)
+- Shares the Dome shop with H; put **GH₵10,000** (~26%) toward the 2-year Dome rent, paid from 08/08/26.
+- Also the contact for the biggest single spray-paint order (37 cans, via her customer, 22/09/26).
+- **Bereaved:** husband died of **diabetes** (Nov/Dec 2026). One-week observance (Ghana custom) **Sat 12/12/26**.
+- **New baby girl**, born around the same period.
+- H gave **GH₵1,200** — 1,000 to her MoMo on behalf of family + shop staff, 200 cash to the family at the observance.
+- She replied thanking him and blessing him. Handle with care: bereavement + newborn at once.
