@@ -75,7 +75,10 @@ def send_one(lead):
         # RECIPIENT-MISMATCH guard (critical, 27/10/26): assert the open room's header
         # matches this lead BEFORE typing. Jiji's SPA can show a stale cached room whose
         # header is a DIFFERENT lead than the URL navigated to.
-        name = (lead.get('name') or '').strip()
+        # 15/12/26: harvested leads can carry a literal 'None' surname ("Holy None"), so the
+        # full-name header guard never matched. Guard on the FIRST name only.
+        name = ((lead.get('name') or '').strip().split() or [''])[0]
+        if name.lower() == 'none': name = ''
         if name:
             guard = "(() => { const w=document.querySelector('.qa-messenger-room-wrapper'); if(!w) return 'NOROOM'; const t=(w.innerText||''); return t.includes(%s); })()" % json.dumps(name)
             g = C.js(guard)
@@ -107,7 +110,11 @@ def send_one(lead):
         r2 = C.js(ENT)
         time.sleep(4)
         # verify
-        VER = "(() => { const comps=document.querySelectorAll('%s'); const empty=[...comps].every(e=>!(e.innerText||'').trim()); const hasCta=(document.body.innerText||'').includes('%s'); const hasName=(document.body.innerText||'').includes('Hi %s'); return JSON.stringify({compEmpty:empty,hasCta:hasCta,hasName:hasName}); })()" % (COMP, CTA, lead.get('name',''))
+        # 15/12/26: the composed message greets by FIRST NAME ("Hi Joseph!") but this check
+        # looked for the full name ("Hi Joseph Amansan"), so a successful send was scored
+        # 'uncertain' and re-attempted on the next run. Accept either form.
+        _fname = ((lead.get('name') or '').split() or [''])[0]
+        VER = "(() => { const comps=document.querySelectorAll('%s'); const empty=[...comps].every(e=>!(e.innerText||'').trim()); const hasCta=(document.body.innerText||'').includes('%s'); const t=(document.body.innerText||''); const hasName=t.includes('Hi %s')||t.includes('Hi %s'); return JSON.stringify({compEmpty:empty,hasCta:hasCta,hasName:hasName}); })()" % (COMP, CTA, lead.get('name',''), _fname)
         v = C.js(VER)
         try:
             vj = json.loads(v or '{}')

@@ -78,10 +78,11 @@ title = item["wa_title"]
 photo = os.path.join(pkg, item["photo"])
 cond = item.get("condition", "USED")
 base = title.rsplit(" ", 1)[0]
+price = item.get("wa_price")
 line = "Brand New, Sealed" if cond == "NEW" else "UK Pre-Owned, Tested Working"
 desc = f"{base}. {line}. Delivery available across Accra. Call/WhatsApp 0204252252"
 
-r = wa_add_item(title, desc, photo)
+r = wa_add_item(title, desc, photo, price=price)
 print("RESULT:", r, "| item:", title, "| cond:", cond)
 if r == "SAVED":
     postedp = os.path.join(pkg, "wa_catalog_posted.json")

@@ -22,15 +22,15 @@
       "schedule_display": "0 19 * * *",
       "repeat": {
         "times": null,
-        "completed": 178
+        "completed": 179
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T00:35:40.116212+01:00",
-      "next_run_at": "2026-12-14T19:00:00+00:00",
-      "last_run_at": "2026-12-13T19:01:22.900005+00:00",
+      "next_run_at": "2026-12-15T19:00:00+00:00",
+      "last_run_at": "2026-12-14T19:01:04.206140+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -44,13 +44,13 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T19:00:00+00:00",
-        "dispatched_at": "2026-12-13T19:00:46.808307+00:00",
-        "lateness_seconds": 46.8,
+        "scheduled_at": "2026-12-14T19:00:00+00:00",
+        "dispatched_at": "2026-12-14T19:00:21.795189+00:00",
+        "lateness_seconds": 21.8,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "c144b07a8c5443c3ac387bbad6c20d9f"
+        "ec8beec013b44c1aa90327ef68658785"
       ],
       "last_failure": {
         "at": "2026-12-02T20:31:48.907669+00:00",
@@ -77,15 +77,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 182
+        "completed": 183
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:37.149115+01:00",
-      "next_run_at": "2026-12-14T09:00:00+00:00",
-      "last_run_at": "2026-12-13T09:01:58.942212+00:00",
+      "next_run_at": "2026-12-15T09:00:00+00:00",
+      "last_run_at": "2026-12-14T09:02:01.142187+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -99,9 +99,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T09:00:00+00:00",
-        "dispatched_at": "2026-12-13T09:00:06.579683+00:00",
-        "lateness_seconds": 6.6,
+        "scheduled_at": "2026-12-14T09:00:00+00:00",
+        "dispatched_at": "2026-12-14T09:00:01.422100+00:00",
+        "lateness_seconds": 1.4,
         "kind": "on_time"
       },
       "last_failure": {
@@ -109,7 +109,7 @@
         "detail": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
       },
       "canonical_completions": [
-        "a7800a2f61854478927733af3a1ac176"
+        "35a9aa3331ef4c05bbc37f02da406fb9"
       ],
       "last_delivery_reached_none": null
     },
@@ -187,15 +187,15 @@
       "schedule_display": "4 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 182
+        "completed": 183
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:47.582718+01:00",
-      "next_run_at": "2026-12-14T08:04:00+00:00",
-      "last_run_at": "2026-12-13T08:06:16.822369+00:00",
+      "next_run_at": "2026-12-15T08:04:00+00:00",
+      "last_run_at": "2026-12-14T08:10:14.976441+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -213,9 +213,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T08:04:00+00:00",
-        "dispatched_at": "2026-12-13T08:04:06.508018+00:00",
-        "lateness_seconds": 6.5,
+        "scheduled_at": "2026-12-14T08:04:00+00:00",
+        "dispatched_at": "2026-12-14T08:04:47.025327+00:00",
+        "lateness_seconds": 47.0,
         "kind": "on_time"
       },
       "last_failure": {
@@ -223,7 +223,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "3f31d9f6271c4ee190da92b574f19089"
+        "eee849600138479382767b66d37c360b"
       ],
       "last_delivery_reached_none": null
     },
@@ -249,15 +249,15 @@
       "schedule_display": "0 13 * * *",
       "repeat": {
         "times": null,
-        "completed": 183
+        "completed": 184
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:49.643232+01:00",
-      "next_run_at": "2026-12-14T13:00:00+00:00",
-      "last_run_at": "2026-12-13T14:01:07.961108+00:00",
+      "next_run_at": "2026-12-15T13:00:00+00:00",
+      "last_run_at": "2026-12-14T13:02:18.163030+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -275,17 +275,17 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T13:00:00+00:00",
-        "dispatched_at": "2026-12-13T13:59:38.776437+00:00",
-        "lateness_seconds": 3578.8,
-        "kind": "late"
+        "scheduled_at": "2026-12-14T13:00:00+00:00",
+        "dispatched_at": "2026-12-14T13:00:01.881702+00:00",
+        "lateness_seconds": 1.9,
+        "kind": "on_time"
       },
       "last_failure": {
         "at": "2026-12-10T16:08:01.864105+00:00",
         "detail": "RuntimeError: Operation interrupted: handling API error (APIConnectionError: Connection error.)."
       },
       "canonical_completions": [
-        "5029f40fabcf4718a2db77279f59e06a"
+        "aa13d74debd34beda8f0cdcaed404f77"
       ],
       "last_delivery_reached_none": null
     },
@@ -311,15 +311,15 @@
       "schedule_display": "0 19 * * *",
       "repeat": {
         "times": null,
-        "completed": 178
+        "completed": 179
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:51.780984+01:00",
-      "next_run_at": "2026-12-14T19:00:00+00:00",
-      "last_run_at": "2026-12-13T19:02:01.357626+00:00",
+      "next_run_at": "2026-12-15T19:00:00+00:00",
+      "last_run_at": "2026-12-14T19:02:37.702898+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -337,9 +337,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T19:00:00+00:00",
-        "dispatched_at": "2026-12-13T19:00:46.808307+00:00",
-        "lateness_seconds": 46.8,
+        "scheduled_at": "2026-12-14T19:00:00+00:00",
+        "dispatched_at": "2026-12-14T19:00:21.795189+00:00",
+        "lateness_seconds": 21.8,
         "kind": "on_time"
       },
       "last_failure": {
@@ -347,7 +347,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "ee8cb4a97bc44cea8b23bfa7d9524630"
+        "7056f9cc3b2442c9a473757aa5fb28be"
       ]
     },
     {
@@ -372,15 +372,15 @@
       "schedule_display": "4 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 181
+        "completed": 182
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:53.848956+01:00",
-      "next_run_at": "2026-12-14T08:04:00+00:00",
-      "last_run_at": "2026-12-13T08:05:25.146032+00:00",
+      "next_run_at": "2026-12-15T08:04:00+00:00",
+      "last_run_at": "2026-12-14T08:07:55.938119+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -398,9 +398,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T08:04:00+00:00",
-        "dispatched_at": "2026-12-13T08:04:06.508018+00:00",
-        "lateness_seconds": 6.5,
+        "scheduled_at": "2026-12-14T08:04:00+00:00",
+        "dispatched_at": "2026-12-14T08:04:47.025327+00:00",
+        "lateness_seconds": 47.0,
         "kind": "on_time"
       },
       "last_failure": {
@@ -408,7 +408,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "b20a388c5a9441b59f47d5d28f1b5ea9"
+        "eb36860529a748f4823b5eae5a84cccc"
       ]
     },
     {
@@ -433,15 +433,15 @@
       "schedule_display": "0 13 * * *",
       "repeat": {
         "times": null,
-        "completed": 182
+        "completed": 183
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:55.920483+01:00",
-      "next_run_at": "2026-12-14T13:00:00+00:00",
-      "last_run_at": "2026-12-13T14:01:12.501582+00:00",
+      "next_run_at": "2026-12-15T13:00:00+00:00",
+      "last_run_at": "2026-12-14T13:01:23.099092+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -459,17 +459,17 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T13:00:00+00:00",
-        "dispatched_at": "2026-12-13T13:59:38.776437+00:00",
-        "lateness_seconds": 3578.8,
-        "kind": "late"
+        "scheduled_at": "2026-12-14T13:00:00+00:00",
+        "dispatched_at": "2026-12-14T13:00:01.881702+00:00",
+        "lateness_seconds": 1.9,
+        "kind": "on_time"
       },
       "last_failure": {
         "at": "2026-12-10T16:07:59.958671+00:00",
         "detail": "RuntimeError: Operation interrupted: waiting for model response (1784.5s elapsed)."
       },
       "canonical_completions": [
-        "a230b6539abf4bedaed62da6d0686a14"
+        "271b8c7d66ac49d781d892d93ff15780"
       ]
     },
     {
@@ -494,15 +494,15 @@
       "schedule_display": "0 19 * * *",
       "repeat": {
         "times": null,
-        "completed": 178
+        "completed": 179
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:18:58.059275+01:00",
-      "next_run_at": "2026-12-14T19:00:00+00:00",
-      "last_run_at": "2026-12-13T19:01:53.359406+00:00",
+      "next_run_at": "2026-12-15T19:00:00+00:00",
+      "last_run_at": "2026-12-14T19:00:58.408831+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -520,13 +520,13 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T19:00:00+00:00",
-        "dispatched_at": "2026-12-13T19:00:46.808307+00:00",
-        "lateness_seconds": 46.8,
+        "scheduled_at": "2026-12-14T19:00:00+00:00",
+        "dispatched_at": "2026-12-14T19:00:21.795189+00:00",
+        "lateness_seconds": 21.8,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "bc78ec49ef764c27a2ab6ba56bea9aa1"
+        "4cf1d01114414c919de2c52af51ee450"
       ],
       "last_failure": {
         "at": "2026-11-14T19:12:57.057153+00:00",
@@ -661,15 +661,15 @@
       "schedule_display": "0 7 * * *",
       "repeat": {
         "times": null,
-        "completed": 322
+        "completed": 323
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:14.542277+01:00",
-      "next_run_at": "2026-12-14T07:00:00+00:00",
-      "last_run_at": "2026-12-13T07:02:51.799339+00:00",
+      "next_run_at": "2026-12-15T07:00:00+00:00",
+      "last_run_at": "2026-12-14T07:10:49.879206+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -683,9 +683,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T07:00:00+00:00",
-        "dispatched_at": "2026-12-13T07:00:06.342505+00:00",
-        "lateness_seconds": 6.3,
+        "scheduled_at": "2026-12-14T07:00:00+00:00",
+        "dispatched_at": "2026-12-14T07:00:47.070144+00:00",
+        "lateness_seconds": 47.1,
         "kind": "on_time"
       },
       "last_failure": {
@@ -693,7 +693,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "3a56c33608cc4c1288f7734286f2f8a8"
+        "8f8ba44cb7d54808ad4ddb2109adcc01"
       ]
     },
     {
@@ -826,15 +826,15 @@
       "schedule_display": "0 6 * * *",
       "repeat": {
         "times": null,
-        "completed": 127
+        "completed": 128
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:22.604845+01:00",
-      "next_run_at": "2026-12-15T06:00:00+00:00",
-      "last_run_at": "2026-12-13T06:03:09.418155+00:00",
+      "next_run_at": "2026-12-16T06:00:00+00:00",
+      "last_run_at": "2026-12-14T06:01:20.848821+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -844,16 +844,16 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-14T06:00:47.011014+00:00",
-        "by": "DESKTOP-25Q3AQC:7824:818bfd8349284b8089e26a8971e19cbe"
+        "at": "2026-12-15T06:00:12.674803+00:00",
+        "by": "DESKTOP-25Q3AQC:7824:4121121ee09241299808a3aa08469e66"
       },
       "failure_streak": 0,
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-14T06:00:00+00:00",
-        "dispatched_at": "2026-12-14T06:00:46.783835+00:00",
-        "lateness_seconds": 46.8,
+        "scheduled_at": "2026-12-15T06:00:00+00:00",
+        "dispatched_at": "2026-12-15T06:00:12.383187+00:00",
+        "lateness_seconds": 12.4,
         "kind": "on_time"
       },
       "last_failure": {
@@ -861,7 +861,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "8c46b2709c1840acb652f435748da46c"
+        "165eaa0263d44d4b878b8f3850b0c098"
       ]
     },
     {
@@ -884,15 +884,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 181
+        "completed": 182
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:26.671069+01:00",
-      "next_run_at": "2026-12-14T08:00:00+00:00",
-      "last_run_at": "2026-12-13T08:03:07.825532+00:00",
+      "next_run_at": "2026-12-15T08:00:00+00:00",
+      "last_run_at": "2026-12-14T08:11:35.665546+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -906,9 +906,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T08:00:00+00:00",
-        "dispatched_at": "2026-12-13T08:00:06.362283+00:00",
-        "lateness_seconds": 6.4,
+        "scheduled_at": "2026-12-14T08:00:00+00:00",
+        "dispatched_at": "2026-12-14T08:00:46.941077+00:00",
+        "lateness_seconds": 46.9,
         "kind": "on_time"
       },
       "last_failure": {
@@ -916,7 +916,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "d2c6b939a25c4d4889684f41d679b939"
+        "ae78f5afe64247568364973968c11cb3"
       ],
       "last_delivery_reached_none": null
     },
@@ -940,15 +940,15 @@
       "schedule_display": "18 10 * * 0,1,2,3,4,5,6",
       "repeat": {
         "times": null,
-        "completed": 154
+        "completed": 155
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:30.748528+01:00",
-      "next_run_at": "2026-12-14T10:18:00+00:00",
-      "last_run_at": "2026-12-13T10:19:31.820195+00:00",
+      "next_run_at": "2026-12-15T10:18:00+00:00",
+      "last_run_at": "2026-12-14T10:19:55.741888+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -962,9 +962,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T10:18:00+00:00",
-        "dispatched_at": "2026-12-13T10:18:06.456670+00:00",
-        "lateness_seconds": 6.5,
+        "scheduled_at": "2026-12-14T10:18:00+00:00",
+        "dispatched_at": "2026-12-14T10:18:01.878784+00:00",
+        "lateness_seconds": 1.9,
         "kind": "on_time"
       },
       "last_failure": {
@@ -972,7 +972,7 @@
         "detail": "RuntimeError: Operation interrupted: retrying API call after error (retry 1/3)."
       },
       "canonical_completions": [
-        "92833724b0d9463b9ca952d5db160a07"
+        "bb9e7b7f249040a9af88aaf3de788fee"
       ],
       "last_delivery_reached_none": null
     },
@@ -996,15 +996,15 @@
       "schedule_display": "4 10 * * 0,1,4",
       "repeat": {
         "times": null,
-        "completed": 76
+        "completed": 77
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T07:19:32.793956+01:00",
-      "next_run_at": "2026-12-14T10:04:00+00:00",
-      "last_run_at": "2026-12-13T10:05:27.103443+00:00",
+      "next_run_at": "2026-12-17T10:04:00+00:00",
+      "last_run_at": "2026-12-14T10:06:14.617335+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1018,9 +1018,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T10:04:00+00:00",
-        "dispatched_at": "2026-12-13T10:04:06.483197+00:00",
-        "lateness_seconds": 6.5,
+        "scheduled_at": "2026-12-14T10:04:00+00:00",
+        "dispatched_at": "2026-12-14T10:04:01.497978+00:00",
+        "lateness_seconds": 1.5,
         "kind": "on_time"
       },
       "last_failure": {
@@ -1028,7 +1028,7 @@
         "detail": "RuntimeError: Operation interrupted: handling API error (APIConnectionError: Connection error.)."
       },
       "canonical_completions": [
-        "adf965e0623b475794eabb0796851e1f"
+        "d68839a76a4440adbdee914a98cb351d"
       ],
       "last_delivery_reached_none": null
     },
@@ -1253,15 +1253,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 180
+        "completed": 181
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-07T23:07:14.607446+01:00",
-      "next_run_at": "2026-12-14T09:00:00+00:00",
-      "last_run_at": "2026-12-13T09:01:51.770667+00:00",
+      "next_run_at": "2026-12-15T09:00:00+00:00",
+      "last_run_at": "2026-12-14T09:01:39.192046+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1275,9 +1275,9 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T09:00:00+00:00",
-        "dispatched_at": "2026-12-13T09:00:06.579683+00:00",
-        "lateness_seconds": 6.6,
+        "scheduled_at": "2026-12-14T09:00:00+00:00",
+        "dispatched_at": "2026-12-14T09:00:01.422100+00:00",
+        "lateness_seconds": 1.4,
         "kind": "on_time"
       },
       "last_failure": {
@@ -1285,7 +1285,7 @@
         "detail": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
       },
       "canonical_completions": [
-        "9e44e347fe53416e9b9b814c58856c89"
+        "7d675cbf44ec486eb2cb19d4af244ef0"
       ],
       "last_delivery_reached_none": null
     },
@@ -1813,15 +1813,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 143
+        "completed": 144
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-18T04:12:38.493477+01:00",
-      "next_run_at": "2026-12-14T08:00:00+00:00",
-      "last_run_at": "2026-12-13T08:00:42.310567+00:00",
+      "next_run_at": "2026-12-15T08:00:00+00:00",
+      "last_run_at": "2026-12-14T08:05:35.774522+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1838,9 +1838,9 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T08:00:00+00:00",
-        "dispatched_at": "2026-12-13T08:00:06.362283+00:00",
-        "lateness_seconds": 6.4,
+        "scheduled_at": "2026-12-14T08:00:00+00:00",
+        "dispatched_at": "2026-12-14T08:00:46.941077+00:00",
+        "lateness_seconds": 46.9,
         "kind": "on_time"
       },
       "last_failure": {
@@ -1848,7 +1848,7 @@
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "ef6d3e730e924e98bb9fbfcc6fa70693"
+        "e9647a34b9ee4ed3a284ce4c4a908a4b"
       ],
       "last_delivery_reached_none": null
     },
@@ -2194,15 +2194,15 @@
       "schedule_display": "5 22 * * *",
       "repeat": {
         "times": null,
-        "completed": 118
+        "completed": 119
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-17T20:00:34.809937+00:00",
-      "next_run_at": "2026-12-14T22:05:00+00:00",
-      "last_run_at": "2026-12-13T22:13:43.791498+00:00",
+      "next_run_at": "2026-12-15T22:05:00+00:00",
+      "last_run_at": "2026-12-14T22:23:53.967881+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2213,13 +2213,13 @@
       "fire_claim": null,
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T22:05:00+00:00",
-        "dispatched_at": "2026-12-13T22:05:46.930302+00:00",
-        "lateness_seconds": 46.9,
+        "scheduled_at": "2026-12-14T22:05:00+00:00",
+        "dispatched_at": "2026-12-14T22:05:01.927455+00:00",
+        "lateness_seconds": 1.9,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "127a7fbea2ce4417833f243c639e2eba"
+        "b1e7ff92ac7f49e5aa5f0582aa3bc679"
       ]
     },
     {
@@ -2469,15 +2469,15 @@
       "schedule_display": "0 10,16 * * *",
       "repeat": {
         "times": null,
-        "completed": 236
+        "completed": 238
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-29T20:22:28.049585+00:00",
-      "next_run_at": "2026-12-14T10:00:00+00:00",
-      "last_run_at": "2026-12-13T16:04:24.031291+00:00",
+      "next_run_at": "2026-12-15T10:00:00+00:00",
+      "last_run_at": "2026-12-14T16:44:32.246175+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2488,18 +2488,18 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T16:00:00+00:00",
-        "dispatched_at": "2026-12-13T16:00:46.847975+00:00",
-        "lateness_seconds": 46.8,
+        "scheduled_at": "2026-12-14T16:00:00+00:00",
+        "dispatched_at": "2026-12-14T16:00:01.549574+00:00",
+        "lateness_seconds": 1.5,
         "kind": "on_time"
       },
       "fire_claim": null,
       "last_failure": {
-        "at": "2026-12-12T15:05:31.750334+00:00",
-        "detail": "RuntimeError: Operation interrupted: handling API error (APIConnectionError: Connection error.)."
+        "at": "2026-12-14T06:56:14.069361+00:00",
+        "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
       "canonical_completions": [
-        "e3fd06649be74901a664e9c7b7c4deb6"
+        "7d44312d9da54fa293458f90f2ce900b"
       ],
       "provider_snapshot": "openrouter",
       "model_snapshot": "deepseek/deepseek-v4-flash",
@@ -2530,15 +2530,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 103
+        "completed": 104
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-12T03:45:58.527173+00:00",
-      "next_run_at": "2026-12-14T09:00:00+00:00",
-      "last_run_at": "2026-12-13T22:58:44.963311+00:00",
+      "next_run_at": "2026-12-15T09:00:00+00:00",
+      "last_run_at": "2026-12-14T09:02:17.534545+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2550,9 +2550,9 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T09:00:00+00:00",
-        "dispatched_at": "2026-12-13T09:00:06.579683+00:00",
-        "lateness_seconds": 6.6,
+        "scheduled_at": "2026-12-14T09:00:00+00:00",
+        "dispatched_at": "2026-12-14T09:00:01.422100+00:00",
+        "lateness_seconds": 1.4,
         "kind": "on_time"
       },
       "last_failure": {
@@ -2560,7 +2560,7 @@
         "detail": "TimeoutError: Cron job '2Real - WhatsApp Catalogue Poster' idle for 13921s (limit 600s) — last activity: turn end logged"
       },
       "canonical_completions": [
-        "1c413051b6104dfab1c748088035720f"
+        "e14150969e944e3b9317e2be907a35e3"
       ],
       "provider_snapshot": "openrouter",
       "model_snapshot": "deepseek/deepseek-v4-flash"
@@ -2582,21 +2582,21 @@
       "context_from": null,
       "schedule": {
         "kind": "cron",
-        "expr": "0 10 * * *",
-        "display": "0 10 * * *"
+        "expr": "0 10,16 * * *",
+        "display": "0 10,16 * * *"
       },
-      "schedule_display": "0 10 * * *",
+      "schedule_display": "0 10,16 * * *",
       "repeat": {
         "times": null,
-        "completed": 92
+        "completed": 93
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-15T04:57:40.983008+00:00",
-      "next_run_at": "2026-12-14T10:00:00+00:00",
-      "last_run_at": "2026-12-13T10:32:23.858380+00:00",
+      "next_run_at": "2026-12-15T10:00:00+00:00",
+      "last_run_at": "2026-12-15T04:20:04.065277+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2613,13 +2613,13 @@
       "fire_claim": null,
       "paused": true,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T10:00:00+00:00",
-        "dispatched_at": "2026-12-13T10:00:06.434059+00:00",
-        "lateness_seconds": 6.4,
+        "scheduled_at": "2026-12-14T10:00:00+00:00",
+        "dispatched_at": "2026-12-14T10:00:01.479784+00:00",
+        "lateness_seconds": 1.5,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "5dfb2c37459e4993835ba9ba844835c6"
+        "c6469cd60d4d44a4b1466d48d6287515"
       ],
       "last_delivery_reached_none": null
     },
@@ -2676,24 +2676,24 @@
       "deliver": "origin",
       "repeat": {
         "times": null,
-        "completed": 56
+        "completed": 57
       },
-      "next_run_at": "2026-12-15T04:30:00+00:00",
+      "next_run_at": "2026-12-16T04:30:00+00:00",
       "last_dispatch": {
-        "scheduled_at": "2026-12-14T04:30:00+00:00",
-        "dispatched_at": "2026-12-14T04:30:46.824226+00:00",
-        "lateness_seconds": 46.8,
+        "scheduled_at": "2026-12-15T04:30:00+00:00",
+        "dispatched_at": "2026-12-15T04:30:13.076456+00:00",
+        "lateness_seconds": 13.1,
         "kind": "on_time"
       },
       "fire_claim": null,
-      "last_run_at": "2026-12-14T04:31:13.025502+00:00",
+      "last_run_at": "2026-12-15T04:30:32.714017+00:00",
       "last_status": "ok",
       "last_error": null,
       "failure_streak": 0,
       "last_delivery_error": null,
       "state": "scheduled",
       "canonical_completions": [
-        "55c50990a6084170b0049f3ed11d0794"
+        "8199b319f57845d6be164b140fcebc15"
       ],
       "last_failure": {
         "at": "2026-11-25T09:33:27.606189+00:00",
@@ -2717,30 +2717,30 @@
       "deliver": "origin",
       "repeat": {
         "times": null,
-        "completed": 8
+        "completed": 9
       },
-      "next_run_at": "2026-12-14T10:00:00+00:00",
+      "next_run_at": "2026-12-21T10:00:00+00:00",
       "last_dispatch": {
-        "scheduled_at": "2026-12-07T10:00:00+00:00",
-        "dispatched_at": "2026-12-07T15:55:03.843047+00:00",
-        "lateness_seconds": 21303.8,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-14T10:00:00+00:00",
+        "dispatched_at": "2026-12-14T10:00:01.479784+00:00",
+        "lateness_seconds": 1.5,
+        "kind": "on_time"
       },
       "fire_claim": null,
-      "last_run_at": "2026-12-07T16:00:19.669074+00:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again.",
-      "failure_streak": 1,
-      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: All connection attempts failed (target telegram:-1003784520976:1)",
+      "last_run_at": "2026-12-14T10:00:23.011413+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "failure_streak": 0,
+      "last_delivery_error": null,
       "state": "scheduled",
       "canonical_completions": [
-        "74b0ee4e24c0455ab3a00ff03c99c47f"
+        "e50d594fb9e346f4bb8dcc8fc2675555"
       ],
       "last_failure": {
         "at": "2026-12-07T16:00:19.669074+00:00",
         "detail": "RuntimeError: Hermes can't reach the model provider. You may be offline. Check your internet connection and try again."
       },
-      "last_delivery_reached_none": true,
+      "last_delivery_reached_none": null,
       "skills": [],
       "skill": null
     },
@@ -2815,15 +2815,15 @@
       "schedule_display": "0 18 * * 1-6",
       "repeat": {
         "times": null,
-        "completed": 44
+        "completed": 45
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-23T09:13:51.641120+00:00",
-      "next_run_at": "2026-12-14T18:00:00+00:00",
-      "last_run_at": "2026-12-12T19:47:38.236968+00:00",
+      "next_run_at": "2026-12-15T18:00:00+00:00",
+      "last_run_at": "2026-12-14T18:01:18.290569+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -2843,14 +2843,14 @@
       ],
       "workdir": "C:\\Users\\User\\.hermes\\workspace\\Vault\\business\\2real",
       "last_dispatch": {
-        "scheduled_at": "2026-12-12T18:00:00+00:00",
-        "dispatched_at": "2026-12-12T19:46:24.645378+00:00",
-        "lateness_seconds": 6384.6,
-        "kind": "late"
+        "scheduled_at": "2026-12-14T18:00:00+00:00",
+        "dispatched_at": "2026-12-14T18:00:21.269838+00:00",
+        "lateness_seconds": 21.3,
+        "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "adaabab491424342a79a2bb26a204b0b"
+        "dde4440a003843b78de0fbffcb851675"
       ],
       "provider_snapshot": "openrouter",
       "model_snapshot": "deepseek/deepseek-v4-flash"
@@ -2869,15 +2869,15 @@
       "model": "deepseek/deepseek-v4-flash-0731",
       "profile": "sat-nav",
       "created_at": "2026-10-30 16:40:07",
-      "next_run_at": "2026-12-14T07:00:00+00:00",
+      "next_run_at": "2026-12-15T07:00:00+00:00",
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T07:00:00+00:00",
-        "dispatched_at": "2026-12-13T07:00:06.342505+00:00",
-        "lateness_seconds": 6.3,
+        "scheduled_at": "2026-12-14T07:00:00+00:00",
+        "dispatched_at": "2026-12-14T07:00:47.070144+00:00",
+        "lateness_seconds": 47.1,
         "kind": "on_time"
       },
       "fire_claim": null,
-      "last_run_at": "2026-12-13T07:01:55.429065+00:00",
+      "last_run_at": "2026-12-14T07:05:07.459656+00:00",
       "last_status": "ok",
       "last_error": null,
       "failure_streak": 0,
@@ -2887,7 +2887,7 @@
       },
       "last_delivery_error": null,
       "canonical_completions": [
-        "1ca49dc440f94513913b8ea622969f9a"
+        "a089842696f44e4e85211514de21da01"
       ],
       "state": "scheduled",
       "provider": "openrouter"
@@ -2952,5 +2952,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-14T06:00:47.012815+00:00"
+  "updated_at": "2026-12-15T06:00:12.677547+00:00"
 }

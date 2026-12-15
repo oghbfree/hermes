@@ -1531,3 +1531,19 @@
 ### 🌙 Evening Health Check
 - **Status:** Food diary — nothing logged today (13 Dec); last logged **13 Nov** (full clean day: 3 fried eggs in coconut oil B · tuna+veg salad w/ banana & peanuts L · boiled plantain, egg & spinach stew D + 10 press-ups/25 sit-ups); 14 Nov–13 Dec silent → **30-day gap, still red** (crossed at 5 days on 18 Nov). Evening prompt sent to prompt a quick note and break the silence. Red flags unchanged from today's checks: **Renerve Plus supply ZERO** (tremor unmedicated 76 days) · **31 Aug post-shock follow-up outcome undocumented (104 days)** · **blood-work labs (1,075 GH panel) still pending** · **dental (12 Oct) outcome unlogged (62 days)** · **no fresh vitals since 24 Aug (111 days)** — extreme drift, longest on record. 🟢 No new acute onset since 29 Sep (**75 days clear**); no chest pain; no dysphagia episodes; pericarditis quiescent; exercise + clean meals resumed 13 Nov, tennis 26 Oct noted.
 - **Check-in:** Sent evening check-in to Health Log topic — asked H about dinner, symptoms, energy, sleep.
+
+---
+
+## 2026-12-14 (Mon)
+
+### 🌅 Morning Health Check
+- **Status:** 🔴 DATA GAP — food diary last logged **13 Nov**, now **31 days silent** (14 Nov–14 Dec); red until restored. 🔴 **Renerve Plus supply still ZERO** — pack finished 28 Sep, tremor unmedicated **77 days; reorder still pending** (Pharmabay ~295 GH). 🔴 **31 Aug post-shock follow-up outcome still undocumented, now 105 days** — confirm attended & log tremor/X-ray/labs. 🔴 **Blood-work labs (1,075 GH panel) still PENDING** — requisition photo never reached Nita; blood work stays 6+ yrs stale until drawn. 🔔 **Dental appointment Mon 12 Oct (10:30am) — outcome still NOT logged, now 63 days**; confirm attended & whether Renerve reorder + lab chase happened there. 🟡 Watch: recurring AM headaches + sinus (22 Sep onset, ~83 days) — ibuprofen 400 mg daily carries achalasia/GI + kidney risk until labs run; left arm tremor unmedicated in the gap; **no fresh vitals since 24 Aug (112 days)** — extreme drift, longest on record; toenail fungus on Candid lotion. 🟢 Stable: no new acute onset since 29 Sep (**76 days clear**); no chest pain; no dysphagia episodes; pericarditis quiescent; ✅ exercise + clean meals resumed 13 Nov; tennis 26 Oct noted. ACTION: **take a fresh BP/pulse reading this morning (112 days — the single most overdue data point, no pharmacy needed)** and **reorder Renerve today** (tremor unmonitored 77 days), confirming & logging the **dental (12 Oct) + 31 Aug review outcomes** while at it; run the pending labs (kidney safety net for ibuprofen), log at least one meal to break the 31-day silence. For AM headaches: steam + warm compress + salt-water gargle + stop eating 3h before bed (reflux worsens phlegm) before reaching for ibuprofen.
+- **Check-in:** Asked H about breakfast, energy, symptoms
+
+---
+
+## 2026-12-14 (Mon) — Afternoon
+
+### 🌤️ Afternoon Health Check
+- **Status:** 🔴 DATA GAP — food diary last logged **13 Nov** (full clean day: 3 fried eggs in coconut oil B · tuna+veg salad w/ banana & peanuts L · boiled plantain, egg & spinach stew D + 10 press-ups/25 sit-ups); 14 Nov–14 Dec silent → **31-day gap, still red** (crossed at 5 days on 18 Nov); nothing logged today so far. Red flags unchanged from this morning's check: **Renerve Plus supply ZERO** (tremor unmedicated 77 days) · **31 Aug post-shock follow-up outcome undocumented (105 days)** · **blood-work labs (1,075 GH panel) still pending** · **dental (12 Oct) outcome unlogged (63 days)** · **no fresh vitals since 24 Aug (112 days)** — extreme drift, longest on record. 🟢 No new acute onset since 29 Sep (**76 days clear**); no chest pain; no dysphagia episodes; pericarditis quiescent; exercise + clean meals resumed 13 Nov, tennis 26 Oct noted.
+- **Check-in:** Sent afternoon check-in to Health Log topic — asked H about lunch, drinks, symptoms, energy.

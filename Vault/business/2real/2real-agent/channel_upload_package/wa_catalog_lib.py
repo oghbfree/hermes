@@ -57,17 +57,24 @@ def wa_trusted_click(x, y):
 def wa_drawer_open():
     return js("(() => (document.body.innerText||'').includes('Add images'))()") is True
 
-def wa_fill_fields(title, desc, photo_path):
-    """Fill Name + Description (contenteditable via execCommand) + upload image.
-    NOTE: image upload is delayed in UI; country step confirms it visually."""
+def wa_fill_fields(title, desc, photo_path, price=None):
+    """Fill Name + Price + Description (contenteditable via execCommand) + upload image.
+    Price field (aria-label=Price) arrived with the newer layout (14 Dec 26) and the
+    'Add to catalogue' commit FAILS unless it's filled. NOTE: image upload is delayed
+    in UI; country step confirms it visually."""
     b64=base64.b64encode(open(photo_path,'rb').read()).decode()
     r=js("""(async () => {
       const ed=[...document.querySelectorAll('div[contenteditable=true]')].filter(e=>e.offsetParent!==null);
       const name=ed.find(e=>(e.getAttribute('aria-label')||'')==='Name');
       const desc=ed.find(e=>(e.getAttribute('aria-label')||'')==='Description');
+      const price=ed.find(e=>(e.getAttribute('aria-label')||'')==='Price');
       if(!name) return 'noName';
       name.focus(); document.execCommand('insertText', false, %s);
-      await new Promise(r=>setTimeout(r,400));
+      await new Promise(r=>setTimeout(r,300));
+      if(price && %s){
+        price.focus(); document.execCommand('insertText', false, %s);
+        await new Promise(r=>setTimeout(r,300));
+      }
       if(desc){ desc.focus(); document.execCommand('insertText', false, %s); }
       await new Promise(r=>setTimeout(r,400));
       const inp=[...document.querySelectorAll('input[type=file]')].find(f=>f.accept&&f.accept.includes('image'));
@@ -77,7 +84,7 @@ def wa_fill_fields(title, desc, photo_path):
       const dt=new DataTransfer(); dt.items.add(new File([bytes],'photo.jpg',{type:'image/jpeg'}));
       inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true}));
       return 'ok';
-    })()""" % (json.dumps(title), json.dumps(desc), b64))
+    })()""" % (json.dumps(title), ('1' if price else '0'), json.dumps(str(price) if price is not None else ''), json.dumps(desc), b64))
     time.sleep(3)
     return r
 
@@ -160,8 +167,9 @@ def wa_commit():
             return 'SAVED'  # drawer closed
     return 'FAIL commit'
 
-def wa_add_item(title, desc, photo_path, country='Ghana'):
-    """Full flow. Returns 'SAVED' / 'FAIL <step>'. Items land in 'under review'. """
+def wa_add_item(title, desc, photo_path, country='Ghana', price=None):
+    """Full flow. Returns 'SAVED' / 'FAIL <step>'. Items land in 'under review'.
+    price (int/str) fills the Price field when present in the layout (mandatory 14 Dec 26)."""
     if js(WA_OPEN_TOOLS) != 'ok': return 'FAIL tools'
     time.sleep(3)
     if js(WA_OPEN_CATALOGUE) == 'noCat': return 'FAIL catalogue'
@@ -171,7 +179,7 @@ def wa_add_item(title, desc, photo_path, country='Ghana'):
     p=J.loads(r); wa_trusted_click(p['x'], p['y'])
     time.sleep(4)
     if not wa_drawer_open(): return 'FAIL drawer'
-    if wa_fill_fields(title, desc, photo_path)!='ok': return 'FAIL fields'
+    if wa_fill_fields(title, desc, photo_path, price=price)!='ok': return 'FAIL fields'
     if wa_set_country(country)!='OK': return wa_set_country(country)  # one retry, returns its code
     return wa_commit()
 
@@ -217,12 +225,13 @@ def wa_post_next(count=15):
             json.dump(sorted(posted), open(postedp,'w')); continue
         cond=x.get('condition','USED')
         base=x['wa_title'].rsplit(' ',1)[0]
+        price=x.get('wa_price')  # numeric model price
         if cond=='NEW':
             line='Brand New, Sealed'
         else:
             line='UK Pre-Owned, Tested Working'
         desc=f"{base}. {line}. Delivery available across Accra. Call/WhatsApp 0204252252"
-        r=wa_add_item(x['wa_title'], desc, photo)
+        r=wa_add_item(x['wa_title'], desc, photo, price=price)
         results.append((jid, r))
         if r=='SAVED':
             posted.add(jid)

@@ -1,0 +1,23 @@
+posting 16957647 | KitchenAid Artisan Series 4.8L Tilt-Head Stand Mixer With Splash Guard | 4500 | cat: Tools | cond: USED | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16957647_v16957647.jpg
+desc: 'Color & Build: Classic Empire Red heavy-duty die-cast metal construction Power & Plug: UK 3-pin plug... Pre-owned, fully' ...
+attempt 0 -> FAIL no file input
+attempt 1 -> PUBLISHED
+LOGGED 16957647
+GROUP-SHARE 16957647 -> LOOKUP failed for 'KitchenAid Artisan Series 4.8L Tilt-Head Stand Mixer With Splash Guard' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 16982459 | Adexa MLP-813 Commercial Double Contact Grill Panini Press — UK Imported, Quality Checked | 4300 | cat: Tools | cond: USED | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16982459_v16982459.jpg
+desc: 'Power Rating: 3,800W high-power heavy-duty heating Temperature Range: Adjustable thermostat from... Pre-owned, fully tes' ...
+attempt 0 -> FAIL no photo preview
+attempt 1 -> PUBLISHED
+LOGGED 16982459
+GROUP-SHARE 16982459 -> LOOKUP failed for 'Adexa MLP-813 Commercial Double Contact Grill Panini Press — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 16912809 | Anycubic I3 Mega (Cartesian Style FDM 3D Printer) — UK Imported, Quality Checked | 4000 | cat: Electronics & computers | cond: USED | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16912809_v16912809.jpg
+desc: '\u200bPrinting Technology: Fused Deposition Modeling (FDM) \u200bBuild Volume: 210 x 210 x 205 mm \u200bPrint Bed:... Pre-owned, fully ' ...
+attempt 0 -> PUBLISHED
+LOGGED 16912809
+GROUP-SHARE 16912809 -> LOOKUP failed for 'Anycubic I3 Mega (Cartesian Style FDM 3D Printer) — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+
+BATCH SUMMARY:
+  16957647: published
+  16982459: published
+  16912809: published
+EXIT:0

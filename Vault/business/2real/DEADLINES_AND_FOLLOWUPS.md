@@ -44,7 +44,7 @@ Single source of truth for recurring hard deadlines and open loops that must not
 | **01/12 spray paint COGS** | 01 Dec | daily-sales-log 01/12 | 3× spray cans @10 = 30 — cost not stated; confirm for COGS entry |
 | **08 Dec sales row — MISSING** | 08 Dec | daily-sales-log | 08/12 (Tue) working day with no row; last logged 07/12. Confirm whether sales happened; log or close |
 | **Ignatius Mensah invoice 2R-IMM-20261210 (1,230)** | 10 Dec | daily-sales-log 10/12 | Jiji order Obuasi (024 290 3917 / 059 556 4862): 4× Stanley 10424 + 1× 010825. **PAYMENT NOT CONFIRMED — no receipt yet**; ⚠️ stock mismatch (Zobaze shows 1× 10424, 4 invoiced) — check physical shelf before dispatch. Chase payment | 
-| **11/12 spray paint figure — Noah** | 11 Dec | daily-sales-log 11/12 | Recorded as **30 total** for 3 cans; Zobaze retails 30 each = 90, so 3 cans should = 90. If 30 EACH, day understated by 60. Confirm + correct log |
+| **12 Dec sales row — MISSING** | 12 Dec | daily-sales-log | 12/12 (Sat) working day with no row; last logged 11/12. 13/12 Sun + 14/12 Mon = days off (legitimate blanks). Confirm whether 12/12 sales happened; log or close |
 
 ---
 
@@ -65,6 +65,7 @@ No sourcing action taken automatically — H evaluates each for arbitrage. Suppl
 ## ✅ Resolved
 
 *(move items here with date when done)*
+- **11/12 spray paint figure — Noah** — resolved 14/12: sales log confirms 30 total/~10 per can (H confirmed 12/12 AND 13/12); not a re-pricing signal for the Zobaze line. (Moved from Open 14/12.)
 - **25 Nov sales row — dated 27/11 (typo)** — resolved 28/11: row logged (3,440, Ske-man clearance bulk 3,000) but dated "27/11" (27 Nov = Fri); actual day 25/11 — date typo, figures present. (Moved from Open 02/12.)
 - **Christmas UK order** — deadline passed 31 Oct 2026; order LOCKED 31 Oct, pivot to local suppliers (resolved 2 Nov 26). Xmas gap ~291 still tracked separately
 - **Olymech RFQ** — submitted 01 Oct (RFQ 6000997164) → now tracking as follow-up above

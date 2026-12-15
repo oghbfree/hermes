@@ -169,3 +169,24 @@ only as a feed-time dedupe guard.
 **Queue state after the fix: 878 entries, only 14 pending.** Today's posting consumed the morning's refill —
 `wa_catalog_posted.json` went 1,221 → 1,465 ids and the catalogue 1,381 → 1,656 products in one day. A refill
 of ~200 items is under a day of runway at that rate, not 4.4 days.
+
+
+### Refill attempt — 14/12/26 (feed_wa_queue.py chain)
+
+1. `jiji_scrape_all.py` → fresh scrape, **1,439 items** (count field 1,442).
+2. `rebuild_queues_from_jiji.py` → **591** active items matched to feed images (bottleneck = `meta_feed_full.csv`,
+   only 608 rows of image URLs, so only those can be rebuilt).
+3. `promote_batch2.py` → **REFUSED**: "FB remaining 613, WA remaining 0 — promote only when BOTH are 0."
+   (the guard is by design; FB `next50.json` still has 613 unposted).
+4. `feed_wa_queue.py --max 150` → **NO fresh items**. Of the 591 rebuilt candidates, **572 are already in
+   `wa_catalog_posted.json`** and the remaining **19 are the true duplicates** identified on 13/12 (Parkside
+   drill driver = "Parkside Pabs 20v…", Gorilla Glue 250ml, Magnum Gigantes, Autoglym, Laser fan spanner,
+   Luceco worklight, Nintendo Wii, etc. — already catalogued under other ad IDs).
+
+**State: WA queue 875 entries, 0 pending.** The 14 gap items were posted by the overnight run
+(`wa_catalog_posted.json` 1,465 → 1,479).
+
+**Conclusion — the WhatsApp catalogue is now full coverage of Jiji (1,439 live ads).** No refill is possible
+from existing data at any batch size. New queue items can only come from **new listings**: the 214 genuinely
+unlisted Zobaze items in `CHRISTMAS_PRIORITY_LIST.md` (GH₵24,654 verifiable margin, top: Bosch GBM 13-2 RE
+1,800, B&D BCD0 1,700, Ring RWL1000 800). List those on Jiji first, then they flow to WhatsApp automatically.
