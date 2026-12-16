@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    import fb_post_lib as G, random, json
+  File "C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\fb_post_lib.py", line 3, in <module>
+    assert 'js' in globals(), 'run via exec in harness main'
+           ^^^^^^^^^^^^^^^^^
+AssertionError: run via exec in harness main

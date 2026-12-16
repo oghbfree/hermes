@@ -25,7 +25,10 @@
 
 ### 19 Melford Court — East Dulwich SE22
 
-**Status:** 🟢 **LET AGREED — Mengistu Welde (move-in Sat 12 Dec 2026)** — was VACANT since 10 Sept (~11 weeks); day-loss £43.33 ended. ⚠️ **Pre-move-in checklist NOT complete — 2 days to move-in: no signed AST, £1,800 first month NOT received, deposit decision pending (or RentGuarantor Protection Option), Right-to-Rent check NOT done, no EPC/gas-safety/alarms evidence in vault. Verify what H signed ("I've signed my part").**
+**Status (corrected 15/12/26):** 🔴 **STILL VACANT — BACK ON THE MARKET.** **Mengistu Welde did NOT take the property.** The tenancy did not proceed and **no tenancy is in place** — the earlier "LET AGREED / move-in 12 Dec" position is void. Day-loss £43.33/day resumed.
+**Why the listing is down (OpenRent, 15/12/26):** OpenRent emailed + texted an **availability check**; with no reply inside **72 hours the listing was auto-PAUSED**. It was NOT a "Let Agreed" change. Fix: **Manage → Activate** at openrent.co.uk/listingmanager/properties (H must do this — needs his login). Detail + reply draft: `Vault/business/real-estate/tenancy/FLAT19_STATUS_20261215.md`.
+**Paused:** the four Flat 19 tenancy crons (deposit T-9 / T-3, monthly rent check, break clause) are **disabled** — they were built on the Mengistu AST and no longer apply.
+**Historic:** was VACANT since 10 Sept 2026; wrongly shown as let from 12 Dec.
 **Tenant:** Mengistu Welde (+44 7944 961 103) — van driver @ Bayley & Sage Ltd, 8 reconciling payslips, RTR valid to 08/09/2028, 2 boys in Southwark schools. **Rent £1,800/month.** Guarantor: **RentGuarantor** (tenant-paid annual fee — the 10 Dec "yearly payment" was the guarantor fee, NOT rent). Landlord duties: sign+return RentGuarantor Agreement + select Protection Option on Schedule BEFORE commencement; 45-day arrears-report rule. Full file: `Vault/business/real-estate/tenancy/MENGISTU_WELDE_VETTING.md`.
 **Current situation (27/11/26):** Actively marketing, Eric handling viewings
 

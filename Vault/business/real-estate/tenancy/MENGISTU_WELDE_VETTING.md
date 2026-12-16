@@ -2,8 +2,8 @@
 
 > **Created:** 30/11/26 · **Property:** 2 Bed Flat, Melford Court, Melford Road, East Dulwich SE22 0AE — Ref# **3127002** (on OpenRent)
 > **Source:** sat-nav · **Mirrors:** `CHAD_HOWELL_VETTING.md` (same method)
-> **STATUS: 🔥 HOT — he has already VIEWED the flat (today, 30/11) and asked "tell me what to do next."**
-> **NEXT DECISION GATE:** OpenRent referencing (£30) + Right-to-Rent before any holding deposit.
+> **STATUS (updated 15/12/26): ❌ DID NOT PROCEED — he did not take the property.** No tenancy is in place. Flat is back on the market. See `FLAT19_STATUS_20261215.md`.
+> **FILE IS NOW HISTORICAL:** the vetting below records what was checked 30/11–11/12. The AST was never executed, the deposit/deadline crons are disabled, and OpenRent has wrongly marked listing 3127002 "Let Agreed" (complaint drafted in the status file).
 
 ---
 

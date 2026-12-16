@@ -190,3 +190,28 @@ of ~200 items is under a day of runway at that rate, not 4.4 days.
 from existing data at any batch size. New queue items can only come from **new listings**: the 214 genuinely
 unlisted Zobaze items in `CHRISTMAS_PRIORITY_LIST.md` (GH₵24,654 verifiable margin, top: Bosch GBM 13-2 RE
 1,800, B&D BCD0 1,700, Ring RWL1000 800). List those on Jiji first, then they flow to WhatsApp automatically.
+
+
+### Gate change in `promote_batch2.py` — 15/12/26 (H: "whatsapp is zero, but we need to continue with Facebook")
+
+Old gate (line ~126): `if fb_left or wa_left: REFUSE ... promote only when BOTH are 0`.
+That blocked the whole refresh while FB had an unposted backlog, even though WhatsApp was fully drained
+(0 pending) and had nothing left to promote.
+
+New behaviour:
+1. **Refuse only on WhatsApp**: `if wa_left:` — WA must be drained; an FB backlog no longer blocks the refresh.
+2. **FB carry-over merge**: when `fb_left` is non-empty the script now **appends** the fresh batch to the
+   unposted FB queue instead of overwriting `next50.json` (the old `shutil.copy(batch2 → next50.json)` would
+   have silently destroyed the outstanding listings).
+
+First run after the change:
+```
+duplicate-prevention: dropped 430 already-posted item(s) from the new queue
+FB carry-over: 606 unposted kept + 0 new = 606 in next50.json
+PROMOTED: FB next50 = 161 items | WA premium queue = 0 items | crons resumed.
+```
+- `next50.json` = **606 unposted**, `fb_posted.json` = **922**, `wa_queue.json` = **0**, `wa_catalog_posted.json` = **1,479**
+- Backup of the pre-run queue: `next50.json.bak_1512`
+
+**Throughput reality:** the FB poster is capped at **16/day (8 per run, bursts of 3)** because of the earlier
+Marketplace "deception" review — so 606 outstanding ≈ **38 days**. Raising that ceiling is H's call, not the script's.

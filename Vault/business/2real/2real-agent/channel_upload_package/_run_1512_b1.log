@@ -1,0 +1,21 @@
+posting 12527113 | Genuine Master Disc Lock Uk — UK Imported, Quality Checked | 290 | cat: Tools | cond: New | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\12527113_v12527113.jpg
+desc: 'Brand New Steel Disc Lock from the UK Brand new, unused stock.\n\nPayment by MoMo or cash on pickup (no credit).\nOyarifa p' ...
+attempt 0 -> PUBLISHED
+LOGGED 12527113
+GROUP-SHARE 12527113 -> LOOKUP failed for 'Genuine Master Disc Lock Uk — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 16524728 | Draper 300 Mm / 12-Inch Combination Square 34703 — UK Imported, Quality Checked | 280 | cat: Tools | cond: New | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16524728_v16524728.jpg
+desc: 'Precision measuring and layout tool combining a steel rule and an adjustable square head. \u200bSize /... Fresh stock, brand ' ...
+attempt 0 -> PUBLISHED
+LOGGED 16524728
+GROUP-SHARE 16524728 -> LOOKUP failed for 'Draper 300 Mm / 12-Inch Combination Square 34703 — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+posting 16898236 | Original Vintage Sega Master System Mega Drive AC Mains Power Adapter | 280 | cat: Tools | cond: New | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16898236_v16898236.jpg
+desc: 'Authentic original vintage sega retro ac mains power adapter (model mk-1636-05). designed for... Fresh stock, brand new.' ...
+attempt 0 -> FAIL cond opt
+attempt 1 -> PUBLISHED
+LOGGED 16898236
+GROUP-SHARE 16898236 -> LOOKUP failed for 'Original Vintage Sega Master System Mega Drive AC Mains Power Adapter' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+
+BATCH SUMMARY:
+  12527113: published
+  16524728: published
+  16898236: published

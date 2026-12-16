@@ -123,8 +123,11 @@ def main():
     fb_left = [x for x in n50 if str(x['jiji_id']) not in fb]
     waq = jload(PKG + r'\wa_queue.json')
     wa_left = [x for x in waq if str(x['jiji_id']) not in wa]
-    if fb_left or wa_left:
-        print('REFUSE: FB remaining %d, WA remaining %d — promote only when BOTH are 0.' % (len(fb_left), len(wa_left)))
+    # 15/12/26 (H): "whatsapp is zero, but we need to continue with Facebook so adjust this".
+    # Only the WhatsApp channel has to be drained before a re-promotion — an outstanding FB
+    # backlog must NOT block the refresh. The FB carry-over is preserved by the merge below.
+    if wa_left:
+        print('REFUSE: WA remaining %d — promote only when the WhatsApp queue is drained.' % len(wa_left))
         return
     batch2 = jload(PKG + r'\next50_batch2.json')
     # GORILLA-FIRST: front top-selling Gorilla SKUs (not yet posted / not already in batch)
@@ -139,7 +142,16 @@ def main():
         print('  duplicate-prevention: dropped %d already-posted item(s) from the new queue' % dropped)
     jsave(PKG + r'\next50_batch2.json', batch2)  # persist the FILTERED batch so the copy below is clean
     base = shutil.copy(PKG + r'\next50.json', PKG + r'\next50_batch1_done.json') if not os.path.exists(PKG + r'\next50_batch1_done.json') else None
-    shutil.copy(PKG + r'\next50_batch2.json', PKG + r'\next50.json')
+    if fb_left:
+        # FB still has unposted work: carry it forward and APPEND the fresh batch.
+        # Never clobber the unposted queue — that silently loses live listings.
+        seen = {str(x['jiji_id']) for x in fb_left}
+        added = [x for x in batch2 if str(x['jiji_id']) not in seen]
+        merged = fb_left + added
+        jsave(PKG + r'\next50.json', merged)
+        print('  FB carry-over: %d unposted kept + %d new = %d in next50.json' % (len(fb_left), len(added), len(merged)))
+    else:
+        shutil.copy(PKG + r'\next50_batch2.json', PKG + r'\next50.json')
     # WA premium queue for batch2
     existing = {t.lower() for t in jload(PKG + r'\wa_catalog_existing.json')}
     def norm(t): return re.sub(r'[^a-z0-9 ]', ' ', t.lower())

@@ -1,0 +1,10 @@
+posting 16524728 | Draper 300 Mm / 12-Inch Combination Square 34703 — UK Imported, Quality Checked | 280 | cat: Tools | cond: New | photo: C:\Users\User\.hermes\workspace\Vault\business\2real\2real-agent\channel_upload_package\photos\16524728_v16524728.jpg
+desc: 'Precision measuring and layout tool combining a steel rule and an adjustable square head. \u200bSize /... New and unused - qu' ...
+attempt 0 -> FAIL exc: RuntimeError({'code': -32000, 'message': 'Inspected target navigated or closed'})
+attempt 1 -> PUBLISHED
+LOGGED 16524728
+GROUP-SHARE 16524728 -> LOOKUP failed for 'Draper 300 Mm / 12-Inch Combination Square 34703 — UK Imported, Quality Checked' — sharing skipped (not found/ambiguous) DONE — 0/2 group shares 
+
+BATCH SUMMARY:
+  16524728: published
+EXIT=0

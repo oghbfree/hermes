@@ -84,3 +84,12 @@ Use existing Telegram-based check-in system for Dad. WhatsApp bridge pairing req
 - Message: "Hello Dad — thinking of you. How are you feeling overall this week? And is your leg comfortable today, any change around the sitting areas? Always lovely to hear from you."
 - Greeting rule respected (no time-of-day opener). 2 questions, health/mobility/pressure.
 - No reply from Dad yet (as of send time) — this is not confirmation he is fine.
+
+## 2026-12-15 10:0x UTC — Cron Job Attempt
+**Task**: Send warm WhatsApp check-in to Dad (+447****4695).
+**Result**: ❌ **FAILED — WhatsApp bridge DOWN**
+- Error (wa_send.py exit 1): `wa_send: bridge unreachable at http://127.0.0.1:3000 (<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>)`
+- Diagnostics: no node process running; nothing listening on 127.0.0.1:3000; gateway_state.json whatsapp "connected" is STALE (updated_at 2026-12-11T06:06; gateway itself alive pid 7824). .bridge-token present (Dec 11), creds.json last written Dec 11 15:28 — bridge died between Dec 11 and Dec 15 and has NOT auto-recovered. `platforms.whatsapp.enabled: false` in profile config, so `hermes send --to whatsapp:` refused.
+- Fix (per whatsapp-gateway-diagnosis skill): restart the gateway via the Hermes desktop app (never from terminal); QR re-pair only if creds are expired. Do NOT silently treat this run as delivered.
+- Intended Message (NOT sent): "Hello Dad — hope you're staying cosy through this cold weather. How has your week been? Is everything alright with the carers, anything they should be helping with more? And are any appointments or checks coming up before Christmas that we should get sorted? Thinking of you."
+- No reply from Dad expected — message not sent; next check-in Fri 18/12 10:00.

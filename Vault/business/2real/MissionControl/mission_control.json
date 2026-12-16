@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14 06:45",
-  "day": "Monday 14 Dec 2026",
+  "generated": "2026-12-15 06:45",
+  "day": "Tuesday 15 Dec 2026",
   "kanban": {
     "total": 272,
     "unique": 125,
@@ -645,7 +645,7 @@
     {
       "id": "0c0f87b5",
       "name": "2Real - Jiji Lead Nudger (50/run)",
-      "schedule": "0 10 * * *",
+      "schedule": "0 10,16 * * *",
       "owner": "default"
     },
     {
@@ -945,16 +945,16 @@
   ],
   "routine_count": 79,
   "jiji": {
-    "total": 1448,
-    "active": 1445,
+    "total": 1442,
+    "active": 1439,
     "top_categories": [
       [
         "Hand Tools",
-        285
+        287
       ],
       [
         "Electrical Hand Tools",
-        155
+        159
       ],
       [
         "Video Games",
@@ -962,7 +962,7 @@
       ],
       [
         "Vehicle Parts & Accessories",
-        58
+        57
       ],
       [
         "Lighting",
@@ -973,12 +973,12 @@
         53
       ],
       [
-        "Toys & Games",
-        52
+        "Measuring & Testing Tools",
+        47
       ],
       [
-        "Measuring & Testing Tools",
-        45
+        "Toys & Games",
+        46
       ]
     ],
     "top_by_chats": [
@@ -1028,8 +1028,8 @@
     "total_impressions": 1460
   },
   "credits": {
-    "rem": 2.44,
-    "total": 500
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+    "rem": null
   },
   "sales": {
     "last": {

@@ -121,6 +121,7 @@ Start breeding operation with freshly weaned goats (male + female).
 | 09/12/26 | WhatsApp to Ben — retry NOT SENT: WhatsApp bridge down (no node on :3000, gateway fatal whatsapp_bridge_foreign_session) | ❌ Failed |
 | 11/12/26 | WhatsApp to Ben — follow-up: wood frames + goat news (msgId 3EB00F0498994E28BBEB0D) | ✅ Sent |
 | 13/12/26 | WhatsApp to Ben — follow-up NOT SENT: WhatsApp bridge down (no listener on :3000, curl connection refused). Watchdog/desktop-bounce required. | ❌ Failed |
+| 15/12/26 | WhatsApp to Ben — follow-up NOT SENT: WhatsApp bridge down (no node on :3000, wa_send exit 1, connection refused). Run staged fresh msg, logged in scratch. | ❌ Failed |
 | TBD | Uncle Peter quote requested | ⏳ Pending |
 | TBD | Ben's contact quote requested | ⏳ Pending |
 | TBD | Quotes received, decision made | ⏳ Pending |
@@ -239,7 +240,7 @@ I also have Uncle Peter (+233 24 809 7935) sourcing goats — will compare quote
 
 ---
 
-**Last Updated:** 13/12/26  
+**Last Updated:** 15/12/26  
 **Next Review:** After quotes received (within 3 days)
 
 ---

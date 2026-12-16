@@ -853,6 +853,37 @@
       "price": 1950,
       "last_dir": "out",
       "last_out": "2026-12-13T04:10:00"
+    },
+    {
+      "id": "derick-yamaha-dx21",
+      "nudges_sent": 0,
+      "status": "replied-await",
+      "created": "2026-12-15T10:38:56.919083",
+      "buyer": "Derick",
+      "item": "Vintage Yamaha DX21 Programmable Algorithm Synthesizer",
+      "price": 1950,
+      "last_dir": "out"
+    },
+    {
+      "id": "nana-kids-tablet-leapfrog-250",
+      "nudges_sent": 0,
+      "status": "replied-await",
+      "created": "2026-12-15T10:38:56.919111",
+      "buyer": "Nana",
+      "item": "Kids Tablet and Laptop Foldable Leapfrog",
+      "price": 250,
+      "last_dir": "out"
+    },
+    {
+      "id": "michael-x200ma-800",
+      "nudges_sent": 0,
+      "status": "open",
+      "created": "2026-12-15T16:21:40.667792",
+      "buyer": "Michael",
+      "listing_title": "Laptop Asus X200MA 2GB Intel Celeron HDD 256GB",
+      "last_dir": "out",
+      "last_msg": "Sure - Asus X200MA laptop: Intel Celeron, 2GB RAM, 256GB HDD, Windows 10, charger included. Tested working, UK pre-owned",
+      "last_out": "2026-12-15T16:21:40"
     }
   ],
   "nudge_policy": {
