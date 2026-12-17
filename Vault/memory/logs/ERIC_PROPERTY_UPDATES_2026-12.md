@@ -1,5 +1,12 @@
 # ERIC_PROPERTY_UPDATES — 2026-12
 
+## 2026-12-16 — Check-in FAILED (automated, 3-day cadence)
+- **WhatsApp NOT delivered to Eric** (E.164 447553403038). Bridge at localhost:3000 was DOWN (connection refused). Spawned fresh bridge (tracked bg proc_c36832b1c748) → it listened on 3000 but immediately exited: `❌ Logged out. Delete session and restart to re-authenticate.` Session logged out, requires human QR re-scan — cannot be done in cron.
+- **Message intended:** "Hi Eric, checking in on UK property matters: any updates on letters, viewings, adverts, or ground coordination needed? Also please pick up the phone from Safi at the Peckham repair shop when you are able. Thanks."
+- **Escalated to Telegram Topic 2** (chat -1003784520976 Topic 2; Topic 141 #urgent known-dead), hermes send returned success (message_id 15489). Message: "Eric property check-in BLOCKED: WhatsApp bridge logged out — needs QA re-scan. Not delivered to 447553403038. Standing item open."
+- **NEXT ACTION (human, open):** delete or re-scan QR for the WA session dir (`C:\Users\User\AppData\Local\hermes\whatsapp\session`) via `node bridge.js --session .../whatsapp/session --mode self-chat`, re-authenticate, then agent resends the cached check-in. This is the 3rd consecutive blocked run (12-04, 12-13, 12-16) — needs a real fix, not another retry.
+- **STANDING ITEM remains open:** pick up phone from Safi at Peckham repair shop.
+
 ## 2026-12-13 — Check-in FAILED (automated, 3-day cadence)
 - **WhatsApp NOT delivered to Eric** (E.164 447553403038). Bridge process at localhost:3000 was DOWN (connection refused). Attempted to start `node bridge.js --port 3000 --session .../whatsapp/session` — it listened but logged itself out immediately: `❌ Logged out. Delete session and restart to re-authenticate.` and exited. WA session needs a fresh QR re-scan (creds.json dated 11 Dec but no longer valid).
 - **Message intended:** "Hi Eric, checking in on UK property matters: any updates on letters, viewings, adverts, or ground coordination needed? Also please pick up the phone from Safi at the Peckham repair shop when you are able. Thanks."

@@ -45,6 +45,8 @@ Single source of truth for recurring hard deadlines and open loops that must not
 | **08 Dec sales row — MISSING** | 08 Dec | daily-sales-log | 08/12 (Tue) working day with no row; last logged 07/12. Confirm whether sales happened; log or close |
 | **Ignatius Mensah invoice 2R-IMM-20261210 (1,230)** | 10 Dec | daily-sales-log 10/12 | Jiji order Obuasi (024 290 3917 / 059 556 4862): 4× Stanley 10424 + 1× 010825. **PAYMENT NOT CONFIRMED — no receipt yet**; ⚠️ stock mismatch (Zobaze shows 1× 10424, 4 invoiced) — check physical shelf before dispatch. Chase payment | 
 | **12 Dec sales row — MISSING** | 12 Dec | daily-sales-log | 12/12 (Sat) working day with no row; last logged 11/12. 13/12 Sun + 14/12 Mon = days off (legitimate blanks). Confirm whether 12/12 sales happened; log or close |
+| **15/12 padlock qty ambiguity (M40D)** | 15 Dec | daily-sales-log 15/12 | Padlock M40D logged as 1 unit but H said "300gh each" — confirm if more than one sold |
+| **15/12 paint pens COGS** | 15 Dec | daily-sales-log 15/12 | 2× paint pens @25 = 50 — cost not given; confirm for COGS entry |
 
 ---
 

@@ -1,5 +1,5 @@
 _config_version: 56
-GATEWAY_ALLOW_ALL_USERS: true
+GATEWAY_ALLOW_ALL_USERS: false
 agent:
   api_max_retries: 3
   clarify_timeout: 600
@@ -363,7 +363,7 @@ display:
 fallback_providers: []
 file_read_max_chars: 100000
 gateway:
-  allow_all_users: true
+  allow_all_users: false
   api_server:
     max_concurrent_runs: 10
     host: 127.0.0.1
@@ -488,9 +488,9 @@ moa:
           provider: openrouter
       reference_temperature: 0.6
 model:
-  default: z-ai/glm-5.3-flash
-  provider: openrouter
-  base_url: 'https://openrouter.ai/api/v1'
+  default: upstage/solar-mini-4-5:free
+  provider: nous
+  base_url: 'https://inference-api.nousresearch.com/v1'
   api_mode: chat_completions
 model_catalog:
   enabled: true
@@ -852,7 +852,7 @@ tts:
     voice: alloy
   piper:
     voice: en_US-lessac-medium
-  provider: edge
+  provider: nous
   xai:
     bit_rate: 128000
     language: en
@@ -874,6 +874,11 @@ web:
   backend: ddgs
   extract_backend: ddgs
   search_backend: ddgs
+webapp:
+  enabled: true
+  host: 127.0.0.1
+  port: 9120
+  open_on_start: false
 whatsapp:
   allow_all_users: true
   reply_prefix: ''

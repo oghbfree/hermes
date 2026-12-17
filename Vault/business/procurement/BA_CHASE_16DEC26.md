@@ -103,3 +103,62 @@ came back** (a bounce arrives within a minute when it fails).
 ### Rule for any future BA email
 - ✅ Reply to a BA email already in the case thread (keep the quoted original).
 - ❌ Never send a fresh message to globalcustomerrelations@ba.com.
+
+
+---
+
+## 10. MATERIAL UPDATE — BA moved from CEDR to AviationADR on 1 Dec 2026
+
+**The escalation route in section 1 of this file is out of date.** Verified 16/12/26 from the ADR body itself:
+
+- **British Airways and BA CityFlyer joined AviationADR on 1 December 2026.** AviationADR is CAA-approved.
+- New BA cases from 1 Dec 2026 go to **AviationADR**, not CEDR. Only BA cases already lodged with CEDR before
+  1 Dec stay at CEDR (CAA's own guidance) — ours was never lodged, so **AviationADR is the route**.
+- **Eligibility** (aviationadr.org.uk): you must have complained to BA in writing first, then either
+  (a) BA sends a **Final Written Response / Deadlock Letter**, **or**
+  (b) **eight weeks have passed** since the written complaint and it is still unresolved.
+- **12 months from BA's final response** to submit. Free of charge. Only flights to/from a UK airport.
+- Covers cancellations, delays, denied boarding, baggage, disability assistance, **pricing / misrepresentation /
+  unfair trading**.
+
+**Why this matters:** H's written complaint dates from **1 May 2026**. Eight weeks lapsed around **26 June 2026** —
+so the eligibility threshold is **already satisfied and has been for six months.** There is no need to wait for the
+14-day email clock. We can file now, and filing forces a response with a decision attached.
+
+**Scope risk to be honest about:** the claim is essentially "refund for tickets paid for and not used" = a
+cancellation/contractual claim. AviationADR's list is delay/cancel/baggage/pricing. It is *arguable*, not certain.
+If AviationADR declines jurisdiction, the fallback is a **county court small claim (MCOL)** for £1,330.52 — cheap,
+and BA settles these far more readily than it answers emails.
+
+---
+
+## 11. Portal follow-up message — text to send via the Feedback & Claims portal
+
+> **Case reference:** 05550725 · **Booking:** SQ2RK2 · **Portal status:** Received
+>
+> I previously submitted a message on this case through the Feedback and Claims portal. I am following up because
+> the case has not progressed.
+>
+> Where it stands:
+> - **1 May 2026** — written complaint submitted.
+> - **24 May 2026** — Customer Relations replied that they "deal with post travel issues" and referred me to
+>   Customer Support on 0344 493 0787. No decision was given on my claim.
+> - **30 November and 1 December 2026** — follow-ups sent. No substantive response.
+> - **16 December 2026** — two emails to globalcustomerrelations@ba.com were bounced by an automated reply
+>   ("we can't find an existing case for you… this inbox can only accept emails linked to existing cases"), and a
+>   reply sent inside the case thread has received no response.
+>
+> I need three things, in writing:
+> 1. Confirmation of the case's current status, that it remains open, and the name or team handling it.
+> 2. A decision on **£1,330.52** — two tickets on booking SQ2RK2 (2 × £665.26), paid for and never used, because
+>    the passenger — then 89 — was medically unfit to fly, with the medical position notified in advance.
+> 3. If BA cannot resolve this, a **Final Written Response (deadlock letter)** so I can escalate to AviationADR.
+>
+> I am not seeking compensation or goodwill — only the return of money paid for travel that was not provided.
+> Eight weeks have long passed since my written complaint of 1 May 2026.
+
+**Portal entry points (public, no login needed):**
+- Track a case: `britishairways.com/travel/feedbackclaims/public/en_gb/track` — asks for **case reference, main
+  contact first name, main contact last name** exactly as given when the case was created.
+- New case / message: `britishairways.com/travel/feedbackclaims/public/en_gb/select`
+- The track form is inside an iframe — it does not submit to scripted input, so H has to enter it by hand (30 sec).
