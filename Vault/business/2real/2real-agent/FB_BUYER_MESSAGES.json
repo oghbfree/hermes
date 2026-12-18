@@ -823,12 +823,12 @@
     },
     {
       "id": "nana-asus-x200ma",
-      "nudges_sent": 0,
-      "status": "open",
+      "nudges_sent": 1,
+      "status": "nudged",
       "created": "2026-12-12T15:20:56.744338",
       "buyer": "Nana",
       "listing_title": "Laptop Asus X200MA 2GB Intel Celeron HDD 256GB",
-      "last_out": "2026-12-12T15:20:56.744325",
+      "last_out": "2026-12-17T10:41:00.273830",
       "last_dir": "out",
       "last_msg": "Hi Nana, the Asus X200MA laptop (2GB Intel Celeron, 256GB HDD) is GHS 800..."
     },
@@ -884,6 +884,36 @@
       "last_dir": "out",
       "last_msg": "Sure - Asus X200MA laptop: Intel Celeron, 2GB RAM, 256GB HDD, Windows 10, charger included. Tested working, UK pre-owned",
       "last_out": "2026-12-15T16:21:40"
+    },
+    {
+      "id": "ifeanyi-x200ma-800",
+      "nudges_sent": 0,
+      "status": "awaiting_buyer",
+      "created": "2026-12-17T10:44:27.972436",
+      "buyer": "Ifeanyi",
+      "listing_title": "Laptop Asus X200MA 2GB Intel Celeron HDD 256GB",
+      "last_dir": "out",
+      "last_msg": "Sent price/availability reply GHS 800 + CTA 0204252252"
+    },
+    {
+      "id": "joe-x200ma-800",
+      "nudges_sent": 0,
+      "status": "awaiting_buyer",
+      "created": "2026-12-17T10:44:27.975125",
+      "buyer": "Joe",
+      "listing_title": "Laptop Asus X200MA 2GB Intel Celeron HDD 256GB",
+      "last_dir": "out",
+      "last_msg": "Sent price/availability reply GHS 800 + CTA 0204252252"
+    },
+    {
+      "id": "dee-x200ma-800",
+      "nudges_sent": 0,
+      "status": "awaiting_buyer",
+      "created": "2026-12-17T10:44:27.977507",
+      "buyer": "Dee",
+      "listing_title": "Laptop Asus X200MA 2GB Intel Celeron HDD 256GB",
+      "last_dir": "out",
+      "last_msg": "Sent price/availability reply GHS 800 + CTA 0204252252"
     }
   ],
   "nudge_policy": {

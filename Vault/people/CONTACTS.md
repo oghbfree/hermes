@@ -229,6 +229,8 @@ Tone: Friendly but firm on money. Ask about Hermitage Road goods and Walworth Ro
 * **JB (motor repairer)**: WhatsApp +233 26 766 7712
   * Owes H a **tricycle, or a replacement for a quad he lost**.
   * Reconnecting 30/11/26 — intro message sent, messageId **3EB08999183D4B39D9C456**.
+  * 17/12/26 weekly follow-up NOT sent — WhatsApp bridge down all morning (session logged out,
+    bridge exits with code 1 every 5-min retry). Needs QR re-pair. Message composed, see 11:00 cron log.
   * ⬜ Open item: which he is settling — tricycle or replacement — and by when.
   * **Follow-up cron:** `c2d818d38b9b` — weekly, Thursdays 11:00. Greets, asks how he and his
     family are, then where the matter stands and when.

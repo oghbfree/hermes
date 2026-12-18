@@ -1,4 +1,4 @@
-_config_version: 56
+_config_version: 59
 GATEWAY_ALLOW_ALL_USERS: false
 agent:
   api_max_retries: 3
@@ -257,7 +257,6 @@ delegation:
   child_timeout_seconds: 600
   inherit_mcp_toolsets: true
   max_concurrent_children: 10
-  max_iterations: 250
   max_spawn_depth: 1
   model: ''
   orchestrator_enabled: true
@@ -575,8 +574,11 @@ platforms:
 plugins:
   disabled: []
   enabled:
+    - google
     - hermes-mobile-app-connector
     - platforms/telegram
+    - qqbot
+    - weixin
     - whatsapp-customer-gate
   auto_apply: true
 prefill_messages_file: ''
@@ -891,4 +893,7 @@ bot_peers:
     url: http://127.0.0.1:8642
     note: local default gateway (multiplexes content-buddy + taiwah) [re-registered 06/11/26]
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin

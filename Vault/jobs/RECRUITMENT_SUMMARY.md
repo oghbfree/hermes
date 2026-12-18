@@ -44,13 +44,13 @@
 
 **0 new applications.** Pipeline total stays **81**.
 
-### Latest Pull (2026-12-16)
+### Latest Pull (2026-12-17)
 
-**0 new applications** (~23h window since 2026-12-15 09:05). Token refreshed 2026-12-16 08:00. Pipeline totals **81** (59 nurses, 14 construction, 6 facilitators, 2 financial literacy; priority counts recomputed from live data: nurses 8, construction foreman+6yrs 7, facilitators 4, fin-lit 2). No recruiter action required this pull.
+**0 new applications** (~24h window since 2026-12-16 08:03). Token refreshed 2026-12-17 08:20. Pipeline totals **81** (59 nurses, 14 construction, 6 facilitators, 2 financial literacy; priority counts recomputed from live data: nurses 8, construction foreman+6yrs 7, facilitators 4, fin-lit 2). No recruiter action required this pull.
 
 ### Detailed Reports
 
-- [[jobs/APPLICATIONS-REPORT-2026-12-16.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/4/2)
+- [[jobs/APPLICATIONS-REPORT-2026-12-17.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/4/2)
 - [[jobs/APPLICATIONS-REPORT-2026-12-15.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/4/2)
 - [[jobs/APPLICATIONS-REPORT-2026-12-14.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/4/2)
 - [[jobs/APPLICATIONS-REPORT-2026-12-13.md]] (0 new apps; token refreshed; priority counts recomputed 8/7/4/2)

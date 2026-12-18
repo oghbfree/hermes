@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16 06:45",
-  "day": "Wednesday 16 Dec 2026",
+  "generated": "2026-12-18 09:00",
+  "day": "Friday 18 Dec 2026",
   "kanban": {
     "total": 272,
     "unique": 125,
@@ -487,18 +487,6 @@
       "owner": "default"
     },
     {
-      "id": "fb07221a",
-      "name": "mum-health-afternoon",
-      "schedule": "0 13 * * *",
-      "owner": "default"
-    },
-    {
-      "id": "6a95ab36",
-      "name": "mum-health-evening",
-      "schedule": "0 19 * * *",
-      "owner": "default"
-    },
-    {
       "id": "e5be79ac",
       "name": "health-check-morning",
       "schedule": "4 8 * * *",
@@ -925,7 +913,7 @@
       "owner": "content-buddy"
     }
   ],
-  "routine_count": 76,
+  "routine_count": 74,
   "jiji": {
     "total": 1434,
     "active": 1431,
@@ -1010,8 +998,8 @@
     "total_impressions": 1460
   },
   "credits": {
-    "rem": 0.25,
-    "total": 500
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+    "rem": null
   },
   "sales": {
     "last": {
@@ -1031,16 +1019,13 @@
     ]
   },
   "fb_messages": {
-    "generated": "2026-12-03 08:30",
+    "generated": "2026-12-17 08:32",
     "source": "facebook.com/marketplace/inbox",
     "status": "ok",
-    "thread_count": 2,
+    "thread_count": 0,
     "threads_sampling_questions": 0,
-    "threads": [
-      "Go to Feed",
-      "Visit Help Centre"
-    ],
-    "note": " (stale >26h)"
+    "threads": [],
+    "note": "0 buyer conversation rows rendered — inbox empty, off the marketplace inbox view, or the checkpoint wall is up."
   },
   "fb": {
     "published": 38,

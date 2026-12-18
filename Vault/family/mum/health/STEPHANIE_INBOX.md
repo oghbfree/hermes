@@ -1052,3 +1052,48 @@ Skin: Okay
 
 ## 2026-12-10 17:49 (from 233548236698) [PROCESSED — non-clinical owner reply: report house events/visitors — no clinical data to ingest]
 - [owner reply] if anything happens in the house or anyone visits let me know
+
+## 2026-12-17 19:33 (from 233548236698)
+- 17/12/2026 AFTERNOON REPORT
+@11:46pm: She was still sleeping soundly in her bed, her room well ventilated.
+@12:42pm: Her masseuse came, she woke up and he had a massage therapy with her for about 45mins and he went.
+@1:53pm: Carer asked how she’s feeling after the massage and she said she’s feeling good.
+@2:22pm: She was sleeping soundly in her bed.
+@3:15pm: She was still sleeping in her bed, while snoring.
+@3:42pm: Carer went to check up and she was still asleep.
+@4pm: Mpotompoto was brought to her and she ate all of it.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: New marks
+
+## 2026-12-17 19:33 (from 233548236698)
+- 17/12/2026 AFTERNOON REPORT
+@11:46pm: She was still sleeping soundly in her bed, her room well ventilated.
+@12:42pm: Her masseuse came, she woke up and he had a massage therapy with her for about 45mins and he went.
+@1:53pm: Carer asked how she’s feeling after the massage and she said she’s feeling good.
+@2:22pm: She was sleeping soundly in her bed.
+@3:15pm: She was still sleeping in her bed, while snoring.
+@3:42pm: Carer went to check up and she was still asleep.
+@4pm: Mpotompoto was brought to her and she ate all of it.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: New marks
+
+## 2026-12-17 21:24 (from 233548236698)
+- 17/11/2026 EVENING REPORT
+@5:12pm: She came to the living room, turned on the tv and started watching.
+@6pm: She was still sitting in the living room watching tv, carer came to sit by her and they watched tv together.
+@7:10pm: She went to her room.
+@7:30pm: She was sitting on her bed, looking through her phone.
+@7:36pm: Pineapple + Cucumber juice was brought to her and she drank all of it.
+@7:42pm: She was laying in her bed, covered with bed sheets.
+@7:45pm: They bid each other goodnight.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
