@@ -47,6 +47,7 @@ Single source of truth for recurring hard deadlines and open loops that must not
 | **12 Dec sales row — MISSING** | 12 Dec | daily-sales-log | 12/12 (Sat) working day with no row; last logged 11/12. 13/12 Sun + 14/12 Mon = days off (legitimate blanks). Confirm whether 12/12 sales happened; log or close |
 | **15/12 padlock qty ambiguity (M40D)** | 15 Dec | daily-sales-log 15/12 | Padlock M40D logged as 1 unit but H said "300gh each" — confirm if more than one sold |
 | **15/12 paint pens COGS** | 15 Dec | daily-sales-log 15/12 | 2× paint pens @25 = 50 — cost not given; confirm for COGS entry |
+| **17/12 sales row — MISSING** | 17 Dec | daily-sales-log | 17/12 (Thu) working day with no row; last logged 16/12. Confirm whether sales happened; log or close |
 
 ---
 

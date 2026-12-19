@@ -93,3 +93,12 @@ Use existing Telegram-based check-in system for Dad. WhatsApp bridge pairing req
 - Fix (per whatsapp-gateway-diagnosis skill): restart the gateway via the Hermes desktop app (never from terminal); QR re-pair only if creds are expired. Do NOT silently treat this run as delivered.
 - Intended Message (NOT sent): "Hello Dad — hope you're staying cosy through this cold weather. How has your week been? Is everything alright with the carers, anything they should be helping with more? And are any appointments or checks coming up before Christmas that we should get sorted? Thinking of you."
 - No reply from Dad expected — message not sent; next check-in Fri 18/12 10:00.
+
+## 2026-12-18 10:0x UTC — Cron Job Attempt
+**Task**: Send warm WhatsApp check-in to Dad (+447****4695).
+**Result**: ✅ **SENT** via local bridge (127.0.0.1:3000) with bearer auth.
+- messageId: `3EB095E29867964B2355BD`
+- Message: "Hello Dad — thinking of you. After the cold snap, how are you feeling and moving about this week? Is your leg comfortable in the wheelchair, any soreness on the pressure areas I should know about? And are the carers keeping things well rounded for you? Love you lots."
+- Greeting rule respected (no time-of-day opener). 3 briefly-stated questions, health/mobility/wheelchair/pressure/carers. No repeats of 30/11, 4/12, 8/12, or unsent 15/12 wording.
+- **Bridge back up** since Dec 15 failure: node.exe pid 19600 listening on 127.0.0.1:3000; gateway_state.json whatsapp "connected" (updated 17/12 15:58). Prior intent (make #2D56C9 the 12/18) succeeded via wa_send.py exit 0.
+- No reply from Dad yet (as of send time) — this is not confirmation he is fine.

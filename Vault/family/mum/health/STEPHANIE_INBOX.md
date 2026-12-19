@@ -1053,8 +1053,8 @@ Skin: Okay
 ## 2026-12-10 17:49 (from 233548236698) [PROCESSED — non-clinical owner reply: report house events/visitors — no clinical data to ingest]
 - [owner reply] if anything happens in the house or anyone visits let me know
 
-## 2026-12-17 19:33 (from 233548236698)
-- 17/12/2026 AFTERNOON REPORT
+## 2026-12-17 19:33 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 18 Dec morning run (17 Dec afternoon: masseuse 45min, feeling good; Mpotompoto all; 🟡 Skin New marks)]
+- 17/12/2026 AFTERNOON REPORT [PROCESSED]
 @11:46pm: She was still sleeping soundly in her bed, her room well ventilated.
 @12:42pm: Her masseuse came, she woke up and he had a massage therapy with her for about 45mins and he went.
 @1:53pm: Carer asked how she’s feeling after the massage and she said she’s feeling good.
@@ -1068,8 +1068,8 @@ Appetite: Fair
 Swelling: Same
 Skin: New marks
 
-## 2026-12-17 19:33 (from 233548236698)
-- 17/12/2026 AFTERNOON REPORT
+## 2026-12-17 19:33 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 18 Dec morning run (17 Dec afternoon: masseuse 45min, feeling good; Mpotompoto all; 🟡 Skin New marks)]
+- 17/12/2026 AFTERNOON REPORT [PROCESSED]
 @11:46pm: She was still sleeping soundly in her bed, her room well ventilated.
 @12:42pm: Her masseuse came, she woke up and he had a massage therapy with her for about 45mins and he went.
 @1:53pm: Carer asked how she’s feeling after the massage and she said she’s feeling good.
@@ -1083,8 +1083,8 @@ Appetite: Fair
 Swelling: Same
 Skin: New marks
 
-## 2026-12-17 21:24 (from 233548236698)
-- 17/11/2026 EVENING REPORT
+## 2026-12-17 21:24 (from 233548236698) [PROCESSED — ingested into MUM_MEDICAL_MASTER + MUM_FOOD_MASTER 18 Dec morning run (17 Dec evening: TV w/ carer; pineapple+cucumber juice all; Skin Okay)]
+- 17/11/2026 EVENING REPORT [PROCESSED — dated 17/11 by sender but content = 17 Dec evening; logged as 17 Dec evening]
 @5:12pm: She came to the living room, turned on the tv and started watching.
 @6pm: She was still sitting in the living room watching tv, carer came to sit by her and they watched tv together.
 @7:10pm: She went to her room.
@@ -1097,3 +1097,46 @@ Mood: Fair
 Appetite: Fair
 Swelling: Same
 Skin: Okay
+
+## 2026-12-18 15:26 (from 233548236698)
+- 18/12/2026 MORNING REPORT
+@7am: A quick check was done and she said she is feeling okay. According to her, her skin is not itchy anymore.
+@7:35am: She had a bath. Carer asked to help scrub her body especially her back but she said she can do it herself.  Carer understood and left her to do it.
+@8:23am: She was laying in her bed, chatting with her carer.
+@9:35am: Breakfast (Tombrown and 2 boiled eggs) was brought to her and she ate all of it.
+@10:12am: Vital signs was BP: 133/67, P: 79, T: 36.5
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
+
+## 2026-12-18 22:19 (from 233548236698)
+- 18/12/2026 AFTERNOON REPORT
+@11:32pm: Carer removed her mattress to see if there are some bugs or insects that causes her skin problem but didn’t find anything like that. Carer swept and mobbed her room and under her bed.
+@1:23pm: She complained of numbness in her legs. Carer told her about the importance of going for walks and how it will help with her numbness. Madam Comfort insisted she out puts her feet in lukewarm water which according to her, helps more.
+@1:30pm: Lukewarm water + Dettol was poured into her pedicure bowl, plugged and tuned into the bubble effect. She puts her both legs into the bowl for 15mins whiles she chats with her carer.
+@1:45pm: She removed her feet and told carer not to clean it. She prefers to let it dry on its own. 
+@2pm: She was laying in her bed, holding her small fan.
+@2:45pm: She was sleeping in her bed, her room was well ventilated.
+@3:35pm: She had a walk in the living room and then went back to her room.
+@4pm: Boiled yam with light soup was brought to her and she left little of it.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: Okay
+
+## 2026-12-18 22:19 (from 233548236698)
+- 18/12/2026 EVENING REPORT
+@5:30pm: She was laying in her bed, watching videos on her phone.
+@6pm: She was laying in her bed while holding her fan.
+@6:38pm: She was sitting on her bed, having a chat with her carer.
+@7pm: Carer asked how her skin is and she said it’s better now but there is one bump that is itchy but she has applied aboniki and it’s cool now. Carer also observed that there are no additional bump aside the one she showed. 
+@7:20pm: She turned off her room light while leaving her lamp on.
+@7:30pm: They bid each other goodnight.
+LOG KEYS
+Mood: Fair
+Appetite: Fair
+Swelling: Same
+Skin: New Marks

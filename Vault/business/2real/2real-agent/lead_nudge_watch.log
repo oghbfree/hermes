@@ -1,0 +1,33 @@
+[2026-12-19 05:44:30] === watcher start (max wait 1 min) ===
+[2026-12-19 05:44:30] opened fresh jiji tab
+[2026-12-19 05:44:30] still challenged
+[2026-12-19 05:45:30] === GAVE UP: Cloudflare still challenging after wait ===
+[2026-12-19 05:45:42] === watcher start (max wait 45 min) ===
+[2026-12-19 05:45:42] opened fresh jiji tab
+[2026-12-19 05:45:42] still challenged
+[2026-12-19 05:46:43] CLOUDFLARE CLEARED — starting harvest
+[2026-12-19 05:46:43] RUN: C:\Users\User\AppData\Local\hermes\installs\6b17de8c14938a10\environments\3c1b9c8d862349d689ebb49040d3a0ee\venv\Scripts\python.exe nudge_harvest.py --max 60
+[2026-12-19 05:46:57]   exit=0
+[2026-12-19 05:46:57]   | BUCKET chats: fetched 2, added 1
+[2026-12-19 05:46:57]   | BUCKET contact_views: fetched 34, added 3
+[2026-12-19 05:46:57]   | BUCKET saved_ads: fetched 22, added 3
+[2026-12-19 05:46:57]   | BUCKET callbacks: fetched 5, added 0
+[2026-12-19 05:46:57]   | HARVESTED 7 leads -> queue (total 127)
+[2026-12-19 05:46:57]   |     unanswered_chat | NakPinto Wholesalemarketgh | Nail File. Manicure and Pedicure Tools
+[2026-12-19 05:46:57]   |     contact_view | BERCHARREY AUTO | Bosch Drill Heat Gun Phg520
+[2026-12-19 05:46:57]   |     contact_view | Daniel Eshun | Stanley Fatmax Retractable Folding Uti
+[2026-12-19 05:46:57]   |     contact_view | Emmanuel Atta Mills | Original Blu-Ray Movie Discs (UK Impor
+[2026-12-19 05:46:57]   |     saved_ad | iGallery Hub-Tech | Heavy-Duty Braided Steel Security Cabl
+[2026-12-19 05:46:57]   |     saved_ad | Kofi Adjei | HP DesignJet T650 24-in (A1) Plotter P
+[2026-12-19 05:46:57] harvest exit 0
+[2026-12-19 05:46:57] RUN: C:\Users\User\AppData\Local\hermes\installs\6b17de8c14938a10\environments\3c1b9c8d862349d689ebb49040d3a0ee\venv\Scripts\python.exe nudge_send.py --max 60
+[2026-12-19 05:47:51]   exit=1
+[2026-12-19 05:47:51]   | TODO: 4 leads need attention (cap 60); 0 of them were logged but never verified
+[2026-12-19 05:47:51]   | [1/4] ok: NakPinto Wholesalemarketgh | verified in thread
+[2026-12-19 05:47:51]   | [2/4] fail: BERCHARREY AUTO | [WinError 10053] An established connection was aborted by th
+[2026-12-19 05:47:51]   | [3/4] fail: Daniel Eshun | [WinError 10053] An established connection was aborted by th
+[2026-12-19 05:47:51]   | [4/4] fail: Emmanuel Atta Mills | [WinError 10053] An established connection was aborted by th
+[2026-12-19 05:47:51]   | 
+[2026-12-19 05:47:51]   | DONE: 1 sent, 0 already-nudged (marked done), 0 skipped, 3 failed. Queue now 126
+[2026-12-19 05:47:51] send exit 1
+[2026-12-19 05:47:51] === watcher done ===

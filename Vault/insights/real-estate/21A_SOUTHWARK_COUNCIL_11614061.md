@@ -10,6 +10,9 @@ Status: **awaiting contact from the contractor (Cratus) — due within 2 working
 | Date | Event |
 |---|---|
 | **2 Dec 2026** (Wed) | H spoke to **Darren** at Southwark Council about 21A Philip Walk. |
+| **4 Dec 2026** (Fri) | First sat-nav chase run — no Cratus appointment agreed; H to call Southwark, ref 11614061/2. |
+| **15 Dec 2026** (Mon) | H called Southwark, spoke to Darren again; Darren emailed Cratus a second time to ask them to call and set an appointment date. Clock restarted 15 Dec. |
+| **18 Dec 2026** (Fri) | Third week chasing. Cratus still not called. Sat-nav drafted escalation message to Darren (Draft to send below) — no usable WhatsApp number on file, needs H to send. |
 
 ## What Darren said — verbatim as relayed by H (2/12/26)
 
@@ -46,6 +49,14 @@ Status: **awaiting contact from the contractor (Cratus) — due within 2 working
 | 3 | Read Darren's email on file and log its exact wording + any named Cratus engineer | H → sat-nav | today |
 | 4 | **Chase if nothing heard** — call Darren back on the council line quoting ref `11614061/2` | H | Fri 4 Dec |
 | 5 | Keep **Costa / Patrick** paused on the front-room window until the council's scope is known — do not let two parties start the same job | H | until scope known |
+
+## Draft to send (18 Dec 2026) — to Darren / Southwark, ref 11614061/2
+
+> ⚠️ **No WhatsApp number on file for Darren/Southwark** (CONTACTS.md: "ring the main council number, quote ref 11614061/2, ask for Darren"). Southwark main lines are UK landlines, not WhatsApp. **Needs H to send** (call Southwark and read/give this, or relay it another way). Do NOT message Rebecca again.
+
+Hi Darren, further to 21A Philip Walk, ref 11614061/2. As of today, 18 Dec 2026, Cratus still have not called to agree an appointment date — this is now the third week we have chased the callback, and the second email you have sent them. Please put the appointment date and time in writing. I am now logging each missed callback against this reference. If no date can be given, please confirm the escalation route — formal complaint or the Local Government and Social Care Ombudsman. Thanks.
+
+---
 
 ## Why this matters to the Dulwich/Costa job
 

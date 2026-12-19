@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-14",
+  "updated": "2026-12-18",
   "channels": {
     "facebook_marketplace": {
       "posted_ids": [
@@ -972,9 +972,12 @@
         "16748401",
         "16800671",
         "16749600",
-        "8930065"
+        "8930065",
+        "16767038",
+        "14482825",
+        "14239826"
       ],
-      "count": 970,
+      "count": 973,
       "source_file": "channel_upload_package/fb_posted.json",
       "sold_ids": [
         "16360516"
